@@ -11,12 +11,12 @@
 
 ```powershell
 git lfs install
-git clone https://github.com/<owner>/VirtualParkVR.git
+git clone https://github.com/SarvethElionisAE5087/VirtualParkVR.git
 cd VirtualParkVR
 git lfs pull
 ```
 
-Replace `<owner>` with the GitHub account or organization shown on the repository page. Git LFS is configured for three large files only. If a clone shows pointer files instead of the model/clip, run `git lfs pull` after authenticating to GitHub.
+This is a private repository; authenticate with an account that has repository access before cloning. Git LFS is configured for three large files only. If a clone shows pointer files instead of the model/clip, run `git lfs pull` after authenticating to GitHub.
 
 ## Open in Unity
 

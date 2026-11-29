@@ -75,7 +75,15 @@ See [`Documentation/System_Architecture.md`](Documentation/System_Architecture.m
 6. Open `Assets/VirtualPark_Main.unity`. It is enabled in `ProjectSettings/EditorBuildSettings.asset`.
 7. Enter Play Mode. For desktop controls, click the Game view so it receives keyboard and mouse input.
 
-Full commands and troubleshooting are in [`Documentation/Installation_Guide.md`](Documentation/Installation_Guide.md). No additional package beyond the committed manifest is required by this guide.
+Full commands and troubleshooting are in [`Documentation/Installation_Guide.md`](Documentation/Installation_Guide.md).
+
+Clone and hydrate the large assets with Git LFS:
+
+``powershell
+git clone https://github.com/SarvethElionisAE5087/VirtualParkVR.git
+cd VirtualParkVR
+git lfs pull
+`` No additional package beyond the committed manifest is required by this guide.
 
 ## Controls
 
