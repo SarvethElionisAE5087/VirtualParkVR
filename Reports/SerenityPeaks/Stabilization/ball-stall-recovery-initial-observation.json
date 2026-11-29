@@ -1,0 +1,10 @@
+{
+  "pass": false,
+  "recoveredAtSeconds": 13.8297873,
+  "recoveries": 1,
+  "passesAfterRecovery": 0,
+  "seconds": 24.0796089,
+  "ball": "(19.02, 0.31, -24.39)",
+  "child": "(18.81, 0.20, -24.17)",
+  "childState": "Pass"
+}

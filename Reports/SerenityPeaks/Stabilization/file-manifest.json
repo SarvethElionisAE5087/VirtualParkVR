@@ -1,0 +1,25 @@
+{
+  "backup": "Backups/SerenityPeaks-20261025-Stabilization/authoring-before.zip",
+  "changed": [
+    "Assets/VirtualPark_Main.unity",
+    "Assets/Editor/SerenityPeaksEditorBuilder.cs",
+    "Assets/Editor/SerenityPhase6Fountain.cs",
+    "Assets/Scripts/Characters/ParkBallGame.cs",
+    "UserSettings/Layouts/CurrentMaximizeLayout.dwlt",
+    "UserSettings/Layouts/default-6000.dwlt"
+  ],
+  "created": [
+    "Assets/Editor/SerenityDrizzleSetup.cs",
+    "Assets/Editor/SerenityDrizzleSetup.cs.meta",
+    "Assets/Editor/SerenityFinalStabilization.cs",
+    "Assets/Editor/SerenityFinalStabilization.cs.meta",
+    "Assets/SerenityPeaks/Stabilization.meta",
+    "Assets/Scripts/Environment/ParkDrizzleController.cs",
+    "Assets/Scripts/Environment/ParkDrizzleController.cs.meta",
+    "Assets/SerenityPeaks/Stabilization/Drizzle.mat",
+    "Assets/SerenityPeaks/Stabilization/Drizzle.mat.meta",
+    "Assets/SerenityPeaks/Stabilization/DrizzleDrop.asset",
+    "Assets/SerenityPeaks/Stabilization/DrizzleDrop.asset.meta"
+  ],
+  "removed": []
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Female_Child_01",
+    "action": "idle",
+    "source": "Assets/SerenityPeaks/Phase4/Clips/f_idle_breathe_01.anim",
+    "ratio": 0.823681355,
+    "derivedRootSpeed": 0.0,
+    "note": "Native child bone translations preserved; matching Generic rotations and scaled pelvis height."
+  },
+  {
+    "name": "Female_Child_01",
+    "action": "walk",
+    "source": "Assets/SerenityPeaks/Phase4/Clips/f_walk_slow_01.anim",
+    "ratio": 0.823681355,
+    "derivedRootSpeed": 0.0,
+    "note": "Native child bone translations preserved; matching Generic rotations and scaled pelvis height."
+  },
+  {
+    "name": "Female_Child_01",
+    "action": "run",
+    "source": "Assets/SerenityPeaks/Phase5/Animations/f_run_slow_01.max.fbx",
+    "ratio": 0.823681355,
+    "derivedRootSpeed": 1.86927867,
+    "note": "Native child bone translations preserved; matching Generic rotations and scaled pelvis height."
+  },
+  {
+    "name": "Female_Child_01",
+    "action": "sit",
+    "source": "Assets/SerenityPeaks/Phase4/Clips/m_sit_chair_breathe_01.anim",
+    "ratio": 0.823681355,
+    "derivedRootSpeed": 0.0,
+    "note": "Native child bone translations preserved; matching Generic rotations and scaled pelvis height."
+  },
+  {
+    "name": "Male_Child_01",
+    "action": "idle",
+    "source": "Assets/SerenityPeaks/Phase4/Clips/m_idle_breathe_01.anim",
+    "ratio": 0.7899999,
+    "derivedRootSpeed": 0.0,
+    "note": "Native child bone translations preserved; matching Generic rotations and scaled pelvis height."
+  },
+  {
+    "name": "Male_Child_01",
+    "action": "walk",
+    "source": "Assets/SerenityPeaks/Phase4/Clips/m_walk_slow_01.anim",
+    "ratio": 0.7899999,
+    "derivedRootSpeed": 0.0,
+    "note": "Native child bone translations preserved; matching Generic rotations and scaled pelvis height."
+  },
+  {
+    "name": "Male_Child_01",
+    "action": "run",
+    "source": "Assets/SerenityPeaks/Phase5/Animations/m_run_slow_01.max.fbx",
+    "ratio": 0.7899999,
+    "derivedRootSpeed": 1.90439355,
+    "note": "Native child bone translations preserved; matching Generic rotations and scaled pelvis height."
+  },
+  {
+    "name": "Male_Child_01",
+    "action": "sit",
+    "source": "Assets/SerenityPeaks/Phase4/Clips/m_sit_chair_breathe_01.anim",
+    "ratio": 0.7899999,
+    "derivedRootSpeed": 0.0,
+    "note": "Native child bone translations preserved; matching Generic rotations and scaled pelvis height."
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_xy/f_run_slow_01.max.fbx",
+    "license": "MIT",
+    "originalBytes": 895392,
+    "originalSHA256": "c56dc5a1b23d37ed702f72e05e04103458f6ffbc939d4d796ac5cfe3a2c8ceb1",
+    "path": "Assets/SerenityPeaks/Phase5/Animations/f_run_slow_01.max.fbx",
+    "sha256": "c56dc5a1b23d37ed702f72e05e04103458f6ffbc939d4d796ac5cfe3a2c8ceb1"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_xy/m_run_slow_01.max.fbx",
+    "license": "MIT",
+    "originalBytes": 877200,
+    "originalSHA256": "56af7ac64b05653d40f64205b58b2bf915646ee70dd6e2a68bc4536d71f07c1c",
+    "path": "Assets/SerenityPeaks/Phase5/Animations/m_run_slow_01.max.fbx",
+    "sha256": "56af7ac64b05653d40f64205b58b2bf915646ee70dd6e2a68bc4536d71f07c1c"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Female_Child_01/Export/Female_Child_01.fbx",
+    "license": "MIT",
+    "originalBytes": 521968,
+    "originalSHA256": "d75e13afa7302117d60a2513b1f7de81f48fcb609f7a807b49434333c6ea0949",
+    "path": "Assets/SerenityPeaks/Phase5/Characters/Female_Child_01/Female_Child_01.fbx",
+    "sha256": "d75e13afa7302117d60a2513b1f7de81f48fcb609f7a807b49434333c6ea0949"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Female_Child_01/Textures/cf001_body_color.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "73f5ac2b47c1dd09a60f87bf52fce297ae82476965ee1dd56a24ebc0e5be9349",
+    "path": "Assets/SerenityPeaks/Phase5/Characters/Female_Child_01/Textures/cf001_body_color.png",
+    "sha256": "a70f9bdaf3cfb6ad516c1aa4b1d85626a5c5851007926ef19b4399c391e2326f"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Female_Child_01/Textures/cf001_body_normal.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "3cb7d5819d52fb773d524b02479668270fe05697370e124bb2cbe0bd0005d1fe",
+    "path": "Assets/SerenityPeaks/Phase5/Characters/Female_Child_01/Textures/cf001_body_normal.png",
+    "sha256": "4b64c84f6a3c1feeadc41239573ef6f720ebe8997e90535efcf44ce46df58672"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Female_Child_01/Textures/cf001_head_color.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "288227a3af5195b36e54af293787534b4f70cfb0a24589430b3376c12f93e377",
+    "path": "Assets/SerenityPeaks/Phase5/Characters/Female_Child_01/Textures/cf001_head_color.png",
+    "sha256": "b68ba8630e3c16586565d72a6a2219735bc3c9a742750ab3cad02023abf089ee"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Female_Child_01/Textures/cf001_head_normal.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "a9ed2eb9931cb2cf14c6562c5d59e645d191654503e55f36a6e08a2212fd6a0c",
+    "path": "Assets/SerenityPeaks/Phase5/Characters/Female_Child_01/Textures/cf001_head_normal.png",
+    "sha256": "9f10f2f8d86a814a86475169ac84d6949b84b1f02d5000252aface030c82580c"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Male_Child_01/Export/Male_Child_01.fbx",
+    "license": "MIT",
+    "originalBytes": 506912,
+    "originalSHA256": "ec3b257289dbd4ddeccc1921c25350ad31ed2489a1cb6e88f61c3ccf88d64359",
+    "path": "Assets/SerenityPeaks/Phase5/Characters/Male_Child_01/Male_Child_01.fbx",
+    "sha256": "ec3b257289dbd4ddeccc1921c25350ad31ed2489a1cb6e88f61c3ccf88d64359"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Male_Child_01/Textures/cm001_body_color.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "30af27bae0b425b2ab06f41fffd5c8aef0beca45e94ebb5c6f0c6e73ca808041",
+    "path": "Assets/SerenityPeaks/Phase5/Characters/Male_Child_01/Textures/cm001_body_color.png",
+    "sha256": "54db6868dda1050e8af73d87d748ac403598d7fed94f4d1358ecbe166e61e05b"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Male_Child_01/Textures/cm001_body_normal.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "ee925c71edfa9d197f8a5d90110b323e5db75334dc28d2956cb6d58d86405b28",
+    "path": "Assets/SerenityPeaks/Phase5/Characters/Male_Child_01/Textures/cm001_body_normal.png",
+    "sha256": "4334ac5a71f3e6b64d67ea3100d0e9e57bba3a0fe50f30f4993bbf9a31add2e3"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Male_Child_01/Textures/cm001_head_color.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "8bba0067268dd0b6e17a46a5b2c8090fc149e06776ac29caa89a22f497180580",
+    "path": "Assets/SerenityPeaks/Phase5/Characters/Male_Child_01/Textures/cm001_head_color.png",
+    "sha256": "c4a3cb46473b210712efd6a7f8ff9f964e6bfab48c031e08565bdf137700bb5a"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Male_Child_01/Textures/cm001_head_normal.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "b4916e376b3a463d83864b9fc89af6fb7a6e22547c3fb7595ef8cc215d5c5b36",
+    "path": "Assets/SerenityPeaks/Phase5/Characters/Male_Child_01/Textures/cm001_head_normal.png",
+    "sha256": "8ac53a94b84a135451a09f816fb3cdd3a7f5dc336263319d2d1bc0d389fb77f2"
+  }
+]

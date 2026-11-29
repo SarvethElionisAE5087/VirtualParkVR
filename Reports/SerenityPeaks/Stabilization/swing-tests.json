@@ -1,0 +1,32 @@
+[
+  {
+    "name": "mount through existing coordinator",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "limited arc moves both ways",
+    "pass": true,
+    "detail": "min=-11.98, max=12.00, frames=325"
+  },
+  {
+    "name": "head follows moving seat",
+    "pass": true,
+    "detail": "0.008648758"
+  },
+  {
+    "name": "Origin stays upright",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "slows before safe dismount",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "exit stays on fixed ground",
+    "pass": true,
+    "detail": ""
+  }
+]

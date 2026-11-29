@@ -1,0 +1,17 @@
+{
+  "kind": "cached-reference C# compilation only",
+  "checks": [
+    {
+      "assembly": "Assembly-CSharp",
+      "exitCode": 0,
+      "cachedResponse": "Library\\Bee\\artifacts\\1900b0aE.dag\\Assembly-CSharp.rsp",
+      "log": "Reports\\SerenityPeaks\\Compile\\Assembly-CSharp.log"
+    },
+    {
+      "assembly": "Assembly-CSharp-Editor",
+      "exitCode": 0,
+      "cachedResponse": "Library\\Bee\\artifacts\\1900b0aE.dag\\Assembly-CSharp-Editor.rsp",
+      "log": "Reports\\SerenityPeaks\\Compile\\Assembly-CSharp-Editor.log"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+Critical bug preflight | Unity 6000.5.10f1 | Assets/VirtualPark_Main.unity
+XR Origin count=1; active=XR Origin (VR) (Unity.XR.CoreUtils.XROrigin); layer=Ignore Raycast; position=(0.000, 0.150, -22.000)
+CAMERAS=1; AUDIO LISTENERS=1
+MISSING SCRIPTS=0; MISSING REFERENCES=0
+CharacterController=enabled=True, h=1.70, center=(0.00, 0.85, 0.00), radius=0.24, slope=45.0, step=0.28, skin=0.045
+Locomotion providers: SnapTurnProvider enabled=True; ContinuousTurnProvider enabled=True; DynamicMoveProvider enabled=True; GrabMoveProvider enabled=True; GrabMoveProvider enabled=True; TwoHandedGrabMoveProvider enabled=True; TeleportationProvider enabled=True; ClimbProvider enabled=True; GravityProvider enabled=True; JumpProvider enabled=True
+GravityProvider enabled=True, mask=51, radius=0.09, distance=-0.05
+SURFACE MeshCollider Park_Ground layer=Default bounds=(-85.00,-2.15,-76.00)..(85.00,8.63,110.00) convex=False
+SURFACE BoxCollider Main_Path layer=Default bounds=(0.00,0.02,0.00)..(0.00,0.02,0.00) convex=n/a
+SURFACE BoxCollider Cross_path layer=Default bounds=(0.00,0.03,0.00)..(0.00,0.03,0.00) convex=n/a
+SURFACE MeshCollider Serenity Lake - expanded existing Pond/Lake edge barrier - protects walking trail layer=Default bounds=(15.86,0.43,11.80)..(32.30,0.91,24.20) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - Bridge East Approach layer=Default bounds=(-12.29,0.10,13.92)..(-8.41,0.35,17.80) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - Bridge West Approach layer=Default bounds=(-23.59,0.13,4.20)..(-19.71,0.35,8.08) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Entrance Trail layer=Default bounds=(-1.30,0.06,-28.00)..(1.50,0.16,9.00) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Lake Loop Trail layer=Default bounds=(-1.27,0.15,7.73)..(12.30,0.23,24.00) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Waterfall and River Trail layer=Default bounds=(-18.67,0.06,-43.67)..(-1.32,0.37,22.96) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Ridge Viewpoint Trail layer=Default bounds=(-2.30,0.15,7.54)..(4.30,1.43,33.91) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Resting Garden Trail layer=Default bounds=(-0.41,0.09,-13.30)..(24.00,0.30,1.23) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Lake East Shore Trail layer=Default bounds=(24.00,0.08,-13.30)..(35.30,0.30,8.00) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Creekside Clearing Trail layer=Default bounds=(-28.12,0.10,-40.91)..(-14.06,0.31,13.87) convex=False
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Welcome information board/Trail map board layer=Default bounds=(4.03,1.28,-17.09)..(6.78,2.58,-16.91) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/To the waterfall/Trail sign post layer=Default bounds=(-8.31,0.00,9.90)..(-8.09,2.10,10.10) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/To the waterfall/Trail sign plank layer=Default bounds=(-8.98,1.66,8.98)..(-7.42,2.14,11.02) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/To the lake/Trail sign post layer=Default bounds=(9.39,0.00,15.90)..(9.61,2.10,16.10) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/To the lake/Trail sign plank layer=Default bounds=(8.69,1.66,15.00)..(10.31,2.14,17.00) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/To the ridge/Trail sign post layer=Default bounds=(-3.58,0.00,17.91)..(-3.42,2.10,18.09) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/To the ridge/Trail sign plank layer=Default bounds=(-4.70,1.66,17.74)..(-2.30,2.14,18.26) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/To the garden/Trail sign post layer=Default bounds=(12.30,0.04,-12.60)..(12.50,2.14,-12.40) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/To the garden/Trail sign plank layer=Default bounds=(11.27,1.70,-13.09)..(13.53,2.18,-11.91) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Lake east bank bench/Bench seat layer=Default bounds=(32.93,0.60,9.62)..(35.07,0.74,10.38) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Lake east bank bench/Bench back layer=Default bounds=(32.93,0.81,10.08)..(35.03,1.53,10.40) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Lake east bank bench/Bench leg layer=Default bounds=(33.11,0.12,9.84)..(33.26,0.68,10.01) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Lake east bank bench/Bench back support layer=Default bounds=(33.09,0.58,10.05)..(33.24,1.30,10.20) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Lake east bank bench/Bench leg layer=Default bounds=(34.74,0.12,9.99)..(34.89,0.68,10.16) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Lake east bank bench/Bench back support layer=Default bounds=(34.72,0.58,10.19)..(34.88,1.30,10.35) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Lake overlook marker/Trail sign post layer=Default bounds=(13.93,0.00,25.42)..(14.07,2.10,25.58) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Lake overlook marker/Trail sign plank layer=Default bounds=(12.80,1.66,25.41)..(15.20,2.14,25.59) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Phase 2 - bridge abutment 1 1 layer=Default bounds=(-12.85,-1.19,15.03)..(-12.02,0.23,15.85) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Phase 2 - bridge abutment 1 -1 layer=Default bounds=(-11.49,-1.19,13.45)..(-10.66,0.23,14.27) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Phase 2 - bridge abutment -1 1 layer=Default bounds=(-21.34,-1.19,7.73)..(-20.51,0.23,8.55) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Phase 2 - bridge abutment -1 -1 layer=Default bounds=(-19.98,-1.19,6.15)..(-19.15,0.23,6.97) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Phase 2 - bridge rail post 14 layer=Default bounds=(-12.42,0.27,15.83)..(-12.23,1.53,16.03) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Phase 2 - bridge rail post 13 layer=Default bounds=(-13.94,0.27,14.53)..(-13.74,1.53,14.72) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Phase 2 - bridge rail post 12 layer=Default bounds=(-15.46,0.27,13.22)..(-15.26,1.53,13.42) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Phase 2 - bridge rail post 11 layer=Default bounds=(-16.97,0.27,11.92)..(-16.77,1.53,12.11) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Phase 2 - continuous bridge walking surface layer=Default bounds=(-21.65,0.20,5.86)..(-10.35,0.35,16.14) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge underbeam layer=Default bounds=(-21.65,-0.01,5.86)..(-10.35,0.25,16.14) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge handrail post layer=Default bounds=(-18.49,0.27,10.61)..(-18.29,1.53,10.81) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge handrail post layer=Default bounds=(-19.77,0.27,5.97)..(-19.58,1.53,6.17) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge handrail post layer=Default bounds=(-21.52,0.27,8.01)..(-21.32,1.53,8.20) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge handrail post layer=Default bounds=(-10.68,0.27,13.80)..(-10.48,1.53,13.99) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge handrail post layer=Default bounds=(-16.74,0.27,8.58)..(-16.54,1.53,8.78) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge handrail layer=Default bounds=(-21.60,1.47,7.94)..(-12.15,1.60,16.09) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge lower rail layer=Default bounds=(-19.85,0.77,5.91)..(-10.40,0.88,14.06) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge handrail post layer=Default bounds=(-18.26,0.27,7.28)..(-18.06,1.53,7.47) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge handrail post layer=Default bounds=(-20.01,0.27,9.31)..(-19.81,1.53,9.51) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge handrail post layer=Default bounds=(-12.19,0.27,12.49)..(-11.99,1.53,12.69) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge handrail post layer=Default bounds=(-15.23,0.27,9.89)..(-15.03,1.53,10.08) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge handrail post layer=Default bounds=(-13.71,0.27,11.19)..(-13.51,1.53,11.39) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge handrail layer=Default bounds=(-19.85,1.47,5.91)..(-10.40,1.60,14.06) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Bridge lower rail layer=Default bounds=(-21.60,0.77,7.94)..(-12.15,0.88,16.09) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/High valley viewpoint/Viewpoint timber platform layer=Default bounds=(-3.00,1.14,32.60)..(7.00,1.42,38.80) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Garden welcome marker/Trail sign post layer=Default bounds=(19.90,0.01,-15.90)..(20.10,2.11,-15.70) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Garden welcome marker/Trail sign plank layer=Default bounds=(18.87,1.67,-16.39)..(21.13,2.15,-15.21) convex=n/a
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Meadow boulders and trail stones layer=Default bounds=(-46.46,-0.10,-42.66)..(43.86,1.77,45.95) convex=False
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Compacted playground surface layer=Default bounds=(10.00,0.02,-34.50)..(24.00,0.18,-23.50) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Swing A-frame layer=Default bounds=(11.91,0.14,-30.58)..(12.09,2.98,-28.92) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Swing A-frame layer=Default bounds=(11.91,0.14,-29.08)..(12.09,2.98,-27.42) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Swing brace layer=Default bounds=(11.94,0.98,-30.00)..(12.06,1.10,-28.00) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Swing A-frame layer=Default bounds=(15.91,0.14,-30.58)..(16.09,2.98,-28.92) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Swing A-frame layer=Default bounds=(15.91,0.14,-29.08)..(16.09,2.98,-27.42) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Swing brace layer=Default bounds=(15.94,0.98,-30.00)..(16.06,1.10,-28.00) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Swing crossbeam layer=Default bounds=(11.70,2.83,-29.11)..(16.30,3.05,-28.89) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Slide support post layer=Default bounds=(20.12,0.16,-29.78)..(20.28,2.16,-29.62) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Slide support post layer=Default bounds=(20.12,0.16,-28.38)..(20.28,2.16,-28.22) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Slide support post layer=Default bounds=(21.52,0.16,-29.78)..(21.68,2.16,-29.62) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Slide support post layer=Default bounds=(21.52,0.16,-28.38)..(21.68,2.16,-28.22) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Slide platform layer=Default bounds=(20.10,1.56,-29.80)..(21.70,1.72,-28.20) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Platform handrail layer=Default bounds=(20.05,2.29,-29.80)..(20.15,2.39,-28.20) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Slide side rail layer=Default bounds=(20.37,0.41,-28.17)..(20.48,1.91,-25.18) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Platform handrail layer=Default bounds=(21.65,2.29,-29.80)..(21.75,2.39,-28.20) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Slide side rail layer=Default bounds=(21.33,0.41,-28.17)..(21.44,1.91,-25.18) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Slide chute layer=Default bounds=(20.45,0.21,-28.22)..(21.35,1.71,-25.18) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Access stair layer=Default bounds=(20.30,0.20,-31.71)..(21.50,0.47,-31.29) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Access stair layer=Default bounds=(20.30,0.49,-31.37)..(21.50,0.76,-30.95) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Access stair layer=Default bounds=(20.30,0.78,-31.03)..(21.50,1.05,-30.61) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Access stair layer=Default bounds=(20.30,1.07,-30.69)..(21.50,1.34,-30.27) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Access stair layer=Default bounds=(20.30,1.36,-30.35)..(21.50,1.63,-29.93) convex=n/a
+SURFACE SphereCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Phase 5 - playground ball layer=Default bounds=(17.87,0.37,-25.33)..(18.13,0.63,-25.07) convex=n/a
+SURFACE CapsuleCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Phase 5 - active children/Playground child 1 layer=Default bounds=(17.82,0.22,-24.78)..(18.18,1.58,-24.42) convex=n/a
+SURFACE CapsuleCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Phase 5 - active children/Playground child 2 layer=Default bounds=(18.32,0.22,-32.18)..(18.68,1.58,-31.82) convex=n/a
+SURFACE CapsuleCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Phase 5 - active children/Playground child 3 layer=Default bounds=(11.12,0.22,-25.18)..(11.48,1.58,-24.82) convex=n/a
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground approach layer=Default bounds=(15.70,0.07,-24.00)..(18.30,0.20,-11.50) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Connected routes/Fountain approach layer=Default bounds=(23.52,0.05,-15.60)..(39.66,0.91,-10.25) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Connected routes/Meadow discovery loop layer=Default bounds=(-0.27,0.12,-13.27)..(62.82,4.31,50.71) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Connected routes/Playground garden link layer=Default bounds=(16.47,0.06,-25.51)..(32.23,0.19,-12.98) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Connected routes/Fountain plaza layer=Default bounds=(34.50,0.76,-22.50)..(55.50,1.23,-1.50) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Stone basin layer=Default bounds=(41.85,0.93,-15.15)..(48.15,1.63,-8.85) convex=False
+SURFACE MeshCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Carved central pedestal layer=Default bounds=(44.20,1.11,-12.80)..(45.80,3.17,-11.20) convex=False
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Fountain bench 39/Bench seat layer=Default bounds=(38.05,1.41,-18.95)..(39.95,1.55,-17.05) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Fountain bench 39/Bench back layer=Default bounds=(38.38,1.62,-18.62)..(39.96,2.34,-17.04) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Fountain bench 39/Bench leg layer=Default bounds=(38.31,0.93,-17.53)..(38.53,1.49,-17.31) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Fountain bench 39/Bench back support layer=Default bounds=(38.46,1.39,-17.38)..(38.66,2.11,-17.18) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Fountain bench 39/Bench leg layer=Default bounds=(39.47,0.93,-18.69)..(39.69,1.49,-18.47) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Fountain bench 39/Bench back support layer=Default bounds=(39.62,1.39,-18.54)..(39.82,2.11,-18.34) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Fountain bench 51/Bench seat layer=Default bounds=(50.05,1.41,-6.95)..(51.95,1.55,-5.05) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Fountain bench 51/Bench back layer=Default bounds=(50.04,1.62,-6.96)..(51.62,2.34,-5.38) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Fountain bench 51/Bench leg layer=Default bounds=(51.47,0.93,-6.69)..(51.69,1.49,-6.47) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Fountain bench 51/Bench back support layer=Default bounds=(51.34,1.39,-6.82)..(51.54,2.11,-6.62) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Fountain bench 51/Bench leg layer=Default bounds=(50.31,0.93,-5.53)..(50.53,1.49,-5.31) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Fountain bench 51/Bench back support layer=Default bounds=(50.18,1.39,-5.66)..(50.38,2.11,-5.46) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain discovery board/Timber post layer=Default bounds=(35.43,0.82,-10.08)..(35.58,1.80,-9.93) convex=n/a
+SURFACE BoxCollider SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain discovery board/Activity map layer=Default bounds=(35.45,1.79,-10.58)..(35.55,2.44,-9.43) convex=n/a
+Named walkable collider candidates=106
+SEAT SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Phase 5 - swing pivot 2 enabled=True occupied=False eye=Phase 5 - seated eye body=Phase 5 - seated body exit=Phase 5 - swing exit 2 rest=True available=True coordinator=True range=3.20
+SEAT CYCLE Phase 5 - swing pivot 2 PASS
+SEAT SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Phase 5 - swing pivot 1 enabled=True occupied=False eye=Phase 5 - seated eye body=Phase 5 - seated body exit=Phase 5 - swing exit 1 rest=True available=True coordinator=True range=3.20
+SEAT CYCLE Phase 5 - swing pivot 1 PASS
+SEAT SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Fountain bench 51 enabled=True occupied=False eye=Phase 5 - seated eye body=Phase 5 - seated body exit=Phase 5 - safe exit rest=True available=True coordinator=True range=3.20
+SEAT CYCLE Fountain bench 51 PASS
+SEAT SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain - mountain springs/Fountain bench 39 enabled=True occupied=False eye=Phase 5 - seated eye body=Phase 5 - seated body exit=Phase 5 - safe exit rest=True available=True coordinator=True range=3.20
+SEAT CYCLE Fountain bench 39 PASS
+SEAT SERENITY PEAKS - Virtual Mountain Park/Garden north bench enabled=True occupied=True eye=Phase 5 - seated eye body=Phase 5 - seated body exit=Phase 5 - safe exit rest=True available=False coordinator=True range=3.20
+SEAT SERENITY PEAKS - Virtual Mountain Park/Garden west bench enabled=True occupied=False eye=Phase 5 - seated eye body=Phase 5 - seated body exit=Phase 5 - safe exit rest=True available=True coordinator=True range=3.20
+SEAT CYCLE Garden west bench PASS
+SEAT SERENITY PEAKS - Virtual Mountain Park/Lake overlook bench enabled=True occupied=False eye=Phase 5 - seated eye body=Phase 5 - seated body exit=Phase 5 - safe exit rest=True available=True coordinator=True range=3.20
+SEAT CYCLE Lake overlook bench PASS
+SEAT SERENITY PEAKS - Virtual Mountain Park/Lake east bank bench enabled=True occupied=True eye=Phase 5 - seated eye body=Phase 5 - seated body exit=Phase 5 - safe exit rest=True available=False coordinator=True range=3.20
+SEAT SERENITY PEAKS - Virtual Mountain Park/Ridge panorama bench enabled=True occupied=False eye=Phase 5 - seated eye body=Phase 5 - seated body exit=Phase 5 - safe exit rest=True available=True coordinator=True range=3.20
+SEAT CYCLE Ridge panorama bench PASS
+ParkInteractable count=20, seats=9, coordinators=1
+INPUT ASSET=Assets/SerenityPeaks/Phase3/Input/ParkInteractions.inputactions
+ACTION MAP Park actions=Interact,Close,Next
+ACTION MAP SimulatorOverrides actions=Height,StopManipulation
+ACTION MAP UI actions=Point,Click,Scroll,Submit,Cancel,Navigate
+RECOVERY PASS returned=(0.000, 0.116, -22.000) target=(0.000, 0.116, -22.000)
+GROUND entrance top=(0.00, 0.06, -22.00) via SERENITY PEAKS - Virtual Mountain Park/Entrance Trail normalY=1.000
+GROUND west bank top=(-13.00, -1.82, 7.00) via Park_Ground normalY=0.999
+GROUND bridge west approach top=(-20.00, 0.35, 8.00) via SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Phase 2 - continuous bridge walking surface normalY=1.000
+GROUND bridge deck top=(-16.00, 0.35, 11.00) via SERENITY PEAKS - Virtual Mountain Park/Crossing bridge - timber footbridge/Phase 2 - continuous bridge walking surface normalY=1.000
+GROUND east bank top=(-10.00, 0.19, 16.00) via SERENITY PEAKS - Virtual Mountain Park/Phase 2 - Bridge East Approach normalY=0.996
+GROUND fountain top=(27.00, 0.04, -7.00) via Park_Ground normalY=1.000
+GROUND playground top=(18.00, 0.18, -27.00) via SERENITY PEAKS - Virtual Mountain Park/Phase 2 - playground equipment (interim procedural)/Compacted playground surface normalY=1.000
+GROUND meadow trail top=(44.00, 1.14, 44.00) via SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Connected routes/Meadow discovery loop normalY=0.985
+GROUND mountain overlook top=(2.00, 1.42, 35.00) via SERENITY PEAKS - Virtual Mountain Park/High valley viewpoint/Viewpoint timber platform normalY=1.000

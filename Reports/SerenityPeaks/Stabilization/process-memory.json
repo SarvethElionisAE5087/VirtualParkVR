@@ -1,0 +1,6 @@
+{
+  "processId": 27048,
+  "workingSetMB": 2020.6015625,
+  "privateCommitMB": 3839.01171875,
+  "scope": "Windows Editor process after smoke tests; not standalone build or VR performance"
+}

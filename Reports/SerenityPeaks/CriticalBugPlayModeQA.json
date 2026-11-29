@@ -1,0 +1,192 @@
+[
+  {
+    "name": "one XR Origin, one coordinator, no duplicate listener",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "designated bench seats configured",
+    "pass": true,
+    "detail": "available benches=5; total benches=7"
+  },
+  {
+    "name": "low-altitude fall recovers to designated spawn",
+    "pass": true,
+    "detail": "(0.000, 0.116, -22.000)"
+  },
+  {
+    "name": "recovery preserves tracked camera local pose",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "interaction teardown preserves simulator and UI maps",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Park interaction map re-enabled",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 1 Ridge panorama bench: reachable prompt candidate",
+    "pass": true,
+    "detail": "candidate=Ridge panorama bench"
+  },
+  {
+    "name": "cycle 1 Ridge panorama bench: coordinator sits and suspends locomotion",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 1 Ridge panorama bench: close stands and releases occupancy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 1 Fountain bench 39: reachable prompt candidate",
+    "pass": true,
+    "detail": "candidate=Fountain bench 39"
+  },
+  {
+    "name": "cycle 1 Fountain bench 39: coordinator sits and suspends locomotion",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 1 Fountain bench 39: close stands and releases occupancy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 1 Garden west bench: reachable prompt candidate",
+    "pass": true,
+    "detail": "candidate=Garden west bench"
+  },
+  {
+    "name": "cycle 1 Garden west bench: coordinator sits and suspends locomotion",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 1 Garden west bench: close stands and releases occupancy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 1 Lake overlook bench: reachable prompt candidate",
+    "pass": true,
+    "detail": "candidate=Lake overlook bench"
+  },
+  {
+    "name": "cycle 1 Lake overlook bench: coordinator sits and suspends locomotion",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 1 Lake overlook bench: close stands and releases occupancy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 1 Fountain bench 51: reachable prompt candidate",
+    "pass": true,
+    "detail": "candidate=Fountain bench 51"
+  },
+  {
+    "name": "cycle 1 Fountain bench 51: coordinator sits and suspends locomotion",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 1 Fountain bench 51: close stands and releases occupancy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 2 Ridge panorama bench: reachable prompt candidate",
+    "pass": true,
+    "detail": "candidate=Ridge panorama bench"
+  },
+  {
+    "name": "cycle 2 Ridge panorama bench: coordinator sits and suspends locomotion",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 2 Ridge panorama bench: close stands and releases occupancy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 2 Fountain bench 39: reachable prompt candidate",
+    "pass": true,
+    "detail": "candidate=Fountain bench 39"
+  },
+  {
+    "name": "cycle 2 Fountain bench 39: coordinator sits and suspends locomotion",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 2 Fountain bench 39: close stands and releases occupancy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 2 Garden west bench: reachable prompt candidate",
+    "pass": true,
+    "detail": "candidate=Garden west bench"
+  },
+  {
+    "name": "cycle 2 Garden west bench: coordinator sits and suspends locomotion",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 2 Garden west bench: close stands and releases occupancy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 2 Lake overlook bench: reachable prompt candidate",
+    "pass": true,
+    "detail": "candidate=Lake overlook bench"
+  },
+  {
+    "name": "cycle 2 Lake overlook bench: coordinator sits and suspends locomotion",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 2 Lake overlook bench: close stands and releases occupancy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 2 Fountain bench 51: reachable prompt candidate",
+    "pass": true,
+    "detail": "candidate=Fountain bench 51"
+  },
+  {
+    "name": "cycle 2 Fountain bench 51: coordinator sits and suspends locomotion",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "cycle 2 Fountain bench 51: close stands and releases occupancy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "other benches remain available after cycles",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "coordinator remains enabled after repeat cycles",
+    "pass": true,
+    "detail": ""
+  }
+]

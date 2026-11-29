@@ -1,0 +1,57 @@
+[
+  {
+    "name": "river",
+    "url": "https://freesound.org/people/kentspublicdomain/sounds/325182/",
+    "licenseCC0": true,
+    "audio": [
+      "https://freesound.orghttps://cdn.freesound.org/previews/325/325182_5583936-lq.mp3",
+      "https://cdn.freesound.org/previews/325/325182_5583936-lq.mp3",
+      "https://cdn.freesound.org/previews/325/325182_5583936-lq.ogg",
+      "https://cdn.freesound.org/previews/325/325182_5583936-hq.mp3"
+    ]
+  },
+  {
+    "name": "wind",
+    "url": "https://freesound.org/people/florianreichelt/sounds/459977/",
+    "licenseCC0": true,
+    "audio": [
+      "https://freesound.orghttps://cdn.freesound.org/previews/459/459977_6253486-lq.mp3",
+      "https://cdn.freesound.org/previews/459/459977_6253486-lq.mp3",
+      "https://cdn.freesound.org/previews/459/459977_6253486-lq.ogg",
+      "https://cdn.freesound.org/previews/459/459977_6253486-hq.mp3"
+    ]
+  },
+  {
+    "name": "bird",
+    "url": "https://freesound.org/people/swiftoid/sounds/182507/",
+    "licenseCC0": true,
+    "audio": [
+      "https://freesound.orghttps://cdn.freesound.org/previews/182/182507_854782-lq.mp3",
+      "https://cdn.freesound.org/previews/182/182507_854782-lq.mp3",
+      "https://cdn.freesound.org/previews/182/182507_854782-lq.ogg",
+      "https://cdn.freesound.org/previews/182/182507_854782-hq.mp3"
+    ]
+  },
+  {
+    "name": "gravel",
+    "url": "https://freesound.org/people/soundmary/sounds/117627/",
+    "licenseCC0": true,
+    "audio": [
+      "https://freesound.orghttps://cdn.freesound.org/previews/117/117627_1160789-lq.mp3",
+      "https://cdn.freesound.org/previews/117/117627_1160789-lq.mp3",
+      "https://cdn.freesound.org/previews/117/117627_1160789-lq.ogg",
+      "https://cdn.freesound.org/previews/117/117627_1160789-hq.mp3"
+    ]
+  },
+  {
+    "name": "wood",
+    "url": "https://freesound.org/people/florianreichelt/sounds/459970/",
+    "licenseCC0": true,
+    "audio": [
+      "https://freesound.orghttps://cdn.freesound.org/previews/459/459970_6253486-lq.mp3",
+      "https://cdn.freesound.org/previews/459/459970_6253486-lq.mp3",
+      "https://cdn.freesound.org/previews/459/459970_6253486-lq.ogg",
+      "https://cdn.freesound.org/previews/459/459970_6253486-hq.mp3"
+    ]
+  }
+]

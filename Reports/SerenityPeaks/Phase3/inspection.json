@@ -1,0 +1,4893 @@
+{
+  "scene": "Assets/VirtualPark_Main.unity",
+  "dirty": false,
+  "hierarchy": [
+    {
+      "name": "Directional Light",
+      "parent": "ROOT",
+      "active": true,
+      "pos": "(0.00, 3.00, 0.00)",
+      "rot": "(29.00, 322.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.Light",
+        "UnityEngine.Rendering.Universal.UniversalAdditionalLightData"
+      ]
+    },
+    {
+      "name": "XR Origin (VR)",
+      "parent": "ROOT",
+      "active": true,
+      "pos": "(0.00, 0.15, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "Unity.XR.CoreUtils.XROrigin",
+        "UnityEngine.XR.Interaction.Toolkit.Inputs.InputActionManager",
+        "UnityEngine.CharacterController",
+        "UnityEngine.XR.Interaction.Toolkit.Inputs.XRInputModalityManager"
+      ]
+    },
+    {
+      "name": "Camera Offset",
+      "parent": "XR Origin (VR)",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Main Camera",
+      "parent": "Camera Offset",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.Camera",
+        "UnityEngine.AudioListener",
+        "UnityEngine.Rendering.Universal.UniversalAdditionalCameraData",
+        "UnityEngine.InputSystem.XR.TrackedPoseDriver"
+      ]
+    },
+    {
+      "name": "Gaze Interactor",
+      "parent": "Camera Offset",
+      "active": false,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.XRGazeInteractor",
+        "UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets.GazeInputManager",
+        "UnityEngine.InputSystem.XR.TrackedPoseDriver"
+      ]
+    },
+    {
+      "name": "Gaze Stabilized",
+      "parent": "Camera Offset",
+      "active": false,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Inputs.XRTransformStabilizer"
+      ]
+    },
+    {
+      "name": "Gaze Stabilized Attach",
+      "parent": "Gaze Stabilized",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Left Controller",
+      "parent": "Camera Offset",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets.ControllerInputActionManager",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.XRInteractionGroup",
+        "UnityEngine.XR.Interaction.Toolkit.Inputs.Haptics.HapticImpulsePlayer",
+        "UnityEngine.InputSystem.XR.TrackedPoseDriver"
+      ]
+    },
+    {
+      "name": "Poke Interactor",
+      "parent": "Left Controller",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.XRPokeInteractor",
+        "UnityEngine.XR.Interaction.Toolkit.Feedback.SimpleHapticFeedback"
+      ]
+    },
+    {
+      "name": "Poke Point",
+      "parent": "Poke Interactor",
+      "active": true,
+      "pos": "(0.00, 1.80, -21.99)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Pinch_Pointer_LOD0",
+      "parent": "Poke Point",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(90.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.SkinnedMeshRenderer"
+      ]
+    },
+    {
+      "name": "Poke Point Affordances",
+      "parent": "Poke Interactor",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Poke",
+      "parent": "Poke Point Affordances",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.State.XRInteractorAffordanceStateProvider",
+        "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.Rendering.MaterialPropertyBlockHelper",
+        "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.Receiver.Rendering.ColorMaterialPropertyAffordanceReceiver"
+      ]
+    },
+    {
+      "name": "NearFar",
+      "parent": "Poke Point Affordances",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.State.XRInteractorAffordanceStateProvider",
+        "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.Rendering.MaterialPropertyBlockHelper",
+        "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.Receiver.Rendering.ColorMaterialPropertyAffordanceReceiver"
+      ]
+    },
+    {
+      "name": "Near-Far Interactor",
+      "parent": "Left Controller",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.NearFarInteractor",
+        "UnityEngine.XR.Interaction.Toolkit.Attachment.InteractionAttachController",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.Casters.SphereInteractionCaster",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.Casters.CurveInteractionCaster",
+        "UnityEngine.XR.Interaction.Toolkit.Feedback.SimpleHapticFeedback"
+      ]
+    },
+    {
+      "name": "LineVisual",
+      "parent": "Near-Far Interactor",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.Visuals.CurveVisualController",
+        "UnityEngine.LineRenderer",
+        "UnityEngine.Rendering.SortingGroup"
+      ]
+    },
+    {
+      "name": "Teleport Interactor",
+      "parent": "Left Controller",
+      "active": true,
+      "pos": "(0.00, 1.78, -22.04)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.XRRayInteractor",
+        "UnityEngine.LineRenderer",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.Visuals.XRInteractorLineVisual",
+        "UnityEngine.Rendering.SortingGroup",
+        "UnityEngine.XR.Interaction.Toolkit.Feedback.SimpleHapticFeedback"
+      ]
+    },
+    {
+      "name": "Left Controller Visual",
+      "parent": "Left Controller",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.05)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets.ControllerAnimator"
+      ]
+    },
+    {
+      "name": "UniversalController",
+      "parent": "Left Controller Visual",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.05)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Bumper",
+      "parent": "UniversalController",
+      "active": true,
+      "pos": "(0.01, 1.77, -22.08)",
+      "rot": "(0.00, 165.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Button_Home",
+      "parent": "UniversalController",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.07)",
+      "rot": "(21.18, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Controller_Base",
+      "parent": "UniversalController",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.05)",
+      "rot": "(270.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "TouchPad",
+      "parent": "UniversalController",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.04)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Trigger",
+      "parent": "UniversalController",
+      "active": true,
+      "pos": "(0.00, 1.79, -22.03)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "XRController_Thumbstick_Buttons",
+      "parent": "UniversalController",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.05)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Button_A",
+      "parent": "XRController_Thumbstick_Buttons",
+      "active": true,
+      "pos": "(0.01, 1.80, -22.06)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Button_B",
+      "parent": "XRController_Thumbstick_Buttons",
+      "active": true,
+      "pos": "(0.01, 1.80, -22.04)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "ThumbStick",
+      "parent": "XRController_Thumbstick_Buttons",
+      "active": true,
+      "pos": "(-0.01, 1.80, -22.04)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "ThumbStick_Base",
+      "parent": "XRController_Thumbstick_Buttons",
+      "active": true,
+      "pos": "(-0.01, 1.80, -22.04)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Left Controller Teleport Stabilized Origin",
+      "parent": "Camera Offset",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Inputs.XRTransformStabilizer"
+      ]
+    },
+    {
+      "name": "Left Controller Stabilized Attach",
+      "parent": "Left Controller Teleport Stabilized Origin",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Right Controller",
+      "parent": "Camera Offset",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets.ControllerInputActionManager",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.XRInteractionGroup",
+        "UnityEngine.XR.Interaction.Toolkit.Inputs.Haptics.HapticImpulsePlayer",
+        "UnityEngine.InputSystem.XR.TrackedPoseDriver"
+      ]
+    },
+    {
+      "name": "Poke Interactor",
+      "parent": "Right Controller",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.XRPokeInteractor",
+        "UnityEngine.XR.Interaction.Toolkit.Feedback.SimpleHapticFeedback"
+      ]
+    },
+    {
+      "name": "Poke Point",
+      "parent": "Poke Interactor",
+      "active": true,
+      "pos": "(0.00, 1.80, -21.99)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Pinch_Pointer_LOD0",
+      "parent": "Poke Point",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(90.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.SkinnedMeshRenderer"
+      ]
+    },
+    {
+      "name": "Poke Point Affordances",
+      "parent": "Poke Interactor",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Poke",
+      "parent": "Poke Point Affordances",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.State.XRInteractorAffordanceStateProvider",
+        "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.Rendering.MaterialPropertyBlockHelper",
+        "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.Receiver.Rendering.ColorMaterialPropertyAffordanceReceiver"
+      ]
+    },
+    {
+      "name": "NearFar",
+      "parent": "Poke Point Affordances",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.State.XRInteractorAffordanceStateProvider",
+        "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.Rendering.MaterialPropertyBlockHelper",
+        "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.Receiver.Rendering.ColorMaterialPropertyAffordanceReceiver"
+      ]
+    },
+    {
+      "name": "Near-Far Interactor",
+      "parent": "Right Controller",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.NearFarInteractor",
+        "UnityEngine.XR.Interaction.Toolkit.Attachment.InteractionAttachController",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.Casters.SphereInteractionCaster",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.Casters.CurveInteractionCaster",
+        "UnityEngine.XR.Interaction.Toolkit.Feedback.SimpleHapticFeedback"
+      ]
+    },
+    {
+      "name": "LineVisual",
+      "parent": "Near-Far Interactor",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.Visuals.CurveVisualController",
+        "UnityEngine.LineRenderer",
+        "UnityEngine.Rendering.SortingGroup"
+      ]
+    },
+    {
+      "name": "Teleport Interactor",
+      "parent": "Right Controller",
+      "active": true,
+      "pos": "(0.00, 1.78, -22.04)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.XRRayInteractor",
+        "UnityEngine.LineRenderer",
+        "UnityEngine.XR.Interaction.Toolkit.Interactors.Visuals.XRInteractorLineVisual",
+        "UnityEngine.Rendering.SortingGroup",
+        "UnityEngine.XR.Interaction.Toolkit.Feedback.SimpleHapticFeedback"
+      ]
+    },
+    {
+      "name": "Right Controller Visual",
+      "parent": "Right Controller",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.05)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets.ControllerAnimator"
+      ]
+    },
+    {
+      "name": "UniversalController",
+      "parent": "Right Controller Visual",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.05)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Bumper",
+      "parent": "UniversalController",
+      "active": true,
+      "pos": "(-0.01, 1.77, -22.08)",
+      "rot": "(0.00, 195.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Button_Home",
+      "parent": "UniversalController",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.07)",
+      "rot": "(21.18, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Controller_Base",
+      "parent": "UniversalController",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.05)",
+      "rot": "(270.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "TouchPad",
+      "parent": "UniversalController",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.04)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Trigger",
+      "parent": "UniversalController",
+      "active": true,
+      "pos": "(0.00, 1.79, -22.03)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "XRController_Thumbstick_Buttons",
+      "parent": "UniversalController",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.05)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Button_A",
+      "parent": "XRController_Thumbstick_Buttons",
+      "active": true,
+      "pos": "(-0.01, 1.80, -22.06)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Button_B",
+      "parent": "XRController_Thumbstick_Buttons",
+      "active": true,
+      "pos": "(-0.01, 1.80, -22.04)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "ThumbStick",
+      "parent": "XRController_Thumbstick_Buttons",
+      "active": true,
+      "pos": "(0.01, 1.80, -22.04)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "ThumbStick_Base",
+      "parent": "XRController_Thumbstick_Buttons",
+      "active": true,
+      "pos": "(0.01, 1.80, -22.04)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Right Controller Teleport Stabilized Origin",
+      "parent": "Camera Offset",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Inputs.XRTransformStabilizer"
+      ]
+    },
+    {
+      "name": "Right Controller Stabilized Attach",
+      "parent": "Right Controller Teleport Stabilized Origin",
+      "active": true,
+      "pos": "(0.00, 1.80, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Locomotion",
+      "parent": "XR Origin (VR)",
+      "active": true,
+      "pos": "(0.00, 0.15, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.LocomotionMediator",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.XRBodyTransformer"
+      ]
+    },
+    {
+      "name": "Turn",
+      "parent": "Locomotion",
+      "active": true,
+      "pos": "(0.00, 0.15, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Turning.SnapTurnProvider",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Turning.ContinuousTurnProvider"
+      ]
+    },
+    {
+      "name": "Move",
+      "parent": "Locomotion",
+      "active": true,
+      "pos": "(0.00, 0.15, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets.DynamicMoveProvider"
+      ]
+    },
+    {
+      "name": "Grab Move",
+      "parent": "Locomotion",
+      "active": false,
+      "pos": "(0.00, 0.15, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Movement.GrabMoveProvider",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Movement.GrabMoveProvider",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Movement.TwoHandedGrabMoveProvider"
+      ]
+    },
+    {
+      "name": "Teleportation",
+      "parent": "Locomotion",
+      "active": true,
+      "pos": "(0.00, 0.15, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationProvider"
+      ]
+    },
+    {
+      "name": "Climb",
+      "parent": "Locomotion",
+      "active": true,
+      "pos": "(0.00, 0.15, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Climbing.ClimbProvider"
+      ]
+    },
+    {
+      "name": "Climb Teleport",
+      "parent": "Climb",
+      "active": true,
+      "pos": "(0.00, 0.15, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Climbing.ClimbTeleportInteractor",
+        "UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets.ClimbTeleportDestinationIndicator"
+      ]
+    },
+    {
+      "name": "Gravity",
+      "parent": "Locomotion",
+      "active": true,
+      "pos": "(0.00, 0.15, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Gravity.GravityProvider"
+      ]
+    },
+    {
+      "name": "Jump",
+      "parent": "Locomotion",
+      "active": true,
+      "pos": "(0.00, 0.15, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Jump.JumpProvider"
+      ]
+    },
+    {
+      "name": "XR Device Simulator",
+      "parent": "ROOT",
+      "active": true,
+      "pos": "(-1.16, 0.00, -1.16)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Inputs.Simulation.XRDeviceSimulator",
+        "UnityEngine.XR.Interaction.Toolkit.Inputs.Simulation.SimulatedDeviceLifecycleManager",
+        "UnityEngine.XR.Interaction.Toolkit.Inputs.Simulation.SimulatedHandExpressionManager"
+      ]
+    },
+    {
+      "name": "Park_Ground",
+      "parent": "ROOT",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Main_Path",
+      "parent": "ROOT",
+      "active": false,
+      "pos": "(0.00, 0.02, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea"
+      ]
+    },
+    {
+      "name": "Cross_path",
+      "parent": "ROOT",
+      "active": false,
+      "pos": "(0.00, 0.03, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea"
+      ]
+    },
+    {
+      "name": "Serenity Lake - expanded existing Pond",
+      "parent": "ROOT",
+      "active": true,
+      "pos": "(24.00, 0.13, 18.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "SerenityPeaks.WaterSurfaceMotion"
+      ]
+    },
+    {
+      "name": "Lake edge barrier - protects walking trail",
+      "parent": "Serenity Lake - expanded existing Pond",
+      "active": true,
+      "pos": "(24.00, 0.13, 18.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Rounded lake shore stones",
+      "parent": "Serenity Lake - expanded existing Pond",
+      "active": true,
+      "pos": "(24.00, 0.13, 18.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park",
+      "parent": "ROOT",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Phase 2 - park extent safety collider",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - river edge safety collider",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - East Falls scenic clearing",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - East South scenic clearing",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - West Falls scenic clearing",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - West South scenic clearing",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - Bridge East Approach",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - Bridge West Approach",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - River Viewpoint Link",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - Entrance River Link",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Alpine ridge 1",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-378.00, -12.00, 288.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Alpine ridge 2",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-261.00, -12.00, 504.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Alpine ridge 2 snow crown",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": false,
+      "pos": "(-31.00, 31.98, 47.00)",
+      "rot": "(0.00, 122.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Alpine ridge 3",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(27.00, -12.00, 576.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Alpine ridge 3 snow crown",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": false,
+      "pos": "(-4.00, 37.44, 53.00)",
+      "rot": "(0.00, 235.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Alpine ridge 4",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(387.00, -12.00, 468.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Alpine ridge 4 snow crown",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": false,
+      "pos": "(25.00, 32.76, 47.00)",
+      "rot": "(0.00, 348.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Alpine ridge 5",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(540.00, -12.00, 126.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Alpine ridge 5 snow crown",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": false,
+      "pos": "(47.00, 28.08, 22.00)",
+      "rot": "(0.00, 101.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Alpine ridge 6",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(486.00, -12.00, -297.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Alpine ridge 6 snow crown",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": false,
+      "pos": "(49.00, 31.20, -16.00)",
+      "rot": "(0.00, 214.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Alpine ridge 7",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(225.00, -12.00, -576.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Alpine ridge 8",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-162.00, -12.00, -612.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Alpine ridge 8 snow crown",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": false,
+      "pos": "(-4.00, 29.64, -48.00)",
+      "rot": "(0.00, 80.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Alpine ridge 9",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-504.00, -12.00, -396.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Alpine ridge 9 snow crown",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": false,
+      "pos": "(-42.00, 31.20, -34.00)",
+      "rot": "(0.00, 193.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Alpine ridge 10",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-576.00, -12.00, 27.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Misty far range 1",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-1368.00, -30.00, 1656.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Misty far range 1 snow crown",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": false,
+      "pos": "(-60.00, 36.44, 67.00)",
+      "rot": "(0.00, 21.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Misty far range 2",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-774.00, -30.00, 2016.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Misty far range 2 snow crown",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": false,
+      "pos": "(-24.00, 40.34, 76.00)",
+      "rot": "(0.00, 218.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Misty far range 3",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-45.00, -30.00, 2124.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Misty far range 3 snow crown",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": false,
+      "pos": "(19.00, 41.12, 78.00)",
+      "rot": "(0.00, 55.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Misty far range 4",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(765.00, -30.00, 1890.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Misty far range 4 snow crown",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": false,
+      "pos": "(57.00, 36.44, 64.00)",
+      "rot": "(0.00, 252.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Misty far range 5",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(1404.00, -30.00, 1224.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Misty far range 5 snow crown",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": false,
+      "pos": "(72.00, 33.32, 14.00)",
+      "rot": "(0.00, 89.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Misty far range 6",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-1692.00, -30.00, 882.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Misty far range 6 snow crown",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": false,
+      "pos": "(-73.00, 34.88, 10.00)",
+      "rot": "(0.00, 286.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Waterfall escarpment",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-29.00, -0.80, 32.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Falls western shoulder",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-42.00, -0.80, 31.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Entrance Trail",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea"
+      ]
+    },
+    {
+      "name": "Lake Loop Trail",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea"
+      ]
+    },
+    {
+      "name": "Waterfall and River Trail",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea"
+      ]
+    },
+    {
+      "name": "Ridge Viewpoint Trail",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea"
+      ]
+    },
+    {
+      "name": "Resting Garden Trail",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea"
+      ]
+    },
+    {
+      "name": "Lake East Shore Trail",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea"
+      ]
+    },
+    {
+      "name": "Creekside Clearing Trail",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea"
+      ]
+    },
+    {
+      "name": "Welcoming timber entrance",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, -14.50)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "West gate post",
+      "parent": "Welcoming timber entrance",
+      "active": true,
+      "pos": "(-3.00, 1.85, -14.50)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "East gate post",
+      "parent": "Welcoming timber entrance",
+      "active": true,
+      "pos": "(3.00, 1.85, -14.50)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Carved gate lintel",
+      "parent": "Welcoming timber entrance",
+      "active": true,
+      "pos": "(0.00, 3.72, -14.50)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gate lower brace",
+      "parent": "Welcoming timber entrance",
+      "active": true,
+      "pos": "(0.00, 3.05, -14.50)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gate timber slat",
+      "parent": "Welcoming timber entrance",
+      "active": true,
+      "pos": "(-1.80, 3.35, -14.50)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gate timber slat",
+      "parent": "Welcoming timber entrance",
+      "active": true,
+      "pos": "(-0.90, 3.35, -14.50)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gate timber slat",
+      "parent": "Welcoming timber entrance",
+      "active": true,
+      "pos": "(0.00, 3.35, -14.50)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gate timber slat",
+      "parent": "Welcoming timber entrance",
+      "active": true,
+      "pos": "(0.90, 3.35, -14.50)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gate timber slat",
+      "parent": "Welcoming timber entrance",
+      "active": true,
+      "pos": "(1.80, 3.35, -14.50)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Serenity Peaks gate sign",
+      "parent": "Welcoming timber entrance",
+      "active": true,
+      "pos": "(0.00, 4.25, -14.45)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Text - SERENITY PEAKS",
+      "parent": "Welcoming timber entrance",
+      "active": true,
+      "pos": "(0.00, 4.42, -14.31)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.RectTransform",
+        "UnityEngine.MeshRenderer",
+        "TMPro.TextMeshPro",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Text - VIRTUAL MOUNTAIN PARK",
+      "parent": "Welcoming timber entrance",
+      "active": true,
+      "pos": "(0.00, 3.97, -14.31)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.RectTransform",
+        "UnityEngine.MeshRenderer",
+        "TMPro.TextMeshPro",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Welcome information board",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(5.40, 0.05, -17.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Information board post left",
+      "parent": "Welcome information board",
+      "active": true,
+      "pos": "(4.20, 1.30, -17.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Information board post right",
+      "parent": "Welcome information board",
+      "active": true,
+      "pos": "(6.60, 1.30, -17.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Trail map board",
+      "parent": "Welcome information board",
+      "active": true,
+      "pos": "(5.40, 1.93, -17.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Text - WELCOME",
+      "parent": "Welcome information board",
+      "active": true,
+      "pos": "(5.40, 2.30, -16.89)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.RectTransform",
+        "UnityEngine.MeshRenderer",
+        "TMPro.TextMeshPro",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Text - LAKE  /  WATERFALL RIDGE VIEW  /  GARDEN",
+      "parent": "Welcome information board",
+      "active": true,
+      "pos": "(5.40, 1.77, -16.89)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.RectTransform",
+        "UnityEngine.MeshRenderer",
+        "TMPro.TextMeshPro",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Interact - hear a welcome chime",
+      "parent": "Welcome information board",
+      "active": true,
+      "pos": "(5.40, 0.83, -16.68)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.SphereCollider",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.XR.Interaction.Toolkit.Interactables.XRSimpleInteractable",
+        "SerenityPeaks.ParkInfoChime"
+      ]
+    },
+    {
+      "name": "Player start marker - Serenity Peaks entrance",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.03, -22.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "To the waterfall",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-8.20, 0.00, 10.00)",
+      "rot": "(0.00, 54.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Trail sign post",
+      "parent": "To the waterfall",
+      "active": true,
+      "pos": "(-8.20, 1.05, 10.00)",
+      "rot": "(0.00, 54.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Trail sign plank",
+      "parent": "To the waterfall",
+      "active": true,
+      "pos": "(-8.20, 1.90, 10.00)",
+      "rot": "(0.00, 54.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Text - WATERFALL  /  BRIDGE",
+      "parent": "To the waterfall",
+      "active": true,
+      "pos": "(-8.12, 1.91, 10.06)",
+      "rot": "(0.00, 54.00, 0.00)",
+      "components": [
+        "UnityEngine.RectTransform",
+        "UnityEngine.MeshRenderer",
+        "TMPro.TextMeshPro",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "To the lake",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(9.50, 0.00, 16.00)",
+      "rot": "(0.00, 308.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Trail sign post",
+      "parent": "To the lake",
+      "active": true,
+      "pos": "(9.50, 1.05, 16.00)",
+      "rot": "(0.00, 308.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Trail sign plank",
+      "parent": "To the lake",
+      "active": true,
+      "pos": "(9.50, 1.90, 16.00)",
+      "rot": "(0.00, 308.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Text - SERENITY LAKE",
+      "parent": "To the lake",
+      "active": true,
+      "pos": "(9.42, 1.91, 16.06)",
+      "rot": "(0.00, 308.00, 0.00)",
+      "components": [
+        "UnityEngine.RectTransform",
+        "UnityEngine.MeshRenderer",
+        "TMPro.TextMeshPro",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "To the ridge",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-3.50, 0.00, 18.00)",
+      "rot": "(0.00, 352.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Trail sign post",
+      "parent": "To the ridge",
+      "active": true,
+      "pos": "(-3.50, 1.05, 18.00)",
+      "rot": "(0.00, 352.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Trail sign plank",
+      "parent": "To the ridge",
+      "active": true,
+      "pos": "(-3.50, 1.90, 18.00)",
+      "rot": "(0.00, 352.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Text - RIDGE VIEWPOINT",
+      "parent": "To the ridge",
+      "active": true,
+      "pos": "(-3.51, 1.91, 18.10)",
+      "rot": "(0.00, 352.00, 0.00)",
+      "components": [
+        "UnityEngine.RectTransform",
+        "UnityEngine.MeshRenderer",
+        "TMPro.TextMeshPro",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "To the garden",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(12.40, 0.04, -12.50)",
+      "rot": "(0.00, 335.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Trail sign post",
+      "parent": "To the garden",
+      "active": true,
+      "pos": "(12.40, 1.09, -12.50)",
+      "rot": "(0.00, 335.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Trail sign plank",
+      "parent": "To the garden",
+      "active": true,
+      "pos": "(12.40, 1.94, -12.50)",
+      "rot": "(0.00, 335.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Text - RESTING GARDEN",
+      "parent": "To the garden",
+      "active": true,
+      "pos": "(12.36, 1.95, -12.40)",
+      "rot": "(0.00, 335.00, 0.00)",
+      "components": [
+        "UnityEngine.RectTransform",
+        "UnityEngine.MeshRenderer",
+        "TMPro.TextMeshPro",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Entrance stone west",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-3.00, 0.48, -25.00)",
+      "rot": "(2.83, 66.15, 14.68)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.SphereCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Entrance stone east",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(4.20, 0.31, -14.20)",
+      "rot": "(17.32, 208.38, 345.92)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.SphereCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Lake overlook bench",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(13.00, 0.17, 24.00)",
+      "rot": "(0.00, 90.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Bench seat",
+      "parent": "Lake overlook bench",
+      "active": true,
+      "pos": "(13.00, 0.72, 24.00)",
+      "rot": "(0.00, 90.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back",
+      "parent": "Lake overlook bench",
+      "active": true,
+      "pos": "(13.24, 1.22, 24.00)",
+      "rot": "(0.00, 90.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Lake overlook bench",
+      "active": true,
+      "pos": "(13.00, 0.45, 24.82)",
+      "rot": "(0.00, 90.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Lake overlook bench",
+      "active": true,
+      "pos": "(13.20, 0.99, 24.82)",
+      "rot": "(0.00, 90.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Lake overlook bench",
+      "active": true,
+      "pos": "(13.00, 0.45, 23.18)",
+      "rot": "(0.00, 90.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Lake overlook bench",
+      "active": true,
+      "pos": "(13.20, 0.99, 23.18)",
+      "rot": "(0.00, 90.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Lake east bank bench",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(34.00, 0.12, 10.00)",
+      "rot": "(0.00, 355.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Bench seat",
+      "parent": "Lake east bank bench",
+      "active": true,
+      "pos": "(34.00, 0.67, 10.00)",
+      "rot": "(0.00, 355.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back",
+      "parent": "Lake east bank bench",
+      "active": true,
+      "pos": "(33.98, 1.17, 10.24)",
+      "rot": "(0.00, 355.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Lake east bank bench",
+      "active": true,
+      "pos": "(33.18, 0.40, 9.93)",
+      "rot": "(0.00, 355.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Lake east bank bench",
+      "active": true,
+      "pos": "(33.17, 0.94, 10.13)",
+      "rot": "(0.00, 355.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Lake east bank bench",
+      "active": true,
+      "pos": "(34.82, 0.40, 10.07)",
+      "rot": "(0.00, 355.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Lake east bank bench",
+      "active": true,
+      "pos": "(34.80, 0.94, 10.27)",
+      "rot": "(0.00, 355.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Lake overlook marker",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(14.00, 0.00, 25.50)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Trail sign post",
+      "parent": "Lake overlook marker",
+      "active": true,
+      "pos": "(14.00, 1.05, 25.50)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Trail sign plank",
+      "parent": "Lake overlook marker",
+      "active": true,
+      "pos": "(14.00, 1.90, 25.50)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Text - SERENITY LAKE",
+      "parent": "Lake overlook marker",
+      "active": true,
+      "pos": "(14.00, 1.91, 25.40)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.RectTransform",
+        "UnityEngine.MeshRenderer",
+        "TMPro.TextMeshPro",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Wildflower patch stems",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch gold",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch ivory",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch coral",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Waterfall - animated mountain cascade",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-29.00, -0.62, 23.20)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "SerenityPeaks.WaterSurfaceMotion",
+        "SerenityPeaks.RiverFlowSurface"
+      ]
+    },
+    {
+      "name": "Creek flowing from the falls",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "SerenityPeaks.WaterSurfaceMotion",
+        "SerenityPeaks.RiverFlowSurface",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Falls boulder 1",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-31.00, 0.59, 21.00)",
+      "rot": "(3.71, 275.80, 10.60)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.SphereCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Falls boulder 2",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-26.00, -1.32, 19.50)",
+      "rot": "(11.69, 32.82, 1.95)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.SphereCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Falls boulder 3",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-32.00, 0.35, 25.00)",
+      "rot": "(17.65, 192.83, 2.25)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.SphereCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Falls boulder 4",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-24.00, -0.78, 15.80)",
+      "rot": "(9.80, 200.39, 9.24)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.SphereCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Waterfall spray mist",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-29.00, -0.32, 22.60)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.ParticleSystem",
+        "UnityEngine.ParticleSystemRenderer"
+      ]
+    },
+    {
+      "name": "Waterfall audio - fades with approach",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-29.00, 2.00, 22.80)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.AudioSource",
+        "SerenityPeaks.WaterfallAudioProximity"
+      ]
+    },
+    {
+      "name": "Crossing bridge - timber footbridge",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-16.00, 0.10, 11.00)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge abutment 1 1",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-12.43, -0.48, 15.44)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge abutment 1 -1",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-11.08, -0.48, 13.86)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge abutment -1 1",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-20.92, -0.48, 8.14)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge abutment -1 -1",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-19.57, -0.48, 6.56)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge rail post 14",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-12.32, 0.90, 15.93)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge rail post 13",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-13.84, 0.90, 14.62)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge rail post 12",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-15.36, 0.90, 13.32)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge rail post 11",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-16.87, 0.90, 12.02)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - continuous bridge walking surface",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-16.00, 0.27, 11.00)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationArea",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 49",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-11.45, 0.27, 14.91)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 48",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-11.64, 0.27, 14.75)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 47",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-11.83, 0.27, 14.59)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 46",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-12.02, 0.27, 14.42)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 45",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-12.21, 0.27, 14.26)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 44",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-12.40, 0.27, 14.10)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 43",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-12.59, 0.27, 13.93)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 42",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-12.78, 0.27, 13.77)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 41",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-12.97, 0.27, 13.61)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 40",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-13.16, 0.27, 13.44)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 39",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-13.35, 0.27, 13.28)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 38",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-13.54, 0.27, 13.12)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 37",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-13.73, 0.27, 12.96)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 36",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-13.91, 0.27, 12.79)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 35",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-14.10, 0.27, 12.63)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 34",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-14.29, 0.27, 12.47)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 33",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-14.48, 0.27, 12.30)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 32",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-14.67, 0.27, 12.14)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 31",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-14.86, 0.27, 11.98)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 30",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-15.05, 0.27, 11.81)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 29",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-15.24, 0.27, 11.65)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 28",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-15.43, 0.27, 11.49)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 27",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-15.62, 0.27, 11.33)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 26",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-15.81, 0.27, 11.16)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 25",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-16.00, 0.27, 11.00)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 24",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-16.19, 0.27, 10.84)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 23",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-16.38, 0.27, 10.67)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 22",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-16.57, 0.27, 10.51)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 21",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-16.76, 0.27, 10.35)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 20",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-16.95, 0.27, 10.19)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 19",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-17.14, 0.27, 10.02)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 18",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-17.33, 0.27, 9.86)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 17",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-17.52, 0.27, 9.70)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 16",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-17.71, 0.27, 9.53)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 15",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-17.90, 0.27, 9.37)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 14",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-18.09, 0.27, 9.21)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 13",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-18.27, 0.27, 9.04)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 12",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-18.46, 0.27, 8.88)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 11",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-18.65, 0.27, 8.72)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 10",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-18.84, 0.27, 8.56)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Bridge underbeam",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-16.00, 0.12, 11.00)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-19.22, 0.27, 8.23)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-19.98, 0.27, 7.58)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-19.60, 0.27, 7.90)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-20.17, 0.27, 7.41)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-19.41, 0.27, 8.07)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-20.55, 0.27, 7.09)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-20.36, 0.27, 7.25)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-19.03, 0.27, 8.39)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-19.79, 0.27, 7.74)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-18.39, 0.90, 10.71)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-19.68, 0.90, 6.07)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-21.42, 0.90, 8.10)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-10.58, 0.90, 13.90)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-16.64, 0.90, 8.68)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bridge handrail",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-16.87, 1.53, 12.02)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bridge lower rail",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-15.13, 0.82, 9.98)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-18.16, 0.90, 7.38)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-19.91, 0.90, 9.41)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-12.09, 0.90, 12.59)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-15.13, 0.90, 9.98)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-13.61, 0.90, 11.29)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bridge handrail",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-15.13, 1.53, 9.98)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bridge lower rail",
+      "parent": "Crossing bridge - timber footbridge",
+      "active": true,
+      "pos": "(-16.87, 0.82, 12.02)",
+      "rot": "(0.00, 319.31, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "High valley viewpoint",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(2.00, 1.28, 35.70)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Viewpoint timber platform",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(2.00, 1.28, 35.70)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint support post",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(-2.40, 0.51, 33.15)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint support post",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(-2.40, 0.51, 38.25)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint support post",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(6.40, 0.51, 33.15)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint support post",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(6.40, 0.51, 38.25)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint back rail",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(2.00, 1.96, 38.55)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint west rail",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(-2.82, 1.96, 35.70)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint east rail",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(6.82, 1.96, 35.70)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(-2.40, 1.63, 38.55)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(-1.15, 1.63, 38.55)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(0.10, 1.63, 38.55)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(1.35, 1.63, 38.55)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(2.60, 1.63, 38.55)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(3.85, 1.63, 38.55)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(5.10, 1.63, 38.55)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(6.35, 1.63, 38.55)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Text - VALLEY LOOKOUT",
+      "parent": "High valley viewpoint",
+      "active": true,
+      "pos": "(2.00, 1.48, 32.85)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.RectTransform",
+        "UnityEngine.MeshRenderer",
+        "TMPro.TextMeshPro",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Ridge panorama bench",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(2.00, 1.43, 37.40)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Bench seat",
+      "parent": "Ridge panorama bench",
+      "active": true,
+      "pos": "(2.00, 1.98, 37.40)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back",
+      "parent": "Ridge panorama bench",
+      "active": true,
+      "pos": "(2.00, 2.48, 37.64)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Ridge panorama bench",
+      "active": true,
+      "pos": "(1.18, 1.71, 37.40)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Ridge panorama bench",
+      "active": true,
+      "pos": "(1.18, 2.25, 37.60)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Ridge panorama bench",
+      "active": true,
+      "pos": "(2.82, 1.71, 37.40)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Ridge panorama bench",
+      "active": true,
+      "pos": "(2.82, 2.25, 37.60)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch stems",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch gold",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch ivory",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch coral",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Resting garden clearing",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(24.00, 0.00, -12.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Gazebo timber floor",
+      "parent": "Resting garden clearing",
+      "active": true,
+      "pos": "(24.00, 0.16, -12.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gazebo cedar column",
+      "parent": "Resting garden clearing",
+      "active": true,
+      "pos": "(21.50, 1.65, -14.15)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gazebo cedar column",
+      "parent": "Resting garden clearing",
+      "active": true,
+      "pos": "(21.50, 1.65, -9.85)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gazebo cedar column",
+      "parent": "Resting garden clearing",
+      "active": true,
+      "pos": "(26.50, 1.65, -14.15)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gazebo cedar column",
+      "parent": "Resting garden clearing",
+      "active": true,
+      "pos": "(26.50, 1.65, -9.85)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gazebo eave beam north",
+      "parent": "Resting garden clearing",
+      "active": true,
+      "pos": "(24.00, 3.25, -9.70)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gazebo eave beam south",
+      "parent": "Resting garden clearing",
+      "active": true,
+      "pos": "(24.00, 3.25, -14.30)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gazebo eave beam east",
+      "parent": "Resting garden clearing",
+      "active": true,
+      "pos": "(26.55, 3.25, -12.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gazebo eave beam west",
+      "parent": "Resting garden clearing",
+      "active": true,
+      "pos": "(21.45, 3.25, -12.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Gazebo pitched timber roof",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(24.00, 3.35, -12.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Garden west bench",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(-24.25, 0.16, -23.34)",
+      "rot": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Bench seat",
+      "parent": "Garden west bench",
+      "active": true,
+      "pos": "(-24.25, 0.71, -23.34)",
+      "rot": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back",
+      "parent": "Garden west bench",
+      "active": true,
+      "pos": "(-24.49, 1.21, -23.34)",
+      "rot": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Garden west bench",
+      "active": true,
+      "pos": "(-24.25, 0.44, -24.16)",
+      "rot": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Garden west bench",
+      "active": true,
+      "pos": "(-24.45, 0.98, -24.16)",
+      "rot": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Garden west bench",
+      "active": true,
+      "pos": "(-24.25, 0.44, -22.52)",
+      "rot": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Garden west bench",
+      "active": true,
+      "pos": "(-24.45, 0.98, -22.52)",
+      "rot": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Garden north bench",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(24.00, 0.02, -7.60)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Bench seat",
+      "parent": "Garden north bench",
+      "active": true,
+      "pos": "(24.00, 0.57, -7.60)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back",
+      "parent": "Garden north bench",
+      "active": true,
+      "pos": "(24.00, 1.07, -7.84)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Garden north bench",
+      "active": true,
+      "pos": "(24.82, 0.30, -7.60)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Garden north bench",
+      "active": true,
+      "pos": "(24.82, 0.84, -7.80)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Garden north bench",
+      "active": true,
+      "pos": "(23.18, 0.30, -7.60)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Garden north bench",
+      "active": true,
+      "pos": "(23.18, 0.84, -7.80)",
+      "rot": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch stems",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch gold",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch ivory",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch coral",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch stems",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch gold",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch ivory",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch coral",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Mixamo Visitor Slot - forest ranger stand-in",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(22.30, 0.00, -12.20)",
+      "rot": "(0.00, 162.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "SerenityPeaks.ParkVisitorIdle"
+      ]
+    },
+    {
+      "name": "Visitor jacket",
+      "parent": "Mixamo Visitor Slot - forest ranger stand-in",
+      "active": true,
+      "pos": "(22.30, 1.05, -12.20)",
+      "rot": "(0.00, 162.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Visitor head",
+      "parent": "Mixamo Visitor Slot - forest ranger stand-in",
+      "active": true,
+      "pos": "(22.30, 1.95, -12.20)",
+      "rot": "(0.00, 162.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Visitor left sleeve",
+      "parent": "Mixamo Visitor Slot - forest ranger stand-in",
+      "active": true,
+      "pos": "(22.70, 1.15, -12.07)",
+      "rot": "(0.00, 162.00, 347.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Visitor right sleeve",
+      "parent": "Mixamo Visitor Slot - forest ranger stand-in",
+      "active": true,
+      "pos": "(21.90, 1.15, -12.33)",
+      "rot": "(0.00, 162.00, 13.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Visitor left trouser",
+      "parent": "Mixamo Visitor Slot - forest ranger stand-in",
+      "active": true,
+      "pos": "(22.46, 0.38, -12.15)",
+      "rot": "(0.00, 162.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Visitor right trouser",
+      "parent": "Mixamo Visitor Slot - forest ranger stand-in",
+      "active": true,
+      "pos": "(22.14, 0.38, -12.25)",
+      "rot": "(0.00, 162.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Mixamo Visitor Slot - garden guest stand-in",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(26.00, 0.00, -12.50)",
+      "rot": "(0.00, 163.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "SerenityPeaks.ParkVisitorIdle"
+      ]
+    },
+    {
+      "name": "Visitor jacket",
+      "parent": "Mixamo Visitor Slot - garden guest stand-in",
+      "active": true,
+      "pos": "(26.00, 1.05, -12.50)",
+      "rot": "(0.00, 163.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Visitor head",
+      "parent": "Mixamo Visitor Slot - garden guest stand-in",
+      "active": true,
+      "pos": "(26.00, 1.95, -12.50)",
+      "rot": "(0.00, 163.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Visitor left sleeve",
+      "parent": "Mixamo Visitor Slot - garden guest stand-in",
+      "active": true,
+      "pos": "(26.40, 1.15, -12.38)",
+      "rot": "(0.00, 163.00, 347.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Visitor right sleeve",
+      "parent": "Mixamo Visitor Slot - garden guest stand-in",
+      "active": true,
+      "pos": "(25.60, 1.15, -12.62)",
+      "rot": "(0.00, 163.00, 13.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Visitor left trouser",
+      "parent": "Mixamo Visitor Slot - garden guest stand-in",
+      "active": true,
+      "pos": "(26.16, 0.38, -12.45)",
+      "rot": "(0.00, 163.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Visitor right trouser",
+      "parent": "Mixamo Visitor Slot - garden guest stand-in",
+      "active": true,
+      "pos": "(25.84, 0.38, -12.55)",
+      "rot": "(0.00, 163.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Garden welcome marker",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(20.00, 0.01, -15.80)",
+      "rot": "(0.00, 25.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Trail sign post",
+      "parent": "Garden welcome marker",
+      "active": true,
+      "pos": "(20.00, 1.06, -15.80)",
+      "rot": "(0.00, 25.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Trail sign plank",
+      "parent": "Garden welcome marker",
+      "active": true,
+      "pos": "(20.00, 1.91, -15.80)",
+      "rot": "(0.00, 25.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Text - REST  /  WILDFLOWERS",
+      "parent": "Garden welcome marker",
+      "active": true,
+      "pos": "(20.04, 1.92, -15.70)",
+      "rot": "(0.00, 25.00, 0.00)",
+      "components": [
+        "UnityEngine.RectTransform",
+        "UnityEngine.MeshRenderer",
+        "TMPro.TextMeshPro",
+        "UnityEngine.MeshFilter"
+      ]
+    },
+    {
+      "name": "Pine forest - combined tree meshes",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Pine tree trunks",
+      "parent": "Pine forest - combined tree meshes",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Pine crowns",
+      "parent": "Pine forest - combined tree meshes",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Fern and berry shrubs",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Meadow boulders and trail stones",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "Wildflower patch stems",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch gold",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch ivory",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch coral",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch stems",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch gold",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch ivory",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Wildflower patch coral",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Phase 2 - playground equipment (interim procedural)",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(17.00, 0.04, -29.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ]
+    },
+    {
+      "name": "Compacted playground surface",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(17.00, 0.10, -29.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Swing A-frame",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(12.00, 1.56, -29.75)",
+      "rot": "(28.52, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Swing A-frame",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(12.00, 1.56, -28.25)",
+      "rot": "(331.48, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Swing brace",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(12.00, 1.04, -29.00)",
+      "rot": "(90.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Swing A-frame",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(16.00, 1.56, -29.75)",
+      "rot": "(28.52, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Swing A-frame",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(16.00, 1.56, -28.25)",
+      "rot": "(331.48, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Swing brace",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(16.00, 1.04, -29.00)",
+      "rot": "(90.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Swing crossbeam",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(14.00, 2.94, -29.00)",
+      "rot": "(0.00, 0.00, 270.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Swing seat",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(13.00, 0.62, -29.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Swing suspension",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(12.74, 1.75, -29.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Swing suspension",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(13.26, 1.75, -29.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Swing seat",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(15.00, 0.62, -29.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Swing suspension",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(14.74, 1.75, -29.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Swing suspension",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(15.26, 1.75, -29.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Slide support post",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(20.20, 1.16, -29.70)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Slide support post",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(20.20, 1.16, -28.30)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Slide support post",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(21.60, 1.16, -29.70)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Slide support post",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(21.60, 1.16, -28.30)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Slide platform",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(20.90, 1.64, -29.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Platform handrail",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(20.10, 2.34, -29.00)",
+      "rot": "(90.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Slide side rail",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(20.42, 1.16, -26.68)",
+      "rot": "(64.61, 180.00, 180.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Platform handrail",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(21.70, 2.34, -29.00)",
+      "rot": "(90.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Slide side rail",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(21.38, 1.16, -26.68)",
+      "rot": "(64.61, 180.00, 180.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Slide chute",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(20.90, 0.96, -26.70)",
+      "rot": "(25.40, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Access stair",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(20.90, 0.33, -31.50)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Access stair",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(20.90, 0.62, -31.16)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Access stair",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(20.90, 0.91, -30.82)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Access stair",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(20.90, 1.20, -30.48)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Access stair",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "active": true,
+      "pos": "(20.90, 1.49, -30.14)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ]
+    },
+    {
+      "name": "Phase 2 - playground approach",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ]
+    },
+    {
+      "name": "XR Interaction Manager",
+      "parent": "ROOT",
+      "active": true,
+      "pos": "(0.00, 0.00, 0.00)",
+      "rot": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.XRInteractionManager"
+      ]
+    }
+  ],
+  "models": [
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Models/Primitive_Blaster.fbx",
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Models/Primitive_Blaster_Long.fbx",
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Models/Primitive_Cylinder.fbx",
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Models/Primitive_Pyramid.fbx",
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Models/Primitive_Tapered_Cylinder.fbx",
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Models/Primitive_Torus.fbx",
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Models/Primitive_Torus_Cut.fbx",
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Models/PushButton.fbx",
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/BlinkVisual.fbx",
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/Pinch_Pointer_LOD0.fbx",
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/Primitive_Cylinder.fbx",
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/Primitive_Wedge.fbx",
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/Reticle_Torus.fbx",
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/TunnelingVignette/TunnelingVignetteHemisphere.fbx"
+  ],
+  "clips": [
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Animations/ArrowBounce.anim"
+  ]
+}

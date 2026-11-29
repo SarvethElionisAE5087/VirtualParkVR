@@ -1,0 +1,631 @@
+{
+  "kind": "Static serialized geometry checks; NOT Unity physics, rendering, input or headset tests",
+  "passed": true,
+  "failures": [],
+  "checks": [
+    {
+      "check": "Every original scene object/component ID retained",
+      "passed": true
+    },
+    {
+      "check": "Assets/a.unity byte-identical",
+      "passed": true
+    },
+    {
+      "check": "Assets/Scenes/SampleScene.unity byte-identical",
+      "passed": true
+    },
+    {
+      "check": "All original package versions preserved",
+      "passed": true
+    },
+    {
+      "check": "Only Editor connection package added",
+      "passed": true
+    },
+    {
+      "check": "All ProjectSettings byte-identical",
+      "passed": true
+    },
+    {
+      "check": "XR hierarchy/components preserved except spawn height and camera far clip",
+      "passed": true,
+      "detail": [
+        "22497140",
+        "1246068574"
+      ]
+    },
+    {
+      "check": "One serialized camera",
+      "passed": true
+    },
+    {
+      "check": "One serialized AudioListener",
+      "passed": true
+    },
+    {
+      "check": "Alpineridge1 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 13.782646497772232
+      }
+    },
+    {
+      "check": "Alpineridge10 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 23.4013771490944
+      }
+    },
+    {
+      "check": "Alpineridge2 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 16.40251968253455
+      }
+    },
+    {
+      "check": "Alpineridge3 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 18.275570555446418
+      }
+    },
+    {
+      "check": "Alpineridge4 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 20.250015747171872
+      }
+    },
+    {
+      "check": "Alpineridge5 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 19.250135757899276
+      }
+    },
+    {
+      "check": "Alpineridge6 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 18.275570186107238
+      }
+    },
+    {
+      "check": "Alpineridge7 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 24.50248799620005
+      }
+    },
+    {
+      "check": "Alpineridge8 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 26.780632270867407
+      }
+    },
+    {
+      "check": "Alpineridge9 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 20.249986377318038
+      }
+    },
+    {
+      "check": "AlpineRiver mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6885,
+        "triangles": 12928,
+        "minDoubleArea": 0.028180204853398002
+      }
+    },
+    {
+      "check": "Bridge East Approach mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 56,
+        "triangles": 84,
+        "minDoubleArea": 0.18075648138419553
+      }
+    },
+    {
+      "check": "Bridge West Approach mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 56,
+        "triangles": 84,
+        "minDoubleArea": 0.18059112799068885
+      }
+    },
+    {
+      "check": "EastBankTrail mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 1400,
+        "triangles": 2388,
+        "minDoubleArea": 0.0896261449927528
+      }
+    },
+    {
+      "check": "EastFallsClearing mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 66,
+        "triangles": 64,
+        "minDoubleArea": 0.3538388779355487
+      }
+    },
+    {
+      "check": "EastSouthClearing mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 66,
+        "triangles": 64,
+        "minDoubleArea": 0.3540535124757076
+      }
+    },
+    {
+      "check": "Entrance River Link mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 140,
+        "triangles": 228,
+        "minDoubleArea": 0.13149202928976347
+      }
+    },
+    {
+      "check": "EntranceTrail mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 651,
+        "triangles": 1104,
+        "minDoubleArea": 0.1672643758134558
+      }
+    },
+    {
+      "check": "Fallswesternshoulder mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 2401,
+        "triangles": 4608,
+        "minDoubleArea": 0.14062534792404302
+      }
+    },
+    {
+      "check": "LakeEastShoreTrail mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 455,
+        "triangles": 768,
+        "minDoubleArea": 0.00524969024743691
+      }
+    },
+    {
+      "check": "LakeLoopTrail mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 357,
+        "triangles": 600,
+        "minDoubleArea": 0.0666070313537699
+      }
+    },
+    {
+      "check": "Mistyfarrange1 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 98.01004407010541
+      }
+    },
+    {
+      "check": "Mistyfarrange2 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 89.30255743987142
+      }
+    },
+    {
+      "check": "Mistyfarrange3 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 107.12253558060642
+      }
+    },
+    {
+      "check": "Mistyfarrange4 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 89.30255666064079
+      }
+    },
+    {
+      "check": "Mistyfarrange5 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 77.00054569633339
+      }
+    },
+    {
+      "check": "Mistyfarrange6 mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 6561,
+        "triangles": 12800,
+        "minDoubleArea": 77.00054566412884
+      }
+    },
+    {
+      "check": "ParkExtentCollider mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 960,
+        "triangles": 1904,
+        "minDoubleArea": 8.369704867613109
+      }
+    },
+    {
+      "check": "RelocatedBoulders mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 35281,
+        "triangles": 52608,
+        "minDoubleArea": 0.0004423657976553503
+      }
+    },
+    {
+      "check": "RelocatedCrowns mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 4635,
+        "triangles": 4326,
+        "minDoubleArea": 0.7425735709565697
+      }
+    },
+    {
+      "check": "RelocatedShrubs mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 27972,
+        "triangles": 41728,
+        "minDoubleArea": 0.0021645298486236307
+      }
+    },
+    {
+      "check": "RelocatedTrunks mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 9064,
+        "triangles": 8240,
+        "minDoubleArea": 0.013627221778733656
+      }
+    },
+    {
+      "check": "RestingGardenTrail mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 490,
+        "triangles": 828,
+        "minDoubleArea": 0.05829534766525324
+      }
+    },
+    {
+      "check": "RidgeViewpointTrail mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 469,
+        "triangles": 792,
+        "minDoubleArea": 0.1275339342594286
+      }
+    },
+    {
+      "check": "River Viewpoint Link mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 91,
+        "triangles": 144,
+        "minDoubleArea": 0.12366850905679111
+      }
+    },
+    {
+      "check": "RiverEdgeSafetyCollider mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 3048,
+        "triangles": 3048,
+        "minDoubleArea": 0.0727407926186737
+      }
+    },
+    {
+      "check": "SideLake mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 2580,
+        "triangles": 4736,
+        "minDoubleArea": 0.00627325866908173
+      }
+    },
+    {
+      "check": "ValleyTerrain mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 63865,
+        "triangles": 126720,
+        "minDoubleArea": 0.49905115185538307
+      }
+    },
+    {
+      "check": "Waterfallescarpment mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 2401,
+        "triangles": 4608,
+        "minDoubleArea": 0.20250034817400986
+      }
+    },
+    {
+      "check": "WestBankTrail mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 1400,
+        "triangles": 2388,
+        "minDoubleArea": 0.00185903587125937
+      }
+    },
+    {
+      "check": "WestFallsClearing mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 66,
+        "triangles": 64,
+        "minDoubleArea": 0.35384388050863386
+      }
+    },
+    {
+      "check": "WestSouthClearing mesh validity",
+      "passed": true,
+      "detail": {
+        "vertices": 66,
+        "triangles": 64,
+        "minDoubleArea": 0.35407293832229075
+      }
+    },
+    {
+      "check": "EastBankTrail longitudinal grade below 18 degrees",
+      "passed": true,
+      "detail": 2.1153784018604562
+    },
+    {
+      "check": "EastBankTrail centreline outside river",
+      "passed": true,
+      "detail": 2.6580225132586905
+    },
+    {
+      "check": "WestBankTrail longitudinal grade below 18 degrees",
+      "passed": true,
+      "detail": 2.370711364552958
+    },
+    {
+      "check": "WestBankTrail centreline outside river",
+      "passed": true,
+      "detail": 2.6817241573709927
+    },
+    {
+      "check": "EntranceTrail longitudinal grade below 18 degrees",
+      "passed": true,
+      "detail": 0.6226847583538977
+    },
+    {
+      "check": "EntranceTrail centreline outside river",
+      "passed": true,
+      "detail": 5.279702341551575
+    },
+    {
+      "check": "LakeLoopTrail longitudinal grade below 18 degrees",
+      "passed": true,
+      "detail": 0.32076688740584025
+    },
+    {
+      "check": "LakeLoopTrail centreline outside river",
+      "passed": true,
+      "detail": 7.879302508272091
+    },
+    {
+      "check": "RidgeViewpointTrail longitudinal grade below 18 degrees",
+      "passed": true,
+      "detail": 10.772490938207305
+    },
+    {
+      "check": "RidgeViewpointTrail centreline outside river",
+      "passed": true,
+      "detail": 7.879302508272091
+    },
+    {
+      "check": "RestingGardenTrail longitudinal grade below 18 degrees",
+      "passed": true,
+      "detail": 4.790098075296745
+    },
+    {
+      "check": "RestingGardenTrail centreline outside river",
+      "passed": true,
+      "detail": 5.956652313455759
+    },
+    {
+      "check": "LakeEastShoreTrail longitudinal grade below 18 degrees",
+      "passed": true,
+      "detail": 9.859594678704305
+    },
+    {
+      "check": "LakeEastShoreTrail centreline outside river",
+      "passed": true,
+      "detail": 29.59429033339631
+    },
+    {
+      "check": "Entrance River Link longitudinal grade below 18 degrees",
+      "passed": true,
+      "detail": 2.3604136206074724
+    },
+    {
+      "check": "Entrance River Link centreline outside river",
+      "passed": true,
+      "detail": 2.700000000000181
+    },
+    {
+      "check": "River Viewpoint Link longitudinal grade below 18 degrees",
+      "passed": true,
+      "detail": 0.26151377606419635
+    },
+    {
+      "check": "River Viewpoint Link centreline outside river",
+      "passed": true,
+      "detail": 3.619698602928605
+    },
+    {
+      "check": "Bridge West Approach longitudinal grade below 18 degrees",
+      "passed": true,
+      "detail": 4.640400885422894
+    },
+    {
+      "check": "Bridge West Approach centreline outside river",
+      "passed": true,
+      "detail": 3.0999999999999988
+    },
+    {
+      "check": "Bridge East Approach longitudinal grade below 18 degrees",
+      "passed": true,
+      "detail": 5.246969316241987
+    },
+    {
+      "check": "Bridge East Approach centreline outside river",
+      "passed": true,
+      "detail": 3.0999999999999988
+    },
+    {
+      "check": "All routes connected through the bridge/entrance",
+      "passed": true,
+      "detail": {
+        "unreachable": []
+      }
+    },
+    {
+      "check": "Bridge span includes both riverbanks",
+      "passed": true
+    },
+    {
+      "check": "Bridge walking width at least 2.6m",
+      "passed": true
+    },
+    {
+      "check": "Continuous deck collider top matches visual planks",
+      "passed": true,
+      "detail": 0.34500000000000003
+    },
+    {
+      "check": "Bridge collider enabled and solid",
+      "passed": true
+    },
+    {
+      "check": "No standing-height route obstruction from active box colliders",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "No route centreline buried in the waterfall cliffs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Water edges overlap into rising terrain (analytic surface check)",
+      "passed": true,
+      "detail": 0.08760267302635405
+    }
+  ],
+  "routes": {
+    "EastBankTrail": {
+      "lengthMetres": 72.75431944497208,
+      "maxGradeDegrees": 2.1153784018604562,
+      "minimumWaterEdgeDistance": 2.6580225132586905
+    },
+    "WestBankTrail": {
+      "lengthMetres": 59.89165924253377,
+      "maxGradeDegrees": 2.370711364552958,
+      "minimumWaterEdgeDistance": 2.6817241573709927
+    },
+    "EntranceTrail": {
+      "lengthMetres": 37.00796691049094,
+      "maxGradeDegrees": 0.6226847583538977,
+      "minimumWaterEdgeDistance": 5.279702341551575
+    },
+    "LakeLoopTrail": {
+      "lengthMetres": 20.38460654451664,
+      "maxGradeDegrees": 0.32076688740584025,
+      "minimumWaterEdgeDistance": 7.879302508272091
+    },
+    "RidgeViewpointTrail": {
+      "lengthMetres": 26.62207142392787,
+      "maxGradeDegrees": 10.772490938207305,
+      "minimumWaterEdgeDistance": 7.879302508272091
+    },
+    "RestingGardenTrail": {
+      "lengthMetres": 28.003657403825436,
+      "maxGradeDegrees": 4.790098075296745,
+      "minimumWaterEdgeDistance": 5.956652313455759
+    },
+    "LakeEastShoreTrail": {
+      "lengthMetres": 26.092654750979925,
+      "maxGradeDegrees": 9.859594678704305,
+      "minimumWaterEdgeDistance": 29.59429033339631
+    },
+    "Entrance River Link": {
+      "lengthMetres": 8.015773093046136,
+      "maxGradeDegrees": 2.3604136206074724,
+      "minimumWaterEdgeDistance": 2.700000000000181
+    },
+    "River Viewpoint Link": {
+      "lengthMetres": 5.1407223523043335,
+      "maxGradeDegrees": 0.26151377606419635,
+      "minimumWaterEdgeDistance": 3.619698602928605
+    },
+    "Bridge West Approach": {
+      "lengthMetres": 2.700000000000003,
+      "maxGradeDegrees": 4.640400885422894,
+      "minimumWaterEdgeDistance": 3.0999999999999988
+    },
+    "Bridge East Approach": {
+      "lengthMetres": 2.700000000000001,
+      "maxGradeDegrees": 5.246969316241987,
+      "minimumWaterEdgeDistance": 3.0999999999999988
+    }
+  }
+}

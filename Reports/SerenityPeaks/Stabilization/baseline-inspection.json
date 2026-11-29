@@ -1,0 +1,298 @@
+{
+  "playing": false,
+  "rig": [
+    {
+      "path": "XR Origin (VR)",
+      "type": "Unity.XR.CoreUtils.XROrigin",
+      "active": true,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"Unity.XR.CoreUtils::Unity.XR.CoreUtils.XROrigin\",\"m_Camera\":{\"instanceID\":0},\"m_OriginBaseGameObject\":{\"instanceID\":0},\"m_CameraFloorOffsetObject\":{\"instanceID\":0},\"m_RequestedTrackingOriginMode\":0,\"m_CameraYOffset\":1.649999976158142}}"
+    },
+    {
+      "path": "XR Origin (VR)",
+      "type": "UnityEngine.CharacterController",
+      "active": true,
+      "json": "{\"CharacterController\":{\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ProvidesContacts\":false,\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Height\":1.7000000476837159,\"m_Radius\":0.23999999463558198,\"m_SlopeLimit\":45.0,\"m_StepOffset\":0.2800000011920929,\"m_SkinWidth\":0.04500000178813934,\"m_MinMoveDistance\":0.0010000000474974514,\"m_Center\":{\"x\":0.0,\"y\":0.8500000238418579,\"z\":0.0}}}"
+    },
+    {
+      "path": "XR Origin (VR)/Camera Offset/Left Controller/Poke Interactor/Poke Point Affordances/Poke",
+      "type": "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.State.XRInteractorAffordanceStateProvider",
+      "active": true,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_TransitionDuration\":0.125,\"m_InteractorSource\":{\"instanceID\":0},\"m_IgnoreHoverEvents\":false,\"m_IgnoreSelectEvents\":false,\"m_IgnoreActivateEvents\":true,\"m_IgnoreUGUIHover\":false,\"m_IgnoreUGUISelect\":false,\"m_IgnoreXRInteractionEvents\":false,\"m_SelectClickAnimationMode\":1,\"m_ActivateClickAnimationMode\":1,\"m_ClickAnimationDuration\":0.25,\"m_ClickAnimationCurve\":{\"m_UseConstant\":true,\"m_ConstantValue\":{\"serializedVersion\":\"2\",\"m_Curve\":[{\"serializedVersion\":\"3\",\"time\":0.0,\"value\":0.0,\"inSlope\":0.0,\"outSlope\":0.0,\"tangentMode\":0,\"weightedMode\":0,\"inWeight\":0.0,\"outWeight\":0.0},{\"serializedVersion\":\"3\",\"time\":1.0,\"value\":1.0,\"inSlope\":0.0,\"outSlope\":0.0,\"tangentMode\":0,\"weightedMode\":0,\"inWeight\":0.0,\"outWeight\":0.0}],\"m_PreInfinity\":2,\"m_PostInfinity\":2,\"m_RotationOrder\":4},\"m_Variable\":{\"instanceID\":0}}}}"
+    },
+    {
+      "path": "XR Origin (VR)/Camera Offset/Left Controller/Poke Interactor/Poke Point Affordances/NearFar",
+      "type": "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.State.XRInteractorAffordanceStateProvider",
+      "active": true,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_TransitionDuration\":0.125,\"m_InteractorSource\":{\"instanceID\":0},\"m_IgnoreHoverEvents\":false,\"m_IgnoreSelectEvents\":false,\"m_IgnoreActivateEvents\":true,\"m_IgnoreUGUIHover\":false,\"m_IgnoreUGUISelect\":false,\"m_IgnoreXRInteractionEvents\":false,\"m_SelectClickAnimationMode\":1,\"m_ActivateClickAnimationMode\":1,\"m_ClickAnimationDuration\":0.25,\"m_ClickAnimationCurve\":{\"m_UseConstant\":true,\"m_ConstantValue\":{\"serializedVersion\":\"2\",\"m_Curve\":[{\"serializedVersion\":\"3\",\"time\":0.0,\"value\":0.0,\"inSlope\":0.0,\"outSlope\":0.0,\"tangentMode\":0,\"weightedMode\":0,\"inWeight\":0.0,\"outWeight\":0.0},{\"serializedVersion\":\"3\",\"time\":1.0,\"value\":1.0,\"inSlope\":0.0,\"outSlope\":0.0,\"tangentMode\":0,\"weightedMode\":0,\"inWeight\":0.0,\"outWeight\":0.0}],\"m_PreInfinity\":2,\"m_PostInfinity\":2,\"m_RotationOrder\":4},\"m_Variable\":{\"instanceID\":0}}}}"
+    },
+    {
+      "path": "XR Origin (VR)/Camera Offset/Right Controller/Poke Interactor/Poke Point Affordances/Poke",
+      "type": "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.State.XRInteractorAffordanceStateProvider",
+      "active": true,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_TransitionDuration\":0.125,\"m_InteractorSource\":{\"instanceID\":0},\"m_IgnoreHoverEvents\":false,\"m_IgnoreSelectEvents\":false,\"m_IgnoreActivateEvents\":true,\"m_IgnoreUGUIHover\":false,\"m_IgnoreUGUISelect\":false,\"m_IgnoreXRInteractionEvents\":false,\"m_SelectClickAnimationMode\":1,\"m_ActivateClickAnimationMode\":1,\"m_ClickAnimationDuration\":0.25,\"m_ClickAnimationCurve\":{\"m_UseConstant\":true,\"m_ConstantValue\":{\"serializedVersion\":\"2\",\"m_Curve\":[{\"serializedVersion\":\"3\",\"time\":0.0,\"value\":0.0,\"inSlope\":0.0,\"outSlope\":0.0,\"tangentMode\":0,\"weightedMode\":0,\"inWeight\":0.0,\"outWeight\":0.0},{\"serializedVersion\":\"3\",\"time\":1.0,\"value\":1.0,\"inSlope\":0.0,\"outSlope\":0.0,\"tangentMode\":0,\"weightedMode\":0,\"inWeight\":0.0,\"outWeight\":0.0}],\"m_PreInfinity\":2,\"m_PostInfinity\":2,\"m_RotationOrder\":4},\"m_Variable\":{\"instanceID\":0}}}}"
+    },
+    {
+      "path": "XR Origin (VR)/Camera Offset/Right Controller/Poke Interactor/Poke Point Affordances/NearFar",
+      "type": "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.State.XRInteractorAffordanceStateProvider",
+      "active": true,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_TransitionDuration\":0.125,\"m_InteractorSource\":{\"instanceID\":0},\"m_IgnoreHoverEvents\":false,\"m_IgnoreSelectEvents\":false,\"m_IgnoreActivateEvents\":true,\"m_IgnoreUGUIHover\":false,\"m_IgnoreUGUISelect\":false,\"m_IgnoreXRInteractionEvents\":false,\"m_SelectClickAnimationMode\":1,\"m_ActivateClickAnimationMode\":1,\"m_ClickAnimationDuration\":0.25,\"m_ClickAnimationCurve\":{\"m_UseConstant\":true,\"m_ConstantValue\":{\"serializedVersion\":\"2\",\"m_Curve\":[{\"serializedVersion\":\"3\",\"time\":0.0,\"value\":0.0,\"inSlope\":0.0,\"outSlope\":0.0,\"tangentMode\":0,\"weightedMode\":0,\"inWeight\":0.0,\"outWeight\":0.0},{\"serializedVersion\":\"3\",\"time\":1.0,\"value\":1.0,\"inSlope\":0.0,\"outSlope\":0.0,\"tangentMode\":0,\"weightedMode\":0,\"inWeight\":0.0,\"outWeight\":0.0}],\"m_PreInfinity\":2,\"m_PostInfinity\":2,\"m_RotationOrder\":4},\"m_Variable\":{\"instanceID\":0}}}}"
+    },
+    {
+      "path": "XR Origin (VR)/Locomotion",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.XRBodyTransformer",
+      "active": true,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_XROrigin\":{\"instanceID\":0},\"m_BodyPositionEvaluatorObject\":{\"instanceID\":0},\"m_ConstrainedBodyManipulatorObject\":{\"instanceID\":0},\"m_UseCharacterControllerIfExists\":true}}"
+    },
+    {
+      "path": "XR Origin (VR)/Locomotion/Turn",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Turning.SnapTurnProvider",
+      "active": true,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_Mediator\":{\"instanceID\":0},\"m_TransformationPriority\":0,\"m_TurnAmount\":45.0,\"m_DebounceTime\":0.5,\"m_EnableTurnLeftRight\":true,\"m_EnableTurnAround\":true,\"m_DelayTime\":0.0,\"m_LeftHandTurnInput\":{\"m_InputSourceMode\":2,\"m_InputAction\":{\"m_Name\":\"Left Hand Snap Turn\",\"m_Type\":0,\"m_ExpectedControlType\":\"Vector2\",\"m_Id\":\"536e141d-ee23-4272-b0fd-3984d1655f02\",\"m_Processors\":\"\",\"m_Interactions\":\"\",\"m_SingletonActionBindings\":[],\"m_Flags\":0,\"m_Priority\":0},\"m_InputActionReference\":{\"fileID\":-7374733323251553461,\"guid\":\"c348712bda248c246b8c49b3db54643f\",\"type\":3},\"m_ObjectReferenceObject\":{\"instanceID\":0},\"m_ManualValue\":{\"x\":0.0,\"y\":0.0}},\"m_RightHandTurnInput\":{\"m_InputSourceMode\":2,\"m_InputAction\":{\"m_Name\":\"Right Hand Snap Turn\",\"m_Type\":0,\"m_ExpectedControlType\":\"Vector2\",\"m_Id\":\"b17ca378-4740-48c7-abe1-7f35bce317e9\",\"m_Processors\":\"\",\"m_Interactions\":\"\",\"m_SingletonActionBindings\":[],\"m_Flags\":0,\"m_Priority\":0},\"m_InputActionReference\":{\"fileID\":-8525429354371678379,\"guid\":\"c348712bda248c246b8c49b3db54643f\",\"type\":3},\"m_ObjectReferenceObject\":{\"instanceID\":0},\"m_ManualValue\":{\"x\":0.0,\"y\":0.0}}}}"
+    },
+    {
+      "path": "XR Origin (VR)/Locomotion/Turn",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Turning.ContinuousTurnProvider",
+      "active": true,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_Mediator\":{\"instanceID\":0},\"m_TransformationPriority\":0,\"m_TurnSpeed\":60.0,\"m_EnableTurnLeftRight\":true,\"m_EnableTurnAround\":true,\"m_LeftHandTurnInput\":{\"m_InputSourceMode\":2,\"m_InputAction\":{\"m_Name\":\"Left Hand Turn\",\"m_Type\":0,\"m_ExpectedControlType\":\"Vector2\",\"m_Id\":\"3610965d-108d-4451-a143-a78d1ee8f9b8\",\"m_Processors\":\"\",\"m_Interactions\":\"\",\"m_SingletonActionBindings\":[],\"m_Flags\":0,\"m_Priority\":0},\"m_InputActionReference\":{\"fileID\":1010738217276881514,\"guid\":\"c348712bda248c246b8c49b3db54643f\",\"type\":3},\"m_ObjectReferenceObject\":{\"instanceID\":0},\"m_ManualValue\":{\"x\":0.0,\"y\":0.0}},\"m_RightHandTurnInput\":{\"m_InputSourceMode\":2,\"m_InputAction\":{\"m_Name\":\"Right Hand Turn\",\"m_Type\":0,\"m_ExpectedControlType\":\"Vector2\",\"m_Id\":\"eeb82678-2af4-4b6c-87fc-621bb707edc5\",\"m_Processors\":\"\",\"m_Interactions\":\"\",\"m_SingletonActionBindings\":[],\"m_Flags\":0,\"m_Priority\":0},\"m_InputActionReference\":{\"fileID\":-6493913391331992944,\"guid\":\"c348712bda248c246b8c49b3db54643f\",\"type\":3},\"m_ObjectReferenceObject\":{\"instanceID\":0},\"m_ManualValue\":{\"x\":0.0,\"y\":0.0}}}}"
+    },
+    {
+      "path": "XR Origin (VR)/Locomotion/Move",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets.DynamicMoveProvider",
+      "active": true,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_Mediator\":{\"instanceID\":0},\"m_TransformationPriority\":0,\"m_MoveSpeed\":2.5,\"m_InAirControlModifier\":0.5,\"m_EnableStrafe\":true,\"m_EnableFly\":false,\"m_ForwardSource\":{\"instanceID\":0},\"m_LeftHandMoveInput\":{\"m_InputSourceMode\":2,\"m_InputAction\":{\"m_Name\":\"Left Hand Move\",\"m_Type\":0,\"m_ExpectedControlType\":\"Vector2\",\"m_Id\":\"16c2fabb-fb1c-4a11-94d0-0b1d894b8593\",\"m_Processors\":\"\",\"m_Interactions\":\"\",\"m_SingletonActionBindings\":[],\"m_Flags\":0,\"m_Priority\":0},\"m_InputActionReference\":{\"fileID\":6972639530819350904,\"guid\":\"c348712bda248c246b8c49b3db54643f\",\"type\":3},\"m_ObjectReferenceObject\":{\"instanceID\":0},\"m_ManualValue\":{\"x\":0.0,\"y\":0.0}},\"m_RightHandMoveInput\":{\"m_InputSourceMode\":2,\"m_InputAction\":{\"m_Name\":\"Right Hand Move\",\"m_Type\":0,\"m_ExpectedControlType\":\"Vector2\",\"m_Id\":\"af2e3d83-024e-4a1f-8bc1-f97f0b4ae1d5\",\"m_Processors\":\"\",\"m_Interactions\":\"\",\"m_SingletonActionBindings\":[],\"m_Flags\":0,\"m_Priority\":0},\"m_InputActionReference\":{\"fileID\":-8198699208435500284,\"guid\":\"c348712bda248c246b8c49b3db54643f\",\"type\":3},\"m_ObjectReferenceObject\":{\"instanceID\":0},\"m_ManualValue\":{\"x\":0.0,\"y\":0.0}},\"m_UseGravity\":true,\"m_HeadTransform\":{\"instanceID\":0},\"m_LeftControllerTransform\":{\"instanceID\":0},\"m_RightControllerTransform\":{\"instanceID\":0},\"m_LeftHandMovementDirection\":0,\"m_RightHandMovementDirection\":0}}"
+    },
+    {
+      "path": "XR Origin (VR)/Locomotion/Grab Move",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Movement.GrabMoveProvider",
+      "active": false,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_Mediator\":{\"instanceID\":0},\"m_TransformationPriority\":0,\"m_EnableFreeXMovement\":true,\"m_EnableFreeYMovement\":false,\"m_EnableFreeZMovement\":true,\"m_GravityApplicationMode\":0,\"m_UseGravity\":true,\"m_ControllerTransform\":{\"instanceID\":0},\"m_EnableMoveWhileSelecting\":false,\"m_MoveFactor\":1.0,\"m_GrabMoveInput\":{\"m_InputSourceMode\":2,\"m_InputActionPerformed\":{\"m_Name\":\"Grab Move\",\"m_Type\":1,\"m_ExpectedControlType\":\"\",\"m_Id\":\"2e9a23ce-d949-4c67-9b12-7a9a35510733\",\"m_Processors\":\"\",\"m_Interactions\":\"\",\"m_SingletonActionBindings\":[],\"m_Flags\":0,\"m_Priority\":0},\"m_InputActionValue\":{\"m_Name\":\"Grab Move Value\",\"m_Type\":0,\"m_ExpectedControlType\":\"Axis\",\"m_Id\":\"3680a95b-119c-4eba-b8fe-7e0a362e460b\",\"m_Processors\":\"\",\"m_Interactions\":\"\",\"m_SingletonActionBindings\":[],\"m_Flags\":0,\"m_Priority\":0},\"m_InputActionReferencePerformed\":{\"fileID\":-3742484312079769484,\"guid\":\"c348712bda248c246b8c49b3db54643f\",\"type\":3},\"m_InputActionReferenceValue\":{\"fileID\":-3742484312079769484,\"guid\":\"c348712bda248c246b8c49b3db54643f\",\"type\":3},\"m_ObjectReferenceObject\":{\"instanceID\":0},\"m_ManualPerformed\":false,\"m_ManualValue\":0.0,\"m_ManualQueuePerformed\":false,\"m_ManualQueueWasPerformedThisFrame\":false,\"m_ManualQueueWasCompletedThisFrame\":false,\"m_ManualQueueValue\":0.0,\"m_ManualQueueTargetFrame\":0},\"m_GrabMoveAction\":{\"m_UseReference\":true,\"m_Action\":{\"m_Name\":\"Grab Move\",\"m_Type\":0,\"m_ExpectedControlType\":\"\",\"m_Id\":\"3d33edcf-0043-45cb-95a7-008204badf83\",\"m_Processors\":\"\",\"m_Interactions\":\"\",\"m_SingletonActionBindings\":[],\"m_Flags\":0,\"m_Priority\":0},\"m_Reference\":{\"instanceID\":0}}}}"
+    },
+    {
+      "path": "XR Origin (VR)/Locomotion/Grab Move",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Movement.GrabMoveProvider",
+      "active": false,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_Mediator\":{\"instanceID\":0},\"m_TransformationPriority\":0,\"m_EnableFreeXMovement\":true,\"m_EnableFreeYMovement\":false,\"m_EnableFreeZMovement\":true,\"m_GravityApplicationMode\":0,\"m_UseGravity\":true,\"m_ControllerTransform\":{\"instanceID\":0},\"m_EnableMoveWhileSelecting\":false,\"m_MoveFactor\":1.0,\"m_GrabMoveInput\":{\"m_InputSourceMode\":2,\"m_InputActionPerformed\":{\"m_Name\":\"Grab Move\",\"m_Type\":1,\"m_ExpectedControlType\":\"\",\"m_Id\":\"67220c99-f046-4e98-aa6f-d84114cad173\",\"m_Processors\":\"\",\"m_Interactions\":\"\",\"m_SingletonActionBindings\":[],\"m_Flags\":0,\"m_Priority\":0},\"m_InputActionValue\":{\"m_Name\":\"Grab Move Value\",\"m_Type\":0,\"m_ExpectedControlType\":\"Axis\",\"m_Id\":\"ed114d26-3fbf-41fc-80fa-9675240038c5\",\"m_Processors\":\"\",\"m_Interactions\":\"\",\"m_SingletonActionBindings\":[],\"m_Flags\":0,\"m_Priority\":0},\"m_InputActionReferencePerformed\":{\"fileID\":15759602096507913,\"guid\":\"c348712bda248c246b8c49b3db54643f\",\"type\":3},\"m_InputActionReferenceValue\":{\"fileID\":15759602096507913,\"guid\":\"c348712bda248c246b8c49b3db54643f\",\"type\":3},\"m_ObjectReferenceObject\":{\"instanceID\":0},\"m_ManualPerformed\":false,\"m_ManualValue\":0.0,\"m_ManualQueuePerformed\":false,\"m_ManualQueueWasPerformedThisFrame\":false,\"m_ManualQueueWasCompletedThisFrame\":false,\"m_ManualQueueValue\":0.0,\"m_ManualQueueTargetFrame\":0},\"m_GrabMoveAction\":{\"m_UseReference\":true,\"m_Action\":{\"m_Name\":\"Grab Move\",\"m_Type\":0,\"m_ExpectedControlType\":\"\",\"m_Id\":\"de56d195-bf90-4347-9982-6bf8ffa3420c\",\"m_Processors\":\"\",\"m_Interactions\":\"\",\"m_SingletonActionBindings\":[],\"m_Flags\":0,\"m_Priority\":0},\"m_Reference\":{\"instanceID\":0}}}}"
+    },
+    {
+      "path": "XR Origin (VR)/Locomotion/Grab Move",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Movement.TwoHandedGrabMoveProvider",
+      "active": false,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_Mediator\":{\"instanceID\":0},\"m_TransformationPriority\":0,\"m_EnableFreeXMovement\":true,\"m_EnableFreeYMovement\":false,\"m_EnableFreeZMovement\":true,\"m_GravityApplicationMode\":0,\"m_UseGravity\":true,\"m_LeftGrabMoveProvider\":{\"instanceID\":0},\"m_RightGrabMoveProvider\":{\"instanceID\":0},\"m_OverrideSharedSettingsOnInit\":true,\"m_MoveFactor\":1.0,\"m_RequireTwoHandsForTranslation\":false,\"m_EnableRotation\":true,\"m_EnableScaling\":false,\"m_MinimumScale\":0.20000000298023225,\"m_MaximumScale\":5.0}}"
+    },
+    {
+      "path": "XR Origin (VR)/Locomotion/Teleportation",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationProvider",
+      "active": true,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_Mediator\":{\"instanceID\":0},\"m_TransformationPriority\":20,\"m_DelayTime\":0.0}}"
+    },
+    {
+      "path": "XR Origin (VR)/Locomotion/Climb",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Climbing.ClimbProvider",
+      "active": true,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_Mediator\":{\"instanceID\":0},\"m_TransformationPriority\":0,\"m_ProvidersToDisable\":[{\"instanceID\":0},{\"instanceID\":0}],\"m_EnableGravityOnClimbEnd\":true,\"m_ClimbSettings\":{\"m_UseConstant\":true,\"m_ConstantValue\":{\"m_AllowFreeXMovement\":true,\"m_AllowFreeYMovement\":true,\"m_AllowFreeZMovement\":true},\"m_Variable\":{\"instanceID\":0}}}}"
+    },
+    {
+      "path": "XR Origin (VR)/Locomotion/Gravity",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Gravity.GravityProvider",
+      "active": true,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_Mediator\":{\"instanceID\":0},\"m_TransformationPriority\":10,\"m_UseGravity\":true,\"m_UseLocalSpaceGravity\":true,\"m_TerminalVelocity\":90.0,\"m_GravityAccelerationModifier\":1.0,\"m_UpdateCharacterControllerCenterEachFrame\":true,\"m_SphereCastRadius\":0.09000000357627869,\"m_SphereCastDistanceBuffer\":-0.05000000074505806,\"m_SphereCastLayerMask\":{\"serializedVersion\":\"2\",\"m_Bits\":51},\"m_SphereCastTriggerInteraction\":1,\"m_OnGravityLockChanged\":{\"m_PersistentCalls\":{\"m_Calls\":[]}},\"m_OnGroundedChanged\":{\"m_PersistentCalls\":{\"m_Calls\":[]}}}}"
+    },
+    {
+      "path": "XR Origin (VR)/Locomotion/Jump",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Jump.JumpProvider",
+      "active": true,
+      "json": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"\",\"m_Mediator\":{\"instanceID\":0},\"m_TransformationPriority\":0,\"m_DisableGravityDuringJump\":false,\"m_UnlimitedInAirJumps\":false,\"m_InAirJumpCount\":1,\"m_JumpForgivenessWindow\":0.25,\"m_JumpHeight\":1.25,\"m_VariableHeightJump\":true,\"m_MinJumpHoldTime\":0.10000000149011612,\"m_MaxJumpHoldTime\":0.5,\"m_EarlyOutDecelerationSpeed\":0.10000000149011612,\"m_JumpInput\":{\"m_InputSourceMode\":2,\"m_InputActionPerformed\":{\"m_Name\":\"Jump\",\"m_Type\":1,\"m_ExpectedControlType\":\"\",\"m_Id\":\"51323902-0a19-4bca-8e4c-cf66efe83803\",\"m_Processors\":\"\",\"m_Interactions\":\"\",\"m_SingletonActionBindings\":[],\"m_Flags\":0,\"m_Priority\":0},\"m_InputActionValue\":{\"m_Name\":\"Jump Value\",\"m_Type\":0,\"m_ExpectedControlType\":\"Axis\",\"m_Id\":\"45c0fbf7-4a52-45dc-9eb6-d00046973e1b\",\"m_Processors\":\"\",\"m_Interactions\":\"\",\"m_SingletonActionBindings\":[],\"m_Flags\":0,\"m_Priority\":0},\"m_InputActionReferencePerformed\":{\"fileID\":-3875704489234743591,\"guid\":\"c348712bda248c246b8c49b3db54643f\",\"type\":3},\"m_InputActionReferenceValue\":{\"fileID\":-3875704489234743591,\"guid\":\"c348712bda248c246b8c49b3db54643f\",\"type\":3},\"m_ObjectReferenceObject\":{\"instanceID\":0},\"m_ManualPerformed\":false,\"m_ManualValue\":0.0,\"m_ManualQueuePerformed\":false,\"m_ManualQueueWasPerformedThisFrame\":false,\"m_ManualQueueWasCompletedThisFrame\":false,\"m_ManualQueueValue\":0.0,\"m_ManualQueueTargetFrame\":0}}}"
+    }
+  ],
+  "signs": [
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/To the waterfall/Text - WATERFALL  /  BRIDGE",
+      "text": "WATERFALL  /  BRIDGE",
+      "position": "(-8.115, 1.910, 10.062)",
+      "localPosition": "(0.000, 1.910, 0.105)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(0.809, 0.000, 0.588)",
+      "fontSize": 1.45,
+      "rect": "(2.24, 0.36)",
+      "active": true
+    },
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/Welcoming timber entrance/Text - VIRTUAL MOUNTAIN PARK",
+      "text": "VIRTUAL MOUNTAIN PARK",
+      "position": "(0.000, 3.970, -14.310)",
+      "localPosition": "(0.000, 3.970, 0.190)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(0.000, 0.000, 1.000)",
+      "fontSize": 1.75,
+      "rect": "(5.00, 0.30)",
+      "active": true
+    },
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/Welcome information board/Text - LAKE  /  WATERFALL RIDGE VIEW  /  GARDEN",
+      "text": "LAKE  /  WATERFALL\nRIDGE VIEW  /  GARDEN",
+      "position": "(5.400, 1.767, -16.890)",
+      "localPosition": "(0.000, 1.720, 0.110)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(0.000, 0.000, 1.000)",
+      "fontSize": 1.55,
+      "rect": "(2.50, 0.62)",
+      "active": true
+    },
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/Garden welcome marker/Text - REST  /  WILDFLOWERS",
+      "text": "REST  /  WILDFLOWERS",
+      "position": "(20.044, 1.919, -15.705)",
+      "localPosition": "(0.000, 1.910, 0.105)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(0.423, 0.000, 0.906)",
+      "fontSize": 1.45,
+      "rect": "(2.24, 0.36)",
+      "active": true
+    },
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/High valley viewpoint/Text - VALLEY LOOKOUT",
+      "text": "VALLEY LOOKOUT",
+      "position": "(2.000, 1.480, 32.850)",
+      "localPosition": "(0.000, 0.200, -2.850)",
+      "rotation": "(0.00, 180.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(0.000, 0.000, -1.000)",
+      "fontSize": 2.1,
+      "rect": "(4.30, 0.42)",
+      "active": true
+    },
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Garden discovery board/Map title",
+      "text": "SERENITY PEAKS\n<size=70%>Explore • Play • Discover\nE / Select for your activity journal</size>",
+      "position": "(59.943, 5.921, 31.000)",
+      "localPosition": "(0.000, 1.300, -0.057)",
+      "rotation": "(0.00, 180.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(-1.000, 0.000, 0.000)",
+      "fontSize": 1.8,
+      "rect": "(1.05, 0.60)",
+      "active": true
+    },
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/Lake overlook marker/Text - SERENITY LAKE",
+      "text": "SERENITY LAKE",
+      "position": "(14.000, 1.910, 25.395)",
+      "localPosition": "(0.000, 1.910, 0.105)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(0.000, 0.000, -1.000)",
+      "fontSize": 1.45,
+      "rect": "(2.24, 0.36)",
+      "active": true
+    },
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/To the ridge/Text - RIDGE VIEWPOINT",
+      "text": "RIDGE VIEWPOINT",
+      "position": "(-3.515, 1.910, 18.104)",
+      "localPosition": "(0.000, 1.910, 0.105)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(-0.139, 0.000, 0.990)",
+      "fontSize": 1.45,
+      "rect": "(2.24, 0.36)",
+      "active": true
+    },
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/Mixamo Visitor Slot - forest ranger stand-in/Guide identification",
+      "text": "Park guide",
+      "position": "(3.100, 2.282, -10.700)",
+      "localPosition": "(0.000, 2.150, 0.000)",
+      "rotation": "(0.00, 180.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(0.500, 0.000, 0.866)",
+      "fontSize": 2.4,
+      "rect": "(2.40, 0.35)",
+      "active": true
+    },
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/To the garden/Text - RESTING GARDEN",
+      "text": "RESTING GARDEN",
+      "position": "(12.356, 1.950, -12.405)",
+      "localPosition": "(0.000, 1.910, 0.105)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(-0.423, 0.000, 0.906)",
+      "fontSize": 1.45,
+      "rect": "(2.24, 0.36)",
+      "active": true
+    },
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain discovery board/Map title",
+      "text": "SERENITY PEAKS\n<size=70%>Explore • Play • Discover\nE / Select for your activity journal</size>",
+      "position": "(35.557, 2.115, -10.000)",
+      "localPosition": "(0.000, 1.300, -0.057)",
+      "rotation": "(0.00, 180.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(1.000, 0.000, 0.000)",
+      "fontSize": 1.8,
+      "rect": "(1.05, 0.60)",
+      "active": true
+    },
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/Welcoming timber entrance/Text - SERENITY PEAKS",
+      "text": "SERENITY PEAKS",
+      "position": "(0.000, 4.420, -14.310)",
+      "localPosition": "(0.000, 4.420, 0.190)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(0.000, 0.000, 1.000)",
+      "fontSize": 4.0,
+      "rect": "(5.10, 0.56)",
+      "active": true
+    },
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/To the lake/Text - SERENITY LAKE",
+      "text": "SERENITY LAKE",
+      "position": "(9.417, 1.910, 16.065)",
+      "localPosition": "(0.000, 1.910, 0.105)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(-0.788, 0.000, 0.616)",
+      "fontSize": 1.45,
+      "rect": "(2.24, 0.36)",
+      "active": true
+    },
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Entrance discovery board/Map title",
+      "text": "SERENITY PEAKS\n<size=70%>Explore • Play • Discover\nE / Select for your activity journal</size>",
+      "position": "(4.657, 1.335, -21.500)",
+      "localPosition": "(0.000, 1.300, -0.057)",
+      "rotation": "(0.00, 180.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(1.000, 0.000, 0.000)",
+      "fontSize": 1.8,
+      "rect": "(1.05, 0.60)",
+      "active": true
+    },
+    {
+      "path": "SERENITY PEAKS - Virtual Mountain Park/Welcome information board/Text - WELCOME",
+      "text": "WELCOME",
+      "position": "(5.400, 2.297, -16.890)",
+      "localPosition": "(0.000, 2.250, 0.110)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "forward": "(0.000, 0.000, 1.000)",
+      "fontSize": 2.6,
+      "rect": "(2.50, 0.36)",
+      "active": true
+    }
+  ],
+  "colliders": [
+    {
+      "path": "XR Origin (VR)",
+      "type": "CharacterController",
+      "layer": 0,
+      "enabled": true,
+      "trigger": false
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "playing": true,
+  "devices": [
+    {
+      "name": "Keyboard",
+      "layout": "Keyboard"
+    },
+    {
+      "name": "Mouse",
+      "layout": "Mouse"
+    },
+    {
+      "name": "XRSimulatedHMD",
+      "layout": "XRSimulatedHMD"
+    },
+    {
+      "name": "XRSimulatedController",
+      "layout": "XRSimulatedController"
+    },
+    {
+      "name": "XRSimulatedController1",
+      "layout": "XRSimulatedController"
+    }
+  ],
+  "cameraCount": 1,
+  "listenerCount": 1,
+  "simulatorUI": [
+    {
+      "type": "XRDeviceSimulatorUI",
+      "active": true
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "routes": [
+    {
+      "name": "Fountain approach",
+      "lengthM": 16.2659931
+    },
+    {
+      "name": "Meadow discovery loop",
+      "lengthM": 129.4024
+    },
+    {
+      "name": "Lake garden link",
+      "lengthM": 29.571291
+    },
+    {
+      "name": "Woodland loop",
+      "lengthM": 104.10096
+    },
+    {
+      "name": "Playground garden link",
+      "lengthM": 17.83186
+    },
+    {
+      "name": "East downstream walk",
+      "lengthM": 19.7727432
+    },
+    {
+      "name": "West downstream walk",
+      "lengthM": 21.0378628
+    }
+  ],
+  "totalNewRouteMetres": 337.983124,
+  "broadleafTrees": 50,
+  "conifers": 68,
+  "plantPatches": 50,
+  "shaderErrors": [],
+  "compiling": false,
+  "oneScene": 1
+}

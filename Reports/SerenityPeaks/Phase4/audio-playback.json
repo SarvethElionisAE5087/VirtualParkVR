@@ -1,0 +1,42 @@
+[
+  {
+    "name": "River south ambience",
+    "length": 23.0,
+    "playing": true,
+    "nearVolume": 0.48,
+    "farVolume": 0.0,
+    "listenerRms": 0.0523026846,
+    "samplesAdvanced": 19757,
+    "passed": true
+  },
+  {
+    "name": "Pine wind ambience",
+    "length": 19.0,
+    "playing": true,
+    "nearVolume": 0.2,
+    "farVolume": 0.0,
+    "listenerRms": 0.00673536444,
+    "samplesAdvanced": 22579,
+    "passed": true
+  },
+  {
+    "name": "Bird calls - west trees",
+    "length": 4.0,
+    "playing": true,
+    "nearVolume": 0.27,
+    "farVolume": 0.0,
+    "listenerRms": 0.00240353867,
+    "samplesAdvanced": 23520,
+    "passed": true
+  },
+  {
+    "name": "Garden conversation ambience",
+    "length": 9.0,
+    "playing": true,
+    "nearVolume": 0.18,
+    "farVolume": 0.0,
+    "listenerRms": 0.00344137172,
+    "samplesAdvanced": 20698,
+    "passed": true
+  }
+]

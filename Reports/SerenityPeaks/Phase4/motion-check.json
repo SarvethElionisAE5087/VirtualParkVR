@@ -1,0 +1,83 @@
+{
+  "framesAdvanced": 223,
+  "method": "Play Mode; AlwaysAnimate temporarily used because batch mode has no continuously rendering Game View",
+  "results": [
+    {
+      "name": "Visitor - east river walker",
+      "metresMoved": 2.87032914,
+      "boneAngleChanged": 34.15353,
+      "bonePositionChanged": 0.009348957,
+      "patrolReady": true
+    },
+    {
+      "name": "Visitor - garden conversation A",
+      "metresMoved": 0.0,
+      "boneAngleChanged": 75.24861,
+      "bonePositionChanged": 0.008543874,
+      "patrolReady": false
+    },
+    {
+      "name": "Visitor - lake bench reader",
+      "metresMoved": 0.0,
+      "boneAngleChanged": 12.2385988,
+      "bonePositionChanged": 0.00739882654,
+      "patrolReady": false
+    },
+    {
+      "name": "Visitor - entrance walker",
+      "metresMoved": 0.7539818,
+      "boneAngleChanged": 46.87279,
+      "bonePositionChanged": 0.178573862,
+      "patrolReady": true
+    },
+    {
+      "name": "Visitor - garden bench rest",
+      "metresMoved": 0.0,
+      "boneAngleChanged": 12.2385988,
+      "bonePositionChanged": 0.00739882654,
+      "patrolReady": false
+    },
+    {
+      "name": "Visitor - lakeside walker",
+      "metresMoved": 2.001302,
+      "boneAngleChanged": 33.45987,
+      "bonePositionChanged": 0.128928423,
+      "patrolReady": true
+    },
+    {
+      "name": "Visitor - river observer",
+      "metresMoved": 0.0,
+      "boneAngleChanged": 8.38314152,
+      "bonePositionChanged": 0.0352441072,
+      "patrolReady": false
+    },
+    {
+      "name": "Visitor - garden conversation B",
+      "metresMoved": 0.0,
+      "boneAngleChanged": 4.80693245,
+      "bonePositionChanged": 0.004915598,
+      "patrolReady": false
+    },
+    {
+      "name": "Mixamo Visitor Slot - garden guest stand-in",
+      "metresMoved": 0.0,
+      "boneAngleChanged": 4.80693245,
+      "bonePositionChanged": 0.004915598,
+      "patrolReady": false
+    },
+    {
+      "name": "Mixamo Visitor Slot - forest ranger stand-in",
+      "metresMoved": 0.0,
+      "boneAngleChanged": 0.857743859,
+      "bonePositionChanged": 0.001199126,
+      "patrolReady": false
+    },
+    {
+      "name": "Visitor - west river walker",
+      "metresMoved": 0.0,
+      "boneAngleChanged": 5.25854635,
+      "bonePositionChanged": 0.0044977176,
+      "patrolReady": true
+    }
+  ]
+}

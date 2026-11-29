@@ -1,0 +1,9 @@
+{
+  "pass": false,
+  "method": "Queued T and W keyboard events through the existing XR Device Simulator and existing move provider; tracking remains enabled.",
+  "distance": 0.0,
+  "headTranslation": 0.0,
+  "stick": "(0.00, 0.00)",
+  "grounded": false,
+  "defaultTargets": "Primary2DAxis"
+}

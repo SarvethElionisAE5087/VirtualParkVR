@@ -1,0 +1,4 @@
+using System.IO;using System.Linq;using UnityEngine;using UnityEditor;using Newtonsoft.Json;
+public static class Phase6AssetInspect {
+ public static string Run(){var result=Directory.GetFiles("Assets/SerenityPeaks/Phase6/Environment","*.fbx",SearchOption.AllDirectories).Select(p=>p.Replace('\\','/')).Select(p=>{var g=AssetDatabase.LoadAssetAtPath<GameObject>(p);return new{path=p,meshes=g.GetComponentsInChildren<MeshFilter>(true).Select(m=>new{m.name,vertices=m.sharedMesh.vertexCount,triangles=m.sharedMesh.triangles.Length/3,bounds=m.sharedMesh.bounds.ToString(),position=m.transform.position.ToString(),scale=m.transform.lossyScale.ToString(),materials=m.GetComponent<Renderer>().sharedMaterials.Select(mat=>new{mat.name,tex=AssetDatabase.GetAssetPath(mat.mainTexture)})})};});var json=JsonConvert.SerializeObject(result,Formatting.Indented);File.WriteAllText("Reports/SerenityPeaks/Phase6/imported-meshes.json",json);return "Mesh inventory saved";}
+}

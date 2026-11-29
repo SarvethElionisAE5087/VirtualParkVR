@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Phase3LiveQA.cs",
+      "entry": "Phase3LiveQA.Audit"
+    },
+    "result": {
+      "diagnostics": [
+        {
+          "severity": "warning",
+          "message": "'XRDeviceSimulator' is obsolete: 'XRDeviceSimulator has been marked for deprecation and will be replaced by the XRInteractionSimulator in future versions.'",
+          "line": 169,
+          "column": 59,
+          "id": "CS0618",
+          "source": "var sim=UnityEngine.Object.FindAnyObjectByType<UnityEngine.XR.Interaction.Toolkit.Inputs.Simulation.XRDeviceSimulator>();"
+        }
+      ],
+      "compileMs": 2072,
+      "executeMs": 39,
+      "assemblyName": "PipelineRunScript_Phase3LiveQA_b4d83c50094d48a3a60c899622abd048",
+      "success": true,
+      "result": "{\r\n  \"scene\": \"Assets/VirtualPark_Main.unity\",\r\n  \"compiling\": false,\r\n  \"missingScripts\": [],\r\n  \"brokenMaterials\": [],\r\n  \"origins\": 1,\r\n  \"cameras\": 1,\r\n  \"listeners\": 1,\r\n  \"eventSystems\": 1,\r\n  \"coordinators\": 1,\r\n  \"targets\": [\r\n    {\r\n      \"name\": \"Mixamo Visitor Slot - garden guest stand-in\",\r\n      \"prompt\": \"Talk to the visitor\",\r\n      \"validData\": true,\r\n      \"pageCount\": 2,\r\n      \"colliderCount\": 1,\r\n      \"managerAssigned\": true,\r\n      \"focus\": \"(26.00, 1.76, -12.50)\"\r\n    },\r\n    {\r\n      \"name\": \"Interact - hear a welcome chime\",\r\n      \"prompt\": \"Read the park information\",\r\n      \"validData\": true,\r\n      \"pageCount\": 2,\r\n      \"colliderCount\": 2,\r\n      \"managerAssigned\": true,\r\n      \"focus\": \"(5.40, 1.60, -17.15)\"\r\n    },\r\n    {\r\n      \"name\": \"Garden west bench\",\r\n      \"prompt\": \"Pause at the bench\",\r\n      \"validData\": true,\r\n      \"pageCount\": 1,\r\n      \"colliderCount\": 6,\r\n      \"managerAssigned\": true,\r\n      \"focus\": \"(-24.25, 1.06, -23.34)\"\r\n    },\r\n    {\r\n      \"name\": \"Lake overlook marker\",\r\n      \"prompt\": \"Read the waterside information\",\r\n      \"validData\": true,\r\n      \"pageCount\": 1,\r\n      \"colliderCount\": 2,\r\n      \"managerAssigned\": true,\r\n      \"focus\": \"(14.00, 1.65, 25.65)\"\r\n    },\r\n    {\r\n      \"name\": \"To the ridge\",\r\n      \"prompt\": \"Read about the mountain viewpoint\",\r\n      \"validData\": true,\r\n      \"pageCount\": 2,\r\n      \"colliderCount\": 2,\r\n      \"managerAssigned\": true,\r\n      \"focus\": \"(-3.48, 1.65, 17.85)\"\r\n    },\r\n    {\r\n      \"name\": \"Ridge panorama bench\",\r\n      \"prompt\": \"Pause at the bench\",\r\n      \"validData\": true,\r\n      \"pageCount\": 1,\r\n      \"colliderCount\": 6,\r\n      \"managerAssigned\": true,\r\n      \"focus\": \"(2.00, 2.33, 37.40)\"\r\n    },\r\n    {\r\n      \"name\": \"Mixamo Visitor Slot - forest ranger stand-in\",\r\n      \"prompt\": \"Talk to the park guide\",\r\n      \"validData\": true,\r\n      \"pageCount\": 4,\r\n      \"colliderCount\": 1,\r\n      \"managerAssigned\": true,\r\n      \"focus\": \"(3.10, 1.48, -10.70)\"\r\n    },\r\n    {\r\n      \"name\": \"To the waterfall\",\r\n      \"prompt\": \"Read about the river and bridge\",\r\n      \"validData\": true,\r\n      \"pageCount\": 2,\r\n      \"colliderCount\": 2,\r\n      \"managerAssigned\": true,\r\n      \"focus\": \"(-8.32, 1.65, 9.91)\"\r\n    }\r\n  ],\r\n  \"humanAnimationAssets\": [],\r\n  \"visitors\": [\r\n    {\r\n      \"name\": \"Mixamo Visitor Slot - garden guest stand-in\",\r\n      \"HasHumanoid\": false,\r\n      \"CanWalk\": false\r\n    },\r\n    {\r\n      \"name\": \"Mixamo Visitor Slot - forest ranger stand-in\",\r\n      \"HasHumanoid\": false,\r\n      \"CanWalk\": false\r\n    }\r\n  ],\r\n  \"nearFarUIEnabled\": [\r\n    true,\r\n    true\r\n  ]\r\n}"
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Users\\Mugesh M\\VirtualParkVR"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,12 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+// Temporary batch-only harness. Input System snapshots and restores these settings
+// on Play Mode entry/exit. Do not replace the settings object or save assets in Play Mode.
+public static class Phase6BatchQA {
+ [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+ static void Prepare(){if(!Application.isBatchMode)return;Application.targetFrameRate=60;
+  InputSystem.settings.backgroundBehavior=InputSettings.BackgroundBehavior.IgnoreFocus;
+  InputSystem.settings.editorInputBehaviorInPlayMode=InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
+  if(Keyboard.current==null)InputSystem.AddDevice<Keyboard>();if(Mouse.current==null)InputSystem.AddDevice<Mouse>();
+ }
+}

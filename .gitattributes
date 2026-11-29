@@ -1,0 +1,4 @@
+# Only the large binary imports that exceed GitHub's ordinary Git file limit.
+Assets/SerenityPeaks/Phase6/Environment/fir_tree_01/fir_tree_01.fbx filter=lfs diff=lfs merge=lfs -text
+Assets/SerenityPeaks/Phase6/Environment/tree_small_02/tree_small_02.fbx filter=lfs diff=lfs merge=lfs -text
+Assets/SerenityPeaks/Phase4/Clips/m_gestic_talk_neutral_01.anim filter=lfs diff=lfs merge=lfs -text

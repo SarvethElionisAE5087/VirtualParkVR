@@ -1,0 +1,55 @@
+[
+  {
+    "name": "four butterflies move and use native wing animation",
+    "pass": true,
+    "detail": "bone degrees=132.8627",
+    "animals": [
+      {
+        "name": "Butterfly 3",
+        "Flights": 31,
+        "Travelled": 83.1079254,
+        "restsAndFlies": true
+      },
+      {
+        "name": "Butterfly 1",
+        "Flights": 31,
+        "Travelled": 85.8584442,
+        "restsAndFlies": true
+      },
+      {
+        "name": "Butterfly 2",
+        "Flights": 32,
+        "Travelled": 86.0530548,
+        "restsAndFlies": true
+      },
+      {
+        "name": "Butterfly 4",
+        "Flights": 31,
+        "Travelled": 84.03713,
+        "restsAndFlies": true
+      }
+    ]
+  },
+  {
+    "name": "watching visible butterfly completes observation",
+    "pass": true
+  },
+  {
+    "name": "close approach triggers retreat",
+    "pass": true,
+    "detail": "retreats=3"
+  },
+  {
+    "name": "visible butterfly model scale",
+    "pass": true
+  },
+  {
+    "name": "wildlife remains within flower habitats",
+    "pass": true
+  },
+  {
+    "name": "runtime frame advancement",
+    "pass": true,
+    "detail": "frames=1055"
+  }
+]

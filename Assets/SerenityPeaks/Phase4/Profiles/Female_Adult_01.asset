@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77c4db5081c4a2f46afdde81f28fba6c, type: 3}
+  m_Name: Female_Adult_01
+  m_EditorClassIdentifier: Assembly-CSharp::SerenityPeaks.ParkHumanoidProfile
+  characterPrefab: {fileID: 7589237820638997102, guid: 09ab970d4e25b094aa1eaa5b79a27125, type: 3}
+  idle: {fileID: 7400000, guid: 8651b52bb0972e443a355092f3ae100f, type: 2}
+  walking: {fileID: 7400000, guid: 79d9a3ad77b2f8644bfcac979eeb2f81, type: 2}
+  sitting: {fileID: 7400000, guid: 0f0f237fe0cfd714cb4b3a033bd5d670, type: 2}
+  talking: {fileID: 7400000, guid: 021db1950e647404d873182bd1ef46fa, type: 2}
+  waving: {fileID: 7400000, guid: 5638f8fa01c401c419748f5022fe1000, type: 2}
+  lookingAround: {fileID: 7400000, guid: 034dcc0022a03be41bbef0d753135af6, type: 2}
+  takingPhotographs: {fileID: 0}
+  walkSpeed: 0.87
+  controller: {fileID: 9100000, guid: 54527cd80e180e4498fc9800d2a97692, type: 2}
+  matchingGenericRig: 1

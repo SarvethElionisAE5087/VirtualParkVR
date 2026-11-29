@@ -1,0 +1,6 @@
+{
+  "name": "inaccessible ball inside outer bounds recovers",
+  "passed": true,
+  "resets": 1,
+  "position": "(16.81, 0.31, -25.40)"
+}

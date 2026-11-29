@@ -1,0 +1,18 @@
+[
+  {
+    "name": "ball-impact",
+    "source": "https://freesound.org/people/Blankened/sounds/505628/",
+    "license": "CC0-1.0",
+    "download": "https://cdn.freesound.org/previews/505/505628_6512859-hq.mp3",
+    "sha256": "2b18481308966a44ef146771426f9989f5ebfe784fc3a0b6fc920d8fa63f6c0b",
+    "note": "Public MP3 preview; source preserved outside Assets. Swing source is artificial foley, not a field recording."
+  },
+  {
+    "name": "swing-creak",
+    "source": "https://freesound.org/people/DanielVega/sounds/610413/",
+    "license": "CC0-1.0",
+    "download": "https://cdn.freesound.org/previews/610/610413_8253036-hq.mp3",
+    "sha256": "c092924a051067474c76165a2868c50eb8db5f3c9eb4d7a15593be2b242473d3",
+    "note": "Public MP3 preview; source preserved outside Assets. Swing source is artificial foley, not a field recording."
+  }
+]

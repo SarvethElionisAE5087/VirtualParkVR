@@ -1,0 +1,12 @@
+{
+  "pass": true,
+  "assertion": "Bounded recovery of an inaccessible approach point, followed by resumed child movement; complete pass cycles are checked separately.",
+  "travelAfterRecovery": 3.99880219,
+  "recoveredAtSeconds": 12.9496918,
+  "recoveries": 1,
+  "passesAfterRecovery": 0,
+  "seconds": 16.0496979,
+  "ball": "(18.00, 0.31, -25.20)",
+  "child": "(17.21, 0.20, -28.34)",
+  "childState": "ApproachBall"
+}

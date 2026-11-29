@@ -1,0 +1,28 @@
+[
+  {
+    "test": "No steps at rest",
+    "passed": true
+  },
+  {
+    "test": "Gravel movement produces discrete steps",
+    "passed": true,
+    "count": 3
+  },
+  {
+    "test": "Stopping stops further footsteps",
+    "passed": true
+  },
+  {
+    "test": "Teleport produces no footstep",
+    "passed": true
+  },
+  {
+    "test": "Turning in place produces no footstep",
+    "passed": true
+  },
+  {
+    "test": "Bridge movement selects timber recordings",
+    "passed": true,
+    "count": 3
+  }
+]

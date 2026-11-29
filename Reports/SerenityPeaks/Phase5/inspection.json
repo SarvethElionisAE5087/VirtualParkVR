@@ -1,0 +1,2064 @@
+{
+  "scene": "Assets/VirtualPark_Main.unity",
+  "unity": "6000.5.10f1",
+  "rig": "XR Origin (VR)",
+  "eye": "(0.00, 1.80, -22.00)",
+  "equipment": [
+    {
+      "name": "Lake overlook bench",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "position": "(13.00, 0.17, 24.00)",
+      "local": "(13.00, 0.17, 24.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "rotation": "(0.00, 90.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ],
+      "colliders": [],
+      "materials": []
+    },
+    {
+      "name": "Bench seat",
+      "parent": "Lake overlook bench",
+      "position": "(13.00, 0.72, 24.00)",
+      "local": "(0.00, 0.55, 0.00)",
+      "scale": "(2.10, 0.14, 0.58)",
+      "rotation": "(0.00, 90.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (13.00, 0.72, 24.00), Extents: (0.29, 0.07, 1.05)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back",
+      "parent": "Lake overlook bench",
+      "position": "(13.24, 1.22, 24.00)",
+      "local": "(0.00, 1.05, 0.24)",
+      "scale": "(2.10, 0.72, 0.14)",
+      "rotation": "(0.00, 90.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (13.24, 1.22, 24.00), Extents: (0.07, 0.36, 1.05)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Lake overlook bench",
+      "position": "(13.00, 0.45, 24.82)",
+      "local": "(-0.82, 0.28, 0.00)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "rotation": "(0.00, 90.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (13.00, 0.45, 24.82), Extents: (0.08, 0.28, 0.07)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Lake overlook bench",
+      "position": "(13.20, 0.99, 24.82)",
+      "local": "(-0.82, 0.82, 0.20)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "rotation": "(0.00, 90.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (13.20, 0.99, 24.82), Extents: (0.07, 0.36, 0.07)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Lake overlook bench",
+      "position": "(13.00, 0.45, 23.18)",
+      "local": "(0.82, 0.28, 0.00)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "rotation": "(0.00, 90.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (13.00, 0.45, 23.18), Extents: (0.08, 0.28, 0.07)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Lake overlook bench",
+      "position": "(13.20, 0.99, 23.18)",
+      "local": "(0.82, 0.82, 0.20)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "rotation": "(0.00, 90.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (13.20, 0.99, 23.18), Extents: (0.07, 0.36, 0.07)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Lake east bank bench",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "position": "(34.00, 0.12, 10.00)",
+      "local": "(34.00, 0.12, 10.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "rotation": "(0.00, 355.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ],
+      "colliders": [],
+      "materials": []
+    },
+    {
+      "name": "Bench seat",
+      "parent": "Lake east bank bench",
+      "position": "(34.00, 0.67, 10.00)",
+      "local": "(0.00, 0.55, 0.00)",
+      "scale": "(2.10, 0.14, 0.58)",
+      "rotation": "(0.00, 355.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (34.00, 0.67, 10.00), Extents: (1.07, 0.07, 0.38)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back",
+      "parent": "Lake east bank bench",
+      "position": "(33.98, 1.17, 10.24)",
+      "local": "(0.00, 1.05, 0.24)",
+      "scale": "(2.10, 0.72, 0.14)",
+      "rotation": "(0.00, 355.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (33.98, 1.17, 10.24), Extents: (1.05, 0.36, 0.16)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Lake east bank bench",
+      "position": "(33.18, 0.40, 9.93)",
+      "local": "(-0.82, 0.28, 0.00)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "rotation": "(0.00, 355.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (33.18, 0.40, 9.93), Extents: (0.08, 0.28, 0.09)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Lake east bank bench",
+      "position": "(33.17, 0.94, 10.13)",
+      "local": "(-0.82, 0.82, 0.20)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "rotation": "(0.00, 355.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (33.17, 0.94, 10.13), Extents: (0.08, 0.36, 0.08)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Lake east bank bench",
+      "position": "(34.82, 0.40, 10.07)",
+      "local": "(0.82, 0.28, 0.00)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "rotation": "(0.00, 355.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (34.82, 0.40, 10.07), Extents: (0.08, 0.28, 0.09)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Lake east bank bench",
+      "position": "(34.80, 0.94, 10.27)",
+      "local": "(0.82, 0.82, 0.20)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "rotation": "(0.00, 355.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (34.80, 0.94, 10.27), Extents: (0.08, 0.36, 0.08)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Ridge panorama bench",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "position": "(2.00, 1.43, 37.40)",
+      "local": "(2.00, 1.43, 37.40)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Interactables.XRSimpleInteractable",
+        "SerenityPeaks.BenchRestPoint"
+      ],
+      "colliders": [],
+      "materials": []
+    },
+    {
+      "name": "Bench seat",
+      "parent": "Ridge panorama bench",
+      "position": "(2.00, 1.98, 37.40)",
+      "local": "(0.00, 0.55, 0.00)",
+      "scale": "(2.10, 0.14, 0.58)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (2.00, 1.98, 37.40), Extents: (1.05, 0.07, 0.29)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back",
+      "parent": "Ridge panorama bench",
+      "position": "(2.00, 2.48, 37.64)",
+      "local": "(0.00, 1.05, 0.24)",
+      "scale": "(2.10, 0.72, 0.14)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (2.00, 2.48, 37.64), Extents: (1.05, 0.36, 0.07)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Ridge panorama bench",
+      "position": "(1.18, 1.71, 37.40)",
+      "local": "(-0.82, 0.28, 0.00)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (1.18, 1.71, 37.40), Extents: (0.07, 0.28, 0.08)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Ridge panorama bench",
+      "position": "(1.18, 2.25, 37.60)",
+      "local": "(-0.82, 0.82, 0.20)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (1.18, 2.25, 37.60), Extents: (0.07, 0.36, 0.07)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Ridge panorama bench",
+      "position": "(2.82, 1.71, 37.40)",
+      "local": "(0.82, 0.28, 0.00)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (2.82, 1.71, 37.40), Extents: (0.07, 0.28, 0.08)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Ridge panorama bench",
+      "position": "(2.82, 2.25, 37.60)",
+      "local": "(0.82, 0.82, 0.20)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (2.82, 2.25, 37.60), Extents: (0.07, 0.36, 0.07)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Phase 3 interaction focus",
+      "parent": "Ridge panorama bench",
+      "position": "(2.00, 2.33, 37.40)",
+      "local": "(0.00, 0.90, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ],
+      "colliders": [],
+      "materials": []
+    },
+    {
+      "name": "Garden west bench",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "position": "(-24.25, 0.16, -23.34)",
+      "local": "(-24.25, 0.16, -23.34)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "rotation": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.XR.Interaction.Toolkit.Interactables.XRSimpleInteractable",
+        "SerenityPeaks.BenchRestPoint"
+      ],
+      "colliders": [],
+      "materials": []
+    },
+    {
+      "name": "Bench seat",
+      "parent": "Garden west bench",
+      "position": "(-24.25, 0.71, -23.34)",
+      "local": "(0.00, 0.55, 0.00)",
+      "scale": "(2.10, 0.14, 0.58)",
+      "rotation": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (-24.25, 0.71, -23.34), Extents: (0.29, 0.07, 1.05)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back",
+      "parent": "Garden west bench",
+      "position": "(-24.49, 1.21, -23.34)",
+      "local": "(0.00, 1.05, 0.24)",
+      "scale": "(2.10, 0.72, 0.14)",
+      "rotation": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (-24.49, 1.21, -23.34), Extents: (0.07, 0.36, 1.05)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Garden west bench",
+      "position": "(-24.25, 0.44, -24.16)",
+      "local": "(-0.82, 0.28, 0.00)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "rotation": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (-24.25, 0.44, -24.16), Extents: (0.08, 0.28, 0.07)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Garden west bench",
+      "position": "(-24.45, 0.98, -24.16)",
+      "local": "(-0.82, 0.82, 0.20)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "rotation": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (-24.45, 0.98, -24.16), Extents: (0.07, 0.36, 0.07)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Garden west bench",
+      "position": "(-24.25, 0.44, -22.52)",
+      "local": "(0.82, 0.28, 0.00)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "rotation": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (-24.25, 0.44, -22.52), Extents: (0.08, 0.28, 0.07)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Garden west bench",
+      "position": "(-24.45, 0.98, -22.52)",
+      "local": "(0.82, 0.82, 0.20)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "rotation": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (-24.45, 0.98, -22.52), Extents: (0.07, 0.36, 0.07)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Phase 3 interaction focus",
+      "parent": "Garden west bench",
+      "position": "(-24.25, 1.06, -23.34)",
+      "local": "(0.00, 0.90, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "rotation": "(0.00, 270.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ],
+      "colliders": [],
+      "materials": []
+    },
+    {
+      "name": "Garden north bench",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "position": "(24.00, 0.02, -7.60)",
+      "local": "(24.00, 0.02, -7.60)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "rotation": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ],
+      "colliders": [],
+      "materials": []
+    },
+    {
+      "name": "Bench seat",
+      "parent": "Garden north bench",
+      "position": "(24.00, 0.57, -7.60)",
+      "local": "(0.00, 0.55, 0.00)",
+      "scale": "(2.10, 0.14, 0.58)",
+      "rotation": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (24.00, 0.57, -7.60), Extents: (1.05, 0.07, 0.29)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back",
+      "parent": "Garden north bench",
+      "position": "(24.00, 1.07, -7.84)",
+      "local": "(0.00, 1.05, 0.24)",
+      "scale": "(2.10, 0.72, 0.14)",
+      "rotation": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (24.00, 1.07, -7.84), Extents: (1.05, 0.36, 0.07)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Garden north bench",
+      "position": "(24.82, 0.30, -7.60)",
+      "local": "(-0.82, 0.28, 0.00)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "rotation": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (24.82, 0.30, -7.60), Extents: (0.07, 0.28, 0.08)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Garden north bench",
+      "position": "(24.82, 0.84, -7.80)",
+      "local": "(-0.82, 0.82, 0.20)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "rotation": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (24.82, 0.84, -7.80), Extents: (0.07, 0.36, 0.07)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "parent": "Garden north bench",
+      "position": "(23.18, 0.30, -7.60)",
+      "local": "(0.82, 0.28, 0.00)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "rotation": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (23.18, 0.30, -7.60), Extents: (0.07, 0.28, 0.08)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "parent": "Garden north bench",
+      "position": "(23.18, 0.84, -7.80)",
+      "local": "(0.82, 0.82, 0.20)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "rotation": "(0.00, 180.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (23.18, 0.84, -7.80), Extents: (0.07, 0.36, 0.07)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Phase 2 - playground equipment (interim procedural)",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "position": "(17.00, 0.04, -29.00)",
+      "local": "(17.00, 0.04, -29.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform"
+      ],
+      "colliders": [],
+      "materials": []
+    },
+    {
+      "name": "Compacted playground surface",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(17.00, 0.10, -29.00)",
+      "local": "(0.00, 0.06, 0.00)",
+      "scale": "(14.00, 0.16, 11.00)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (17.00, 0.10, -29.00), Extents: (7.00, 0.08, 5.50)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat"
+      ]
+    },
+    {
+      "name": "Swing A-frame",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(12.00, 1.56, -29.75)",
+      "local": "(-5.00, 1.52, -0.75)",
+      "scale": "(0.18, 3.14, 0.18)",
+      "rotation": "(28.52, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (12.00, 1.56, -29.75), Extents: (0.09, 1.42, 0.83)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Swing A-frame",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(12.00, 1.56, -28.25)",
+      "local": "(-5.00, 1.52, 0.75)",
+      "scale": "(0.18, 3.14, 0.18)",
+      "rotation": "(331.48, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (12.00, 1.56, -28.25), Extents: (0.09, 1.42, 0.83)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Swing brace",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(12.00, 1.04, -29.00)",
+      "local": "(-5.00, 1.00, 0.00)",
+      "scale": "(0.12, 2.00, 0.12)",
+      "rotation": "(90.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (12.00, 1.04, -29.00), Extents: (0.06, 0.06, 1.00)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Swing A-frame",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(16.00, 1.56, -29.75)",
+      "local": "(-1.00, 1.52, -0.75)",
+      "scale": "(0.18, 3.14, 0.18)",
+      "rotation": "(28.52, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (16.00, 1.56, -29.75), Extents: (0.09, 1.42, 0.83)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Swing A-frame",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(16.00, 1.56, -28.25)",
+      "local": "(-1.00, 1.52, 0.75)",
+      "scale": "(0.18, 3.14, 0.18)",
+      "rotation": "(331.48, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (16.00, 1.56, -28.25), Extents: (0.09, 1.42, 0.83)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Swing brace",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(16.00, 1.04, -29.00)",
+      "local": "(-1.00, 1.00, 0.00)",
+      "scale": "(0.12, 2.00, 0.12)",
+      "rotation": "(90.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (16.00, 1.04, -29.00), Extents: (0.06, 0.06, 1.00)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Swing crossbeam",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(14.00, 2.94, -29.00)",
+      "local": "(-3.00, 2.90, 0.00)",
+      "scale": "(0.22, 4.60, 0.22)",
+      "rotation": "(0.00, 0.00, 270.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (14.00, 2.94, -29.00), Extents: (2.30, 0.11, 0.11)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Swing seat",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(13.00, 0.62, -29.00)",
+      "local": "(-4.00, 0.58, 0.00)",
+      "scale": "(0.65, 0.08, 0.36)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (13.00, 0.62, -29.00), Extents: (0.32, 0.04, 0.18)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Swing suspension",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(12.74, 1.75, -29.00)",
+      "local": "(-4.26, 1.71, 0.00)",
+      "scale": "(0.03, 2.18, 0.03)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (12.74, 1.75, -29.00), Extents: (0.01, 1.09, 0.01)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_PlaygroundMetal.mat"
+      ]
+    },
+    {
+      "name": "Swing suspension",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(13.26, 1.75, -29.00)",
+      "local": "(-3.74, 1.71, 0.00)",
+      "scale": "(0.03, 2.18, 0.03)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (13.26, 1.75, -29.00), Extents: (0.01, 1.09, 0.01)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_PlaygroundMetal.mat"
+      ]
+    },
+    {
+      "name": "Swing seat",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(15.00, 0.62, -29.00)",
+      "local": "(-2.00, 0.58, 0.00)",
+      "scale": "(0.65, 0.08, 0.36)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (15.00, 0.62, -29.00), Extents: (0.32, 0.04, 0.18)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Swing suspension",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(14.74, 1.75, -29.00)",
+      "local": "(-2.26, 1.71, 0.00)",
+      "scale": "(0.03, 2.18, 0.03)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (14.74, 1.75, -29.00), Extents: (0.01, 1.09, 0.01)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_PlaygroundMetal.mat"
+      ]
+    },
+    {
+      "name": "Swing suspension",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(15.26, 1.75, -29.00)",
+      "local": "(-1.74, 1.71, 0.00)",
+      "scale": "(0.03, 2.18, 0.03)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (15.26, 1.75, -29.00), Extents: (0.01, 1.09, 0.01)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_PlaygroundMetal.mat"
+      ]
+    },
+    {
+      "name": "Slide support post",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(20.20, 1.16, -29.70)",
+      "local": "(3.20, 1.12, -0.70)",
+      "scale": "(0.16, 2.00, 0.16)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (20.20, 1.16, -29.70), Extents: (0.08, 1.00, 0.08)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Slide support post",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(20.20, 1.16, -28.30)",
+      "local": "(3.20, 1.12, 0.70)",
+      "scale": "(0.16, 2.00, 0.16)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (20.20, 1.16, -28.30), Extents: (0.08, 1.00, 0.08)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Slide support post",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(21.60, 1.16, -29.70)",
+      "local": "(4.60, 1.12, -0.70)",
+      "scale": "(0.16, 2.00, 0.16)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (21.60, 1.16, -29.70), Extents: (0.08, 1.00, 0.08)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Slide support post",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(21.60, 1.16, -28.30)",
+      "local": "(4.60, 1.12, 0.70)",
+      "scale": "(0.16, 2.00, 0.16)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (21.60, 1.16, -28.30), Extents: (0.08, 1.00, 0.08)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Slide platform",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(20.90, 1.64, -29.00)",
+      "local": "(3.90, 1.60, 0.00)",
+      "scale": "(1.60, 0.16, 1.60)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (20.90, 1.64, -29.00), Extents: (0.80, 0.08, 0.80)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Platform handrail",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(20.10, 2.34, -29.00)",
+      "local": "(3.10, 2.30, 0.00)",
+      "scale": "(0.10, 1.60, 0.10)",
+      "rotation": "(90.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (20.10, 2.34, -29.00), Extents: (0.05, 0.05, 0.80)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Slide side rail",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(20.42, 1.16, -26.68)",
+      "local": "(3.42, 1.12, 2.33)",
+      "scale": "(0.11, 3.27, 0.11)",
+      "rotation": "(64.61, 180.00, 180.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (20.42, 1.16, -26.68), Extents: (0.06, 0.75, 1.50)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_PlaygroundMetal.mat"
+      ]
+    },
+    {
+      "name": "Platform handrail",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(21.70, 2.34, -29.00)",
+      "local": "(4.70, 2.30, 0.00)",
+      "scale": "(0.10, 1.60, 0.10)",
+      "rotation": "(90.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (21.70, 2.34, -29.00), Extents: (0.05, 0.05, 0.80)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Slide side rail",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(21.38, 1.16, -26.68)",
+      "local": "(4.38, 1.12, 2.33)",
+      "scale": "(0.11, 3.27, 0.11)",
+      "rotation": "(64.61, 180.00, 180.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (21.38, 1.16, -26.68), Extents: (0.06, 0.75, 1.50)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_PlaygroundMetal.mat"
+      ]
+    },
+    {
+      "name": "Slide chute",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(20.90, 0.96, -26.70)",
+      "local": "(3.90, 0.92, 2.30)",
+      "scale": "(0.90, 0.08, 3.32)",
+      "rotation": "(25.40, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (20.90, 0.96, -26.70), Extents: (0.45, 0.75, 1.52)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_PlaygroundMetal.mat"
+      ]
+    },
+    {
+      "name": "Access stair",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(20.90, 0.33, -31.50)",
+      "local": "(3.90, 0.29, -2.50)",
+      "scale": "(1.20, 0.27, 0.42)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (20.90, 0.33, -31.50), Extents: (0.60, 0.14, 0.21)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Access stair",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(20.90, 0.62, -31.16)",
+      "local": "(3.90, 0.58, -2.16)",
+      "scale": "(1.20, 0.27, 0.42)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (20.90, 0.62, -31.16), Extents: (0.60, 0.14, 0.21)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Access stair",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(20.90, 0.91, -30.82)",
+      "local": "(3.90, 0.87, -1.82)",
+      "scale": "(1.20, 0.27, 0.42)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (20.90, 0.91, -30.82), Extents: (0.60, 0.14, 0.21)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Access stair",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(20.90, 1.20, -30.48)",
+      "local": "(3.90, 1.16, -1.48)",
+      "scale": "(1.20, 0.27, 0.42)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (20.90, 1.20, -30.48), Extents: (0.60, 0.14, 0.21)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Access stair",
+      "parent": "Phase 2 - playground equipment (interim procedural)",
+      "position": "(20.90, 1.49, -30.14)",
+      "local": "(3.90, 1.45, -1.14)",
+      "scale": "(1.20, 0.27, 0.42)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.BoxCollider",
+        "UnityEngine.MeshRenderer"
+      ],
+      "colliders": [
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (20.90, 1.49, -30.14), Extents: (0.60, 0.14, 0.21)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat"
+      ]
+    },
+    {
+      "name": "Phase 2 - playground approach",
+      "parent": "SERENITY PEAKS - Virtual Mountain Park",
+      "position": "(0.00, 0.00, 0.00)",
+      "local": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.MeshFilter",
+        "UnityEngine.MeshRenderer",
+        "UnityEngine.MeshCollider"
+      ],
+      "colliders": [
+        {
+          "type": "MeshCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (17.00, 0.14, -17.75), Extents: (1.30, 0.06, 6.25)"
+        }
+      ],
+      "materials": [
+        "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat"
+      ]
+    },
+    {
+      "name": "Visitor - lake bench reader",
+      "parent": "Phase 4 - visitors and soundscape",
+      "position": "(34.01, 0.28, 9.93)",
+      "local": "(34.01, 0.28, 9.93)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "rotation": "(0.00, 175.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "SerenityPeaks.ParkVisitorController",
+        "UnityEngine.CapsuleCollider"
+      ],
+      "colliders": [
+        {
+          "type": "CapsuleCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (34.01, 0.88, 9.93), Extents: (0.28, 0.63, 0.28)"
+        }
+      ],
+      "materials": []
+    },
+    {
+      "name": "Rocketbox visual",
+      "parent": "Visitor - lake bench reader",
+      "position": "(34.01, 0.27, 9.93)",
+      "local": "(0.00, 0.00, 0.00)",
+      "scale": "(0.96, 0.96, 0.96)",
+      "rotation": "(0.00, 175.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.Animator"
+      ],
+      "colliders": [],
+      "materials": []
+    },
+    {
+      "name": "Visitor - garden bench rest",
+      "parent": "Phase 4 - visitors and soundscape",
+      "position": "(24.00, 0.18, -7.53)",
+      "local": "(24.00, 0.18, -7.53)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "SerenityPeaks.ParkVisitorController",
+        "UnityEngine.CapsuleCollider"
+      ],
+      "colliders": [
+        {
+          "type": "CapsuleCollider",
+          "enabled": true,
+          "isTrigger": false,
+          "bounds": "Center: (24.00, 0.78, -7.53), Extents: (0.28, 0.63, 0.28)"
+        }
+      ],
+      "materials": []
+    },
+    {
+      "name": "Rocketbox visual",
+      "parent": "Visitor - garden bench rest",
+      "position": "(24.00, 0.18, -7.53)",
+      "local": "(0.00, 0.00, 0.00)",
+      "scale": "(0.96, 0.96, 0.96)",
+      "rotation": "(0.00, 0.00, 0.00)",
+      "components": [
+        "UnityEngine.Transform",
+        "UnityEngine.Animator"
+      ],
+      "colliders": [],
+      "materials": []
+    }
+  ],
+  "navigation": [],
+  "locomotion": [
+    {
+      "name": "Poke",
+      "type": "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.State.XRInteractorAffordanceStateProvider",
+      "enabled": true
+    },
+    {
+      "name": "NearFar",
+      "type": "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.State.XRInteractorAffordanceStateProvider",
+      "enabled": true
+    },
+    {
+      "name": "Poke",
+      "type": "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.State.XRInteractorAffordanceStateProvider",
+      "enabled": true
+    },
+    {
+      "name": "NearFar",
+      "type": "UnityEngine.XR.Interaction.Toolkit.AffordanceSystem.State.XRInteractorAffordanceStateProvider",
+      "enabled": true
+    },
+    {
+      "name": "Turn",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Turning.SnapTurnProvider",
+      "enabled": true
+    },
+    {
+      "name": "Turn",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Turning.ContinuousTurnProvider",
+      "enabled": true
+    },
+    {
+      "name": "Move",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets.DynamicMoveProvider",
+      "enabled": true
+    },
+    {
+      "name": "Grab Move",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Movement.GrabMoveProvider",
+      "enabled": true
+    },
+    {
+      "name": "Grab Move",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Movement.GrabMoveProvider",
+      "enabled": true
+    },
+    {
+      "name": "Grab Move",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Movement.TwoHandedGrabMoveProvider",
+      "enabled": true
+    },
+    {
+      "name": "Teleportation",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationProvider",
+      "enabled": true
+    },
+    {
+      "name": "Climb",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Climbing.ClimbProvider",
+      "enabled": true
+    },
+    {
+      "name": "Gravity",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Gravity.GravityProvider",
+      "enabled": true
+    },
+    {
+      "name": "Jump",
+      "type": "UnityEngine.XR.Interaction.Toolkit.Locomotion.Jump.JumpProvider",
+      "enabled": true
+    }
+  ],
+  "bodies": [],
+  "renderers": [
+    {
+      "name": "Bench seat",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench leg",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back support",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench leg",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back support",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench seat",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench leg",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back support",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench leg",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back support",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench seat",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench leg",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back support",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench leg",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back support",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench seat",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench leg",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back support",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench leg",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back support",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench seat",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench leg",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back support",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench leg",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Bench back support",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Compacted playground surface",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Swing A-frame",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Swing A-frame",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Swing brace",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Swing A-frame",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Swing A-frame",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Swing brace",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Swing crossbeam",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Swing seat",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Swing suspension",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Swing suspension",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Swing seat",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Swing suspension",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Swing suspension",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Slide support post",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Slide support post",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Slide support post",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Slide support post",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Slide platform",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Platform handrail",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Slide side rail",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Platform handrail",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Slide side rail",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Slide chute",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Access stair",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Access stair",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Access stair",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Access stair",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Access stair",
+      "path": "Library/unity default resources",
+      "vertices": 24
+    },
+    {
+      "name": "Phase 2 - playground approach",
+      "path": "Assets/SerenityPeaks/Phase2/Meshes/PlaygroundApproach.asset",
+      "vertices": 42
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "lod": 0,
+    "triangles": 69750,
+    "leaves": 28798,
+    "uvTransfer": "leaf plane fitted to original UV; nearest source on wood only"
+  },
+  {
+    "lod": 1,
+    "triangles": 39400,
+    "leaves": 14773,
+    "uvTransfer": "leaf plane fitted to original UV; nearest source on wood only"
+  },
+  {
+    "lod": 2,
+    "triangles": 18865,
+    "leaves": 4880,
+    "uvTransfer": "leaf plane fitted to original UV; nearest source on wood only"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "route": "Entrance level path",
+    "pass": true,
+    "timeout": false,
+    "verticalChange": -0.0477762222,
+    "maxGap": 0.0338523462,
+    "minGap": 0.0322768576,
+    "endGap": 0.03376055,
+    "pauseGap": 0.0,
+    "frames": 221,
+    "seconds": 3.68357849,
+    "moveSpeed": 2.5,
+    "samples": [
+      {
+        "position": "(-0.011, 0.089, -15.569)",
+        "gap": 0.03376055
+      }
+    ]
+  }
+]

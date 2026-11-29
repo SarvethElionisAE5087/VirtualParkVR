@@ -1,0 +1,312 @@
+[
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_static/f_idle_breathe_01.max.fbx",
+    "license": "MIT",
+    "originalBytes": 1379504,
+    "originalSHA256": "e470ba984484149c8269772b7640b754bd996ba83b23ae75535128412997aa45",
+    "path": "Assets/SerenityPeaks/Phase4/Animations/f_idle_breathe_01.max.fbx",
+    "sha256": "e470ba984484149c8269772b7640b754bd996ba83b23ae75535128412997aa45"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_static/m_gestic_talk_neutral_01.max.fbx",
+    "license": "MIT",
+    "originalBytes": 5977648,
+    "originalSHA256": "4c2b9ff481a9538dafbbe7f6aa6ffd6b948b5d34bb16a1e2052e943bbbbd3cd8",
+    "path": "Assets/SerenityPeaks/Phase4/Animations/m_gestic_talk_neutral_01.max.fbx",
+    "sha256": "4c2b9ff481a9538dafbbe7f6aa6ffd6b948b5d34bb16a1e2052e943bbbbd3cd8"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_static/m_idle_breathe_01.max.fbx",
+    "license": "MIT",
+    "originalBytes": 1397280,
+    "originalSHA256": "281735704260d96e882d13e3c77d0ede00ed5d2e40805cd305000b3e5cbb1090",
+    "path": "Assets/SerenityPeaks/Phase4/Animations/m_idle_breathe_01.max.fbx",
+    "sha256": "281735704260d96e882d13e3c77d0ede00ed5d2e40805cd305000b3e5cbb1090"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_static/m_idle_look_around_01.max.fbx",
+    "license": "MIT",
+    "originalBytes": 1651456,
+    "originalSHA256": "018b19ad26695c5ebbd4131e0506da69dc76f4001a8100a9e38fcdb9a202b7a4",
+    "path": "Assets/SerenityPeaks/Phase4/Animations/m_idle_look_around_01.max.fbx",
+    "sha256": "018b19ad26695c5ebbd4131e0506da69dc76f4001a8100a9e38fcdb9a202b7a4"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_static/m_sit_chair_breathe_01.max.fbx",
+    "license": "MIT",
+    "originalBytes": 2537504,
+    "originalSHA256": "8e4dae334b6036bf7da539e2763d57b453b4f382cb1b024e441f5329ce66ea0c",
+    "path": "Assets/SerenityPeaks/Phase4/Animations/m_sit_chair_breathe_01.max.fbx",
+    "sha256": "8e4dae334b6036bf7da539e2763d57b453b4f382cb1b024e441f5329ce66ea0c"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_static/m_wave_01.max.fbx",
+    "license": "MIT",
+    "originalBytes": 1424016,
+    "originalSHA256": "42ec91d2f077fe02321b2e929d878b10ec86936c3c43d11310001050a4d79c73",
+    "path": "Assets/SerenityPeaks/Phase4/Animations/m_wave_01.max.fbx",
+    "sha256": "42ec91d2f077fe02321b2e929d878b10ec86936c3c43d11310001050a4d79c73"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_xy/f_walk_slow_01.max.fbx",
+    "license": "MIT",
+    "originalBytes": 1075504,
+    "originalSHA256": "75a8083f0a1c324cef42aae08e3de6c46503ae2f6916956e571a2bb79ef350be",
+    "path": "Assets/SerenityPeaks/Phase4/Animations/f_walk_slow_01.max.fbx",
+    "sha256": "75a8083f0a1c324cef42aae08e3de6c46503ae2f6916956e571a2bb79ef350be"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_xy/m_walk_slow_01.max.fbx",
+    "license": "MIT",
+    "originalBytes": 1066224,
+    "originalSHA256": "8c5e5ed18be9e1062a26d230677d2801a679c70fd67f8aa8de14ff37f6d20577",
+    "path": "Assets/SerenityPeaks/Phase4/Animations/m_walk_slow_01.max.fbx",
+    "sha256": "8c5e5ed18be9e1062a26d230677d2801a679c70fd67f8aa8de14ff37f6d20577"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_01/Export/Female_Adult_01.fbx",
+    "license": "MIT",
+    "originalBytes": 609152,
+    "originalSHA256": "8cbaf86576004b96469bc80df123b97fef788f4a7bb3f3eaa616fcfaf55698a3",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Female_Adult_01/Female_Adult_01.fbx",
+    "sha256": "8cbaf86576004b96469bc80df123b97fef788f4a7bb3f3eaa616fcfaf55698a3"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_body_color.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "c038b01c5d05831c3f4e8c6daa18394e8a4851372acd3fcbdf30e7ee53c56cae",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Female_Adult_01/Textures/f001_body_color.png",
+    "sha256": "d85879b7ab00cf4504da32270d8183e34839554f989564f028462de5697bea1d"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_body_normal.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "86b9b5a5aa73bd97244b35f97f3799c31b3db70426d7d607cbdc2dd271ace346",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Female_Adult_01/Textures/f001_body_normal.png",
+    "sha256": "eef92739cb527544f911a07dc8b4aeba91a854dd29b0ffa3bd04b67c2dbbfcee"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_head_color.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "0d3153c59c54908d5f5194ffe3a7d882351f0dd74f9ef44ab3a2f164a3bf9d8e",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Female_Adult_01/Textures/f001_head_color.png",
+    "sha256": "796a31eba253fbdfae1a7ab099c49d380086882fbc50c72f21287e40bb528f4e"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_head_normal.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "522f3372283ea4161ed56d85471be15e02628df73a966447e4456bc169d310b2",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Female_Adult_01/Textures/f001_head_normal.png",
+    "sha256": "dbcfcdb7678771f587bef10c2052542ab588e89f7800fbbf18d341dc80aba3d3"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_opacity_color.tga",
+    "license": "MIT",
+    "originalBytes": 16777260,
+    "originalSHA256": "12c9c366814e665687fe64056421213686b50a972a5ad47295f247d6a8ff7369",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Female_Adult_01/Textures/f001_opacity_color.png",
+    "sha256": "3b53f5b86578cd1f3346d8a93f03da5915d66d3c9edc2b1a38053f89f4770ea0"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_06/Export/Female_Adult_06.fbx",
+    "license": "MIT",
+    "originalBytes": 529632,
+    "originalSHA256": "ba3d6050d57d806b1461af48af446de5841a16d181d24f9c893f78949c193b20",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Female_Adult_06/Female_Adult_06.fbx",
+    "sha256": "ba3d6050d57d806b1461af48af446de5841a16d181d24f9c893f78949c193b20"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_06/Textures/f202_body_color.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "df4f7dfa0dd1b7fea8ec723be18d00cbb511698a933a05add9d219860e71e51f",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Female_Adult_06/Textures/f202_body_color.png",
+    "sha256": "89a37031b9064d7494505f6505c8e4d9b1aac50c6c961733a81b85e6ce6b623a"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_06/Textures/f202_body_normal.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "2695e77a9bf3bceee2afb4d2e233c08eae01b37bb14c460d6ff27c00767f63ee",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Female_Adult_06/Textures/f202_body_normal.png",
+    "sha256": "dbc2c9ec0afb3f18e4c62aed27f3599645d2eb3f035860b69cdae68125dee6b3"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_06/Textures/f202_head_color.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "1b625b6c5a3861c72284fe03707a27bca50ded1c33d0b563b867aad9aaf5d828",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Female_Adult_06/Textures/f202_head_color.png",
+    "sha256": "0bf0794d9f3beb4f2d6e6296a8eec244b3c28741e0207f7d0532b367191446d3"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_06/Textures/f202_head_normal.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "1c75e22ee39269e831b5fe7458780d290578fd2bb79e3bc26e95a91dc6e798f9",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Female_Adult_06/Textures/f202_head_normal.png",
+    "sha256": "ea68b93039f970ca119fab18d461848fc9c61a43a19c2774cbb7faf4ba7a6738"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_06/Textures/f202_opacity_color.tga",
+    "license": "MIT",
+    "originalBytes": 4194348,
+    "originalSHA256": "8c7268f2057365ebd3b318e9e2802871185ee7e44b5ff401d4ce8a14f0cebf70",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Female_Adult_06/Textures/f202_opacity_color.png",
+    "sha256": "0c30b060f7677b3b44d4e55b8999a40aa011cc3f4a44f60363c08ee92e8890fa"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_01/Export/Male_Adult_01.fbx",
+    "license": "MIT",
+    "originalBytes": 521472,
+    "originalSHA256": "8d1edb51b4dc3427ae2456f4407fc105532c145dd019e53cd42bab31cc948a29",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Male_Adult_01/Male_Adult_01.fbx",
+    "sha256": "8d1edb51b4dc3427ae2456f4407fc105532c145dd019e53cd42bab31cc948a29"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_01/Textures/m002_body_color.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "6a048a6b2140a1f5293798ca286be64fd0de6d79572e1273ff5765bd578f463f",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Male_Adult_01/Textures/m002_body_color.png",
+    "sha256": "f74919a7b2cb15dde6982fc5c1353733c0f7641b72904b5384a96ebb736e64cb"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_01/Textures/m002_body_normal.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "c9892e80c56890f6f5365627835286c2d4d2cc34cc473f6788fe3d560a52fb69",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Male_Adult_01/Textures/m002_body_normal.png",
+    "sha256": "53fe52be9a84c0111ed97ac981fa1d99da069d2c303dd4826de090e291d60e86"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_01/Textures/m002_head_color.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "f5b64e4894930d438f7c419c3c9d0bba1f95fa4de9af078b762ea55bfca1ab85",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Male_Adult_01/Textures/m002_head_color.png",
+    "sha256": "55926637bac7ca4e6050dbe456e3001d9be6e26094e61ad345e94efc7d25dd40"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_01/Textures/m002_head_normal.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "5ef5ae404c9276f17641e392d0d4bdbe5fb23e94f28238b23a381e6a357c42ea",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Male_Adult_01/Textures/m002_head_normal.png",
+    "sha256": "6468ca86f26bfd38950b4fd60347efc9e53eb0a7e4c10324cc20eaf481f9a9d6"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_01/Textures/m002_opacity_color.tga",
+    "license": "MIT",
+    "originalBytes": 16777260,
+    "originalSHA256": "53818d3f45519451edd2bc60d6e59cd4057ecd381827463c5503da0439d0a5cf",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Male_Adult_01/Textures/m002_opacity_color.png",
+    "sha256": "67001a8c0657ea2f94e8192818858710095d2580b6d34eab010845d1cfa30b6d"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_07/Export/Male_Adult_07.fbx",
+    "license": "MIT",
+    "originalBytes": 516064,
+    "originalSHA256": "acad3095ae886a583ec5f30878123b933f2cd5f24030c4bcddc000113a75c0cb",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Male_Adult_07/Male_Adult_07.fbx",
+    "sha256": "acad3095ae886a583ec5f30878123b933f2cd5f24030c4bcddc000113a75c0cb"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_body_color.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "60aa05b5c4bca75696619faba64e9601eb8ad13911b0ae5c541ef420a830f268",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Male_Adult_07/Textures/m013_body_color.png",
+    "sha256": "d54d6b8d3da670d6b22bd4f2f35461a4d5be08f274a53729ab60ed98e0df450a"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_body_normal.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "546063ddc69ae30707f241df15986220d03458508266df41c87df30e1831b8a5",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Male_Adult_07/Textures/m013_body_normal.png",
+    "sha256": "fd84afaced854588ef2c8087ed90107ee49b36ea9dd1c011f7b5b062645339b1"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_head_color.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "a3db4a4013f39b2e38f307588b5353398e08b6fa017f5e2554287be19f454789",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Male_Adult_07/Textures/m013_head_color.png",
+    "sha256": "ca44d96e8e31aeab40e1db19a8da9e9dffe68414088cf52e09268834d6fdbc95"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_head_normal.tga",
+    "license": "MIT",
+    "originalBytes": 12582956,
+    "originalSHA256": "6ad892bd8b044b53a0ab94cdb11a0afcfdacacba08003e7425c185347ea7dd2a",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Male_Adult_07/Textures/m013_head_normal.png",
+    "sha256": "5829c55c159e7c44cfba9ea3efc27731f7e3bfec73261d56b7b2c458cd43fccf"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_opacity_color.tga",
+    "license": "MIT",
+    "originalBytes": 16777260,
+    "originalSHA256": "d5b075decc3904150c0af6afabae65bd66ceb8a5c6b192e93557e094f9af605d",
+    "path": "Assets/SerenityPeaks/Phase4/Characters/Male_Adult_07/Textures/m013_opacity_color.png",
+    "sha256": "0a56c749e4327c877a9401e994a0f6a9b77fd4dbdeb36b44d405624c474c1172"
+  },
+  {
+    "source": "https://freesound.org/people/kentspublicdomain/sounds/325182/",
+    "download": "https://cdn.freesound.org/previews/325/325182_5583936-hq.mp3",
+    "license": "CC0-1.0",
+    "note": "Public high-quality MP3 preview, not the lossless original.",
+    "path": "SourceDownloads/Phase4/Audio/river.mp3",
+    "bytes": 690634,
+    "sha256": "e0c00bf7cf9c970e8daec0d39bb2adb98a8ea8ad5b8cc9f3f80df9d97de77c53"
+  },
+  {
+    "source": "https://freesound.org/people/florianreichelt/sounds/459977/",
+    "download": "https://cdn.freesound.org/previews/459/459977_6253486-hq.mp3",
+    "license": "CC0-1.0",
+    "note": "Public high-quality MP3 preview, not the lossless original.",
+    "path": "SourceDownloads/Phase4/Audio/wind.mp3",
+    "bytes": 796213,
+    "sha256": "e1cf29f5305a79edb5e57fb658c35e307078c392fb6bb6e8e8941e1ea7f67423"
+  },
+  {
+    "source": "https://freesound.org/people/swiftoid/sounds/182507/",
+    "download": "https://cdn.freesound.org/previews/182/182507_854782-hq.mp3",
+    "license": "CC0-1.0",
+    "note": "Public high-quality MP3 preview, not the lossless original.",
+    "path": "SourceDownloads/Phase4/Audio/bird.mp3",
+    "bytes": 108144,
+    "sha256": "3a33bbf0d629384f106950413138ba45a50d94f82f5c87b797345a2509b5fb1a"
+  },
+  {
+    "source": "https://freesound.org/people/soundmary/sounds/117627/",
+    "download": "https://cdn.freesound.org/previews/117/117627_1160789-hq.mp3",
+    "license": "CC0-1.0",
+    "note": "Public high-quality MP3 preview, not the lossless original.",
+    "path": "SourceDownloads/Phase4/Audio/gravel.mp3",
+    "bytes": 340818,
+    "sha256": "91abeaac26ed1b09dec7256009ba2e2cb5731819a2a31768b9526b405eb9cefc"
+  },
+  {
+    "source": "https://freesound.org/people/florianreichelt/sounds/459970/",
+    "download": "https://cdn.freesound.org/previews/459/459970_6253486-hq.mp3",
+    "license": "CC0-1.0",
+    "note": "Public high-quality MP3 preview, not the lossless original.",
+    "path": "SourceDownloads/Phase4/Audio/wood.mp3",
+    "bytes": 636026,
+    "sha256": "bebd4a237688386a1fdc54c2c2095dcf98ea15937091848d9dfb831672a3416b"
+  },
+  {
+    "source": "https://freesound.org/people/13anicholson/sounds/263051/",
+    "download": "https://cdn.freesound.org/previews/263/263051_4936834-hq.mp3",
+    "license": "CC0-1.0",
+    "note": "Public high-quality MP3 preview, not the lossless original.",
+    "path": "SourceDownloads/Phase4/Audio/conversation.mp3",
+    "bytes": 181685,
+    "sha256": "f6b02d708bd6caa5d43358911c36ec78a8bf79182619e7ec9d23c4da7e572c5e"
+  }
+]

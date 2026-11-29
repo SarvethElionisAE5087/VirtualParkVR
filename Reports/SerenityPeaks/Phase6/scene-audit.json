@@ -1,0 +1,20 @@
+{
+  "scene": "Assets/VirtualPark_Main.unity",
+  "playing": false,
+  "missing": [],
+  "broken": [],
+  "materials": [],
+  "origins": 1,
+  "listeners": 1,
+  "cameras": 1,
+  "adults": 11,
+  "children": 3,
+  "balls": 1,
+  "swings": 2,
+  "butterflies": 4,
+  "fountains": 1,
+  "boards": 3,
+  "journals": 1,
+  "renderers": 1102,
+  "memoryMB": 1132.27856
+}

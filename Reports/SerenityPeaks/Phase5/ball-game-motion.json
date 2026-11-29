@@ -1,0 +1,368 @@
+{
+  "frames": 1541,
+  "outside": 0,
+  "minSeparation": 0.8442059,
+  "children": [
+    {
+      "name": "Playground child 1",
+      "Travelled": 14.39345,
+      "SwingRides": 0,
+      "Passes": 4,
+      "states": [
+        "Explore",
+        "Rest",
+        "ApproachBall",
+        "Pass"
+      ],
+      "avatarValid": true
+    },
+    {
+      "name": "Playground child 3",
+      "Travelled": 20.4702129,
+      "SwingRides": 1,
+      "Passes": 0,
+      "states": [
+        "Swing",
+        "Dismount",
+        "Rest",
+        "Explore",
+        "ApproachSwing"
+      ],
+      "avatarValid": true
+    },
+    {
+      "name": "Playground child 2",
+      "Travelled": 19.5810852,
+      "SwingRides": 0,
+      "Passes": 3,
+      "states": [
+        "ApproachBall",
+        "Pass",
+        "Rest",
+        "Explore"
+      ],
+      "avatarValid": true
+    }
+  ],
+  "samples": [
+    {
+      "time": 8.408237,
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Explore",
+          "position": "(18.03, 0.20, -25.90)",
+          "Passes": 2,
+          "SwingRides": 0,
+          "nav": true
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Swing",
+          "position": "(13.00, 0.25, -29.03)",
+          "Passes": 0,
+          "SwingRides": 1,
+          "nav": false
+        },
+        {
+          "name": "Playground child 2",
+          "state": "ApproachBall",
+          "position": "(17.99, 0.20, -31.98)",
+          "Passes": 1,
+          "SwingRides": 0,
+          "nav": true
+        }
+      ]
+    },
+    {
+      "time": 11.068471,
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "ApproachBall",
+          "position": "(18.98, 0.20, -25.53)",
+          "Passes": 2,
+          "SwingRides": 0,
+          "nav": true
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Swing",
+          "position": "(13.00, 0.30, -29.51)",
+          "Passes": 0,
+          "SwingRides": 1,
+          "nav": false
+        },
+        {
+          "name": "Playground child 2",
+          "state": "Explore",
+          "position": "(17.96, 0.20, -31.15)",
+          "Passes": 2,
+          "SwingRides": 0,
+          "nav": true
+        }
+      ]
+    },
+    {
+      "time": 13.4017849,
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Rest",
+          "position": "(18.85, 0.20, -26.59)",
+          "Passes": 3,
+          "SwingRides": 0,
+          "nav": true
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Swing",
+          "position": "(13.00, 0.26, -28.78)",
+          "Passes": 0,
+          "SwingRides": 1,
+          "nav": false
+        },
+        {
+          "name": "Playground child 2",
+          "state": "Rest",
+          "position": "(18.69, 0.20, -30.01)",
+          "Passes": 2,
+          "SwingRides": 0,
+          "nav": true
+        }
+      ]
+    },
+    {
+      "time": 15.7351723,
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Rest",
+          "position": "(17.51, 0.20, -25.01)",
+          "Passes": 3,
+          "SwingRides": 0,
+          "nav": true
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Swing",
+          "position": "(13.00, 0.28, -28.58)",
+          "Passes": 0,
+          "SwingRides": 1,
+          "nav": false
+        },
+        {
+          "name": "Playground child 2",
+          "state": "Rest",
+          "position": "(18.80, 0.20, -29.40)",
+          "Passes": 3,
+          "SwingRides": 0,
+          "nav": true
+        }
+      ]
+    },
+    {
+      "time": 18.0684662,
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Explore",
+          "position": "(17.66, 0.20, -25.06)",
+          "Passes": 3,
+          "SwingRides": 0,
+          "nav": true
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Swing",
+          "position": "(13.00, 0.28, -29.37)",
+          "Passes": 0,
+          "SwingRides": 1,
+          "nav": false
+        },
+        {
+          "name": "Playground child 2",
+          "state": "Explore",
+          "position": "(18.29, 0.20, -31.40)",
+          "Passes": 3,
+          "SwingRides": 0,
+          "nav": true
+        }
+      ]
+    },
+    {
+      "time": 20.4017963,
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Rest",
+          "position": "(18.98, 0.20, -25.49)",
+          "Passes": 3,
+          "SwingRides": 0,
+          "nav": true
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Dismount",
+          "position": "(13.00, 0.22, -27.86)",
+          "Passes": 0,
+          "SwingRides": 1,
+          "nav": false
+        },
+        {
+          "name": "Playground child 2",
+          "state": "Rest",
+          "position": "(18.00, 0.20, -32.49)",
+          "Passes": 3,
+          "SwingRides": 0,
+          "nav": true
+        }
+      ]
+    },
+    {
+      "time": 22.7351437,
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Explore",
+          "position": "(17.68, 0.20, -25.06)",
+          "Passes": 3,
+          "SwingRides": 0,
+          "nav": true
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Rest",
+          "position": "(13.00, 0.20, -27.10)",
+          "Passes": 0,
+          "SwingRides": 1,
+          "nav": true
+        },
+        {
+          "name": "Playground child 2",
+          "state": "Explore",
+          "position": "(18.48, 0.20, -30.79)",
+          "Passes": 3,
+          "SwingRides": 0,
+          "nav": true
+        }
+      ]
+    },
+    {
+      "time": 25.0684738,
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "ApproachBall",
+          "position": "(16.83, 0.20, -24.57)",
+          "Passes": 3,
+          "SwingRides": 0,
+          "nav": true
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Explore",
+          "position": "(13.10, 0.20, -27.03)",
+          "Passes": 0,
+          "SwingRides": 1,
+          "nav": true
+        },
+        {
+          "name": "Playground child 2",
+          "state": "Rest",
+          "position": "(18.70, 0.20, -30.01)",
+          "Passes": 3,
+          "SwingRides": 0,
+          "nav": true
+        }
+      ]
+    },
+    {
+      "time": 27.4017887,
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Explore",
+          "position": "(16.65, 0.20, -24.59)",
+          "Passes": 4,
+          "SwingRides": 0,
+          "nav": true
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Explore",
+          "position": "(15.54, 0.20, -24.99)",
+          "Passes": 0,
+          "SwingRides": 1,
+          "nav": true
+        },
+        {
+          "name": "Playground child 2",
+          "state": "ApproachBall",
+          "position": "(18.15, 0.20, -31.95)",
+          "Passes": 3,
+          "SwingRides": 0,
+          "nav": true
+        }
+      ]
+    },
+    {
+      "time": 29.7351284,
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Rest",
+          "position": "(18.99, 0.20, -25.49)",
+          "Passes": 4,
+          "SwingRides": 0,
+          "nav": true
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Rest",
+          "position": "(16.48, 0.20, -24.61)",
+          "Passes": 0,
+          "SwingRides": 1,
+          "nav": true
+        },
+        {
+          "name": "Playground child 2",
+          "state": "ApproachBall",
+          "position": "(18.16, 0.20, -30.38)",
+          "Passes": 3,
+          "SwingRides": 0,
+          "nav": true
+        }
+      ]
+    },
+    {
+      "time": 32.0684738,
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Explore",
+          "position": "(18.88, 0.20, -25.46)",
+          "Passes": 4,
+          "SwingRides": 0,
+          "nav": true
+        },
+        {
+          "name": "Playground child 3",
+          "state": "ApproachSwing",
+          "position": "(15.73, 0.20, -25.15)",
+          "Passes": 0,
+          "SwingRides": 1,
+          "nav": true
+        },
+        {
+          "name": "Playground child 2",
+          "state": "ApproachBall",
+          "position": "(18.80, 0.20, -31.39)",
+          "Passes": 3,
+          "SwingRides": 0,
+          "nav": true
+        }
+      ]
+    }
+  ]
+}

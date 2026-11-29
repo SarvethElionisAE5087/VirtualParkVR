@@ -1,0 +1,72 @@
+{
+  "objects": [
+    {
+      "name": "Armature",
+      "type": "ARMATURE",
+      "dimensions": [
+        6.880514144897461,
+        3.309593439102173,
+        1.4327231645584106
+      ]
+    },
+    {
+      "name": "Butterfly",
+      "type": "MESH",
+      "dimensions": [
+        9.789566040039062,
+        4.8640289306640625,
+        2.6586458683013916
+      ]
+    },
+    {
+      "name": "Hemi",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Hemi.001",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Lamp",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "name": "Flying",
+      "range": [
+        0.0,
+        10.0
+      ]
+    },
+    {
+      "name": "Sitting1",
+      "range": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Sitting2",
+      "range": [
+        0.0,
+        1.0
+      ]
+    }
+  ]
+}

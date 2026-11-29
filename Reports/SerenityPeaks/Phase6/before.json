@@ -1,0 +1,5055 @@
+{
+  "unity": "6000.5.10f1",
+  "terrain": 0,
+  "objects": [
+    {
+      "name": "Bumper",
+      "position": "(0.01, 1.77, -22.08)",
+      "bounds": "Center: (0.01, 1.77, -22.08), Extents: (0.01, 0.01, 0.01)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Button_Home",
+      "position": "(0.00, 1.80, -22.07)",
+      "bounds": "Center: (0.00, 1.80, -22.07), Extents: (0.00, 0.00, 0.00)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Controller_Base",
+      "position": "(0.00, 1.80, -22.05)",
+      "bounds": "Center: (0.00, 1.77, -22.08), Extents: (0.03, 0.03, 0.06)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_White.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "TouchPad",
+      "position": "(0.00, 1.80, -22.04)",
+      "bounds": "Center: (0.00, 1.80, -22.04), Extents: (0.02, 0.00, 0.02)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trigger",
+      "position": "(0.00, 1.79, -22.03)",
+      "bounds": "Center: (0.00, 1.78, -22.03), Extents: (0.01, 0.01, 0.01)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Button_A",
+      "position": "(0.01, 1.80, -22.06)",
+      "bounds": "Center: (0.01, 1.80, -22.06), Extents: (0.01, 0.00, 0.01)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Button_B",
+      "position": "(0.01, 1.80, -22.04)",
+      "bounds": "Center: (0.01, 1.80, -22.04), Extents: (0.01, 0.00, 0.01)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "ThumbStick",
+      "position": "(-0.01, 1.80, -22.04)",
+      "bounds": "Center: (-0.01, 1.80, -22.04), Extents: (0.01, 0.01, 0.01)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "ThumbStick_Base",
+      "position": "(-0.01, 1.80, -22.04)",
+      "bounds": "Center: (-0.01, 1.80, -22.04), Extents: (0.01, 0.00, 0.01)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bumper",
+      "position": "(-0.01, 1.77, -22.08)",
+      "bounds": "Center: (-0.01, 1.77, -22.08), Extents: (0.01, 0.01, 0.01)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Button_Home",
+      "position": "(0.00, 1.80, -22.07)",
+      "bounds": "Center: (0.00, 1.80, -22.07), Extents: (0.00, 0.00, 0.00)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Controller_Base",
+      "position": "(0.00, 1.80, -22.05)",
+      "bounds": "Center: (0.00, 1.77, -22.08), Extents: (0.03, 0.03, 0.06)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_White.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "TouchPad",
+      "position": "(0.00, 1.80, -22.04)",
+      "bounds": "Center: (0.00, 1.80, -22.04), Extents: (0.02, 0.00, 0.02)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trigger",
+      "position": "(0.00, 1.79, -22.03)",
+      "bounds": "Center: (0.00, 1.78, -22.03), Extents: (0.01, 0.01, 0.01)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Button_A",
+      "position": "(-0.01, 1.80, -22.06)",
+      "bounds": "Center: (-0.01, 1.80, -22.06), Extents: (0.01, 0.00, 0.01)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Button_B",
+      "position": "(-0.01, 1.80, -22.04)",
+      "bounds": "Center: (-0.01, 1.80, -22.04), Extents: (0.01, 0.00, 0.01)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "ThumbStick",
+      "position": "(0.01, 1.80, -22.04)",
+      "bounds": "Center: (0.01, 1.80, -22.04), Extents: (0.01, 0.01, 0.01)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "ThumbStick_Base",
+      "position": "(0.01, 1.80, -22.04)",
+      "bounds": "Center: (0.01, 1.80, -22.04), Extents: (0.01, 0.00, 0.01)",
+      "mesh": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Models/UniversalController.fbx",
+      "materials": [
+        {
+          "path": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/Materials/Controller_Grey.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.753, 0.753, 0.753, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Park_Ground",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (0.00, 3.24, 17.00), Extents: (85.00, 5.39, 93.00)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/ValleyTerrain.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Meadow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/sparse_grass_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bank.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.30, 1.30)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        }
+      ]
+    },
+    {
+      "name": "Main_Path",
+      "position": "(0.00, 0.02, 0.00)",
+      "bounds": "Center: (0.00, 0.02, 0.00), Extents: (1.00, 0.02, 10.00)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityPackedTrail.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.390, 0.290, 0.200, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Cross_path",
+      "position": "(0.00, 0.03, 0.00)",
+      "bounds": "Center: (0.00, 0.03, 0.00), Extents: (10.00, 0.02, 1.00)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityPackedTrail.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.390, 0.290, 0.200, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Serenity Lake - expanded existing Pond",
+      "position": "(24.00, 0.13, 18.00)",
+      "bounds": "Center: (24.00, 0.13, 17.76), Extents: (8.30, 0.00, 6.10)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/SideLake.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Water.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Water_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Rounded lake shore stones",
+      "position": "(24.00, 0.13, 18.00)",
+      "bounds": "Center: (24.17, 0.41, 18.09), Extents: (8.86, 0.36, 6.97)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/SerenityLakeShore.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenitySlate.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.310, 0.350, 0.360, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - East Falls scenic clearing",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-18.03, 0.08, 21.82), Extents: (1.90, 0.00, 1.90)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/EastFallsClearing.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - East South scenic clearing",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-12.78, 0.37, -43.38), Extents: (1.90, 0.07, 1.90)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/EastSouthClearing.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - West Falls scenic clearing",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-27.02, 0.11, 13.18), Extents: (1.90, 0.01, 1.90)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WestFallsClearing.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - West South scenic clearing",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-25.08, 0.32, -40.62), Extents: (1.90, 0.08, 1.90)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WestSouthClearing.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - Bridge East Approach",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-10.35, 0.22, 15.86), Extents: (1.94, 0.12, 1.94)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Bridge East Approach.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - Bridge West Approach",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-21.65, 0.24, 6.14), Extents: (1.94, 0.11, 1.94)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Bridge West Approach.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - River Viewpoint Link",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-2.76, 0.14, 8.23), Extents: (2.76, 0.01, 1.53)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/River Viewpoint Link.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - Entrance River Link",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-4.16, 0.13, -22.78), Extents: (4.16, 0.08, 2.08)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Entrance River Link.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 1",
+      "position": "(-378.00, -12.00, 288.00)",
+      "bounds": "Center: (-378.00, 81.50, 288.00), Extents: (231.00, 93.50, 187.11)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Alpineridge1.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 2",
+      "position": "(-261.00, -12.00, 504.00)",
+      "bounds": "Center: (-261.00, 111.25, 504.00), Extents: (252.00, 123.25, 204.12)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Alpineridge2.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 2 snow crown",
+      "position": "(-31.00, 31.98, 47.00)",
+      "bounds": "Center: (-31.00, 35.67, 47.00), Extents: (4.13, 3.69, 4.13)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/Alpine_ridge_2_Snow.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenitySnow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.840, 0.910, 0.920, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 3",
+      "position": "(27.00, -12.00, 576.00)",
+      "bounds": "Center: (27.00, 128.25, 576.00), Extents: (266.00, 140.25, 215.46)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Alpineridge3.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 3 snow crown",
+      "position": "(-4.00, 37.44, 53.00)",
+      "bounds": "Center: (-4.01, 41.76, 53.01), Extents: (4.34, 4.32, 4.34)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/Alpine_ridge_3_Snow.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenitySnow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.840, 0.910, 0.920, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 4",
+      "position": "(387.00, -12.00, 468.00)",
+      "bounds": "Center: (387.00, 115.50, 468.00), Extents: (280.00, 127.50, 226.80)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Alpineridge4.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 4 snow crown",
+      "position": "(25.00, 32.76, 47.00)",
+      "bounds": "Center: (25.00, 36.54, 47.00), Extents: (3.85, 3.78, 3.83)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/Alpine_ridge_4_Snow.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenitySnow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.840, 0.910, 0.920, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 5",
+      "position": "(540.00, -12.00, 126.00)",
+      "bounds": "Center: (540.00, 90.00, 126.00), Extents: (273.00, 102.00, 221.13)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Alpineridge5.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 5 snow crown",
+      "position": "(47.00, 28.08, 22.00)",
+      "bounds": "Center: (47.00, 31.32, 22.00), Extents: (3.52, 3.24, 3.52)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/Alpine_ridge_5_Snow.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenitySnow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.840, 0.910, 0.920, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 6",
+      "position": "(486.00, -12.00, -297.00)",
+      "bounds": "Center: (486.00, 77.25, -297.00), Extents: (266.00, 89.25, 215.46)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Alpineridge6.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 6 snow crown",
+      "position": "(49.00, 31.20, -16.00)",
+      "bounds": "Center: (48.99, 34.80, -15.99), Extents: (4.32, 3.60, 4.33)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/Alpine_ridge_6_Snow.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenitySnow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.840, 0.910, 0.920, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 7",
+      "position": "(225.00, -12.00, -576.00)",
+      "bounds": "Center: (225.00, 81.50, -576.00), Extents: (308.00, 93.50, 249.48)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Alpineridge7.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 8",
+      "position": "(-162.00, -12.00, -612.00)",
+      "bounds": "Center: (-162.00, 77.25, -612.00), Extents: (322.00, 89.25, 260.82)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Alpineridge8.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 8 snow crown",
+      "position": "(-4.00, 29.64, -48.00)",
+      "bounds": "Center: (-4.00, 33.06, -48.01), Extents: (3.61, 3.42, 3.61)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/Alpine_ridge_8_Snow.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenitySnow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.840, 0.910, 0.920, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 9",
+      "position": "(-504.00, -12.00, -396.00)",
+      "bounds": "Center: (-504.00, 94.25, -396.00), Extents: (280.00, 106.25, 226.80)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Alpineridge9.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 9 snow crown",
+      "position": "(-42.00, 31.20, -34.00)",
+      "bounds": "Center: (-42.00, 34.80, -34.00), Extents: (3.60, 3.60, 3.60)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/Alpine_ridge_9_Snow.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenitySnow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.840, 0.910, 0.920, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Alpine ridge 10",
+      "position": "(-576.00, -12.00, 27.00)",
+      "bounds": "Center: (-576.00, 98.50, 27.00), Extents: (301.00, 110.50, 243.81)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Alpineridge10.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Misty far range 1",
+      "position": "(-1368.00, -30.00, 1656.00)",
+      "bounds": "Center: (-1368.00, 273.75, 1656.00), Extents: (704.00, 303.75, 570.24)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Mistyfarrange1.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Misty far range 1 snow crown",
+      "position": "(-60.00, 36.44, 67.00)",
+      "bounds": "Center: (-60.00, 40.76, 67.00), Extents: (5.48, 4.32, 5.47)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/Misty_far_range_1_Snow.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenitySnow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.840, 0.910, 0.920, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Misty far range 2",
+      "position": "(-774.00, -30.00, 2016.00)",
+      "bounds": "Center: (-774.00, 367.50, 2016.00), Extents: (672.00, 397.50, 544.32)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Mistyfarrange2.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Misty far range 2 snow crown",
+      "position": "(-24.00, 40.34, 76.00)",
+      "bounds": "Center: (-24.00, 45.11, 76.00), Extents: (6.66, 4.77, 6.65)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/Misty_far_range_2_Snow.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenitySnow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.840, 0.910, 0.920, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Misty far range 3",
+      "position": "(-45.00, -30.00, 2124.00)",
+      "bounds": "Center: (-45.00, 390.00, 2124.00), Extents: (736.00, 420.00, 596.16)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Mistyfarrange3.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Misty far range 3 snow crown",
+      "position": "(19.00, 41.12, 78.00)",
+      "bounds": "Center: (19.00, 45.98, 77.99), Extents: (6.78, 4.86, 6.78)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/Misty_far_range_3_Snow.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenitySnow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.840, 0.910, 0.920, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Misty far range 4",
+      "position": "(765.00, -30.00, 1890.00)",
+      "bounds": "Center: (765.00, 341.25, 1890.00), Extents: (672.00, 371.25, 544.32)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Mistyfarrange4.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Misty far range 4 snow crown",
+      "position": "(57.00, 36.44, 64.00)",
+      "bounds": "Center: (57.00, 40.76, 64.01), Extents: (5.51, 4.32, 5.50)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/Misty_far_range_4_Snow.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenitySnow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.840, 0.910, 0.920, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Misty far range 5",
+      "position": "(1404.00, -30.00, 1224.00)",
+      "bounds": "Center: (1404.00, 277.50, 1224.00), Extents: (624.00, 307.50, 505.44)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Mistyfarrange5.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Misty far range 5 snow crown",
+      "position": "(72.00, 33.32, 14.00)",
+      "bounds": "Center: (72.00, 37.28, 14.00), Extents: (4.07, 3.96, 4.07)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/Misty_far_range_5_Snow.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenitySnow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.840, 0.910, 0.920, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Misty far range 6",
+      "position": "(-1692.00, -30.00, 882.00)",
+      "bounds": "Center: (-1692.00, 288.75, 882.00), Extents: (624.00, 318.75, 505.44)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Mistyfarrange6.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_SnowRock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.300, 1.320, 1.330, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Snow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Snow_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Misty far range 6 snow crown",
+      "position": "(-73.00, 34.88, 10.00)",
+      "bounds": "Center: (-73.00, 39.02, 10.01), Extents: (5.10, 4.14, 5.09)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/Misty_far_range_6_Snow.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenitySnow.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.840, 0.910, 0.920, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Waterfall escarpment",
+      "position": "(-29.00, -0.80, 32.00)",
+      "bounds": "Center: (-29.00, 6.20, 32.00), Extents: (12.00, 7.00, 9.72)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Waterfallescarpment.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        }
+      ]
+    },
+    {
+      "name": "Falls western shoulder",
+      "position": "(-42.00, -0.80, 31.00)",
+      "bounds": "Center: (-42.00, 4.20, 31.00), Extents: (10.00, 5.00, 8.10)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/Fallswesternshoulder.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        },
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        }
+      ]
+    },
+    {
+      "name": "Entrance Trail",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (0.10, 0.11, -9.50), Extents: (1.40, 0.05, 18.50)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/EntranceTrail.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Lake Loop Trail",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (5.51, 0.19, 15.86), Extents: (6.79, 0.04, 8.14)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/LakeLoopTrail.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Waterfall and River Trail",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-9.99, 0.22, -10.36), Extents: (8.67, 0.16, 33.31)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/EastBankTrail.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Ridge Viewpoint Trail",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (1.00, 0.79, 20.73), Extents: (3.30, 0.64, 13.19)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/RidgeViewpointTrail.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Resting Garden Trail",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (11.80, 0.19, -6.03), Extents: (12.20, 0.11, 7.27)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/RestingGardenTrail.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Lake East Shore Trail",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (29.65, 0.19, -2.65), Extents: (5.65, 0.11, 10.65)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/LakeEastShoreTrail.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Creekside Clearing Trail",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-21.09, 0.21, -13.52), Extents: (7.03, 0.10, 27.39)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WestBankTrail.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "West gate post",
+      "position": "(-3.00, 1.85, -14.50)",
+      "bounds": "Center: (-3.00, 1.85, -14.50), Extents: (0.26, 1.85, 0.28)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "East gate post",
+      "position": "(3.00, 1.85, -14.50)",
+      "bounds": "Center: (3.00, 1.85, -14.50), Extents: (0.26, 1.85, 0.28)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Carved gate lintel",
+      "position": "(0.00, 3.72, -14.50)",
+      "bounds": "Center: (0.00, 3.72, -14.50), Extents: (3.25, 0.33, 0.36)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gate lower brace",
+      "position": "(0.00, 3.05, -14.50)",
+      "bounds": "Center: (0.00, 3.05, -14.50), Extents: (2.75, 0.08, 0.21)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gate timber slat",
+      "position": "(-1.80, 3.35, -14.50)",
+      "bounds": "Center: (-1.80, 3.35, -14.50), Extents: (0.06, 0.23, 0.15)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gate timber slat",
+      "position": "(-0.90, 3.35, -14.50)",
+      "bounds": "Center: (-0.90, 3.35, -14.50), Extents: (0.06, 0.23, 0.15)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gate timber slat",
+      "position": "(0.00, 3.35, -14.50)",
+      "bounds": "Center: (0.00, 3.35, -14.50), Extents: (0.06, 0.23, 0.15)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gate timber slat",
+      "position": "(0.90, 3.35, -14.50)",
+      "bounds": "Center: (0.90, 3.35, -14.50), Extents: (0.06, 0.23, 0.15)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gate timber slat",
+      "position": "(1.80, 3.35, -14.50)",
+      "bounds": "Center: (1.80, 3.35, -14.50), Extents: (0.06, 0.23, 0.15)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Serenity Peaks gate sign",
+      "position": "(0.00, 4.25, -14.45)",
+      "bounds": "Center: (0.00, 4.25, -14.45), Extents: (2.75, 0.53, 0.12)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Text - SERENITY PEAKS",
+      "position": "(0.00, 4.42, -14.31)",
+      "bounds": "Center: (0.00, 4.42, -14.31), Extents: (0.00, 0.00, 0.00)",
+      "mesh": "",
+      "materials": [
+        {
+          "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "shader": "TextMeshPro/Mobile/Distance Field",
+          "color": null,
+          "texture": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Text - VIRTUAL MOUNTAIN PARK",
+      "position": "(0.00, 3.97, -14.31)",
+      "bounds": "Center: (0.00, 3.97, -14.31), Extents: (0.00, 0.00, 0.00)",
+      "mesh": "",
+      "materials": [
+        {
+          "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "shader": "TextMeshPro/Mobile/Distance Field",
+          "color": null,
+          "texture": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Information board post left",
+      "position": "(4.20, 1.30, -17.00)",
+      "bounds": "Center: (4.20, 1.30, -17.00), Extents: (0.08, 1.25, 0.09)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Information board post right",
+      "position": "(6.60, 1.30, -17.00)",
+      "bounds": "Center: (6.60, 1.30, -17.00), Extents: (0.08, 1.25, 0.09)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trail map board",
+      "position": "(5.40, 1.93, -17.00)",
+      "bounds": "Center: (5.40, 1.93, -17.00), Extents: (1.38, 0.65, 0.09)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Text - WELCOME",
+      "position": "(5.40, 2.30, -16.89)",
+      "bounds": "Center: (5.40, 2.30, -16.89), Extents: (0.00, 0.00, 0.00)",
+      "mesh": "",
+      "materials": [
+        {
+          "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "shader": "TextMeshPro/Mobile/Distance Field",
+          "color": null,
+          "texture": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Text - LAKE  /  WATERFALL RIDGE VIEW  /  GARDEN",
+      "position": "(5.40, 1.77, -16.89)",
+      "bounds": "Center: (5.40, 1.77, -16.89), Extents: (0.00, 0.00, 0.00)",
+      "mesh": "",
+      "materials": [
+        {
+          "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "shader": "TextMeshPro/Mobile/Distance Field",
+          "color": null,
+          "texture": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Interact - hear a welcome chime",
+      "position": "(5.40, 0.83, -16.68)",
+      "bounds": "Center: (5.40, 0.83, -16.68), Extents: (0.18, 0.18, 0.18)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWelcomeBrass.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.830, 0.510, 0.160, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Player start marker - Serenity Peaks entrance",
+      "position": "(0.00, 0.03, -22.00)",
+      "bounds": "Center: (0.00, 0.03, -22.00), Extents: (0.65, 0.03, 0.65)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWelcomeBrass.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.830, 0.510, 0.160, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trail sign post",
+      "position": "(-8.20, 1.05, 10.00)",
+      "bounds": "Center: (-8.20, 1.05, 10.00), Extents: (0.11, 1.05, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trail sign plank",
+      "position": "(-8.20, 1.90, 10.00)",
+      "bounds": "Center: (-8.20, 1.90, 10.00), Extents: (0.78, 0.24, 1.02)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Text - WATERFALL  /  BRIDGE",
+      "position": "(-8.12, 1.91, 10.06)",
+      "bounds": "Center: (-8.12, 1.91, 10.06), Extents: (0.00, 0.00, 0.00)",
+      "mesh": "",
+      "materials": [
+        {
+          "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "shader": "TextMeshPro/Mobile/Distance Field",
+          "color": null,
+          "texture": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trail sign post",
+      "position": "(9.50, 1.05, 16.00)",
+      "bounds": "Center: (9.50, 1.05, 16.00), Extents: (0.11, 1.05, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trail sign plank",
+      "position": "(9.50, 1.90, 16.00)",
+      "bounds": "Center: (9.50, 1.90, 16.00), Extents: (0.81, 0.24, 1.00)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Text - SERENITY LAKE",
+      "position": "(9.42, 1.91, 16.06)",
+      "bounds": "Center: (9.42, 1.91, 16.06), Extents: (0.00, 0.00, 0.00)",
+      "mesh": "",
+      "materials": [
+        {
+          "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "shader": "TextMeshPro/Mobile/Distance Field",
+          "color": null,
+          "texture": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trail sign post",
+      "position": "(-3.50, 1.05, 18.00)",
+      "bounds": "Center: (-3.50, 1.05, 18.00), Extents: (0.08, 1.05, 0.09)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trail sign plank",
+      "position": "(-3.50, 1.90, 18.00)",
+      "bounds": "Center: (-3.50, 1.90, 18.00), Extents: (1.20, 0.24, 0.26)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Text - RIDGE VIEWPOINT",
+      "position": "(-3.51, 1.91, 18.10)",
+      "bounds": "Center: (-3.51, 1.91, 18.10), Extents: (0.00, 0.00, 0.00)",
+      "mesh": "",
+      "materials": [
+        {
+          "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "shader": "TextMeshPro/Mobile/Distance Field",
+          "color": null,
+          "texture": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trail sign post",
+      "position": "(12.40, 1.09, -12.50)",
+      "bounds": "Center: (12.40, 1.09, -12.50), Extents: (0.10, 1.05, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trail sign plank",
+      "position": "(12.40, 1.94, -12.50)",
+      "bounds": "Center: (12.40, 1.94, -12.50), Extents: (1.13, 0.24, 0.59)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Text - RESTING GARDEN",
+      "position": "(12.36, 1.95, -12.40)",
+      "bounds": "Center: (12.36, 1.95, -12.40), Extents: (0.00, 0.00, 0.00)",
+      "mesh": "",
+      "materials": [
+        {
+          "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "shader": "TextMeshPro/Mobile/Distance Field",
+          "color": null,
+          "texture": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Entrance stone west",
+      "position": "(-3.00, 0.48, -25.00)",
+      "bounds": "Center: (-3.00, 0.48, -25.00), Extents: (0.63, 0.49, 0.74)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        }
+      ]
+    },
+    {
+      "name": "Entrance stone east",
+      "position": "(4.20, 0.31, -14.20)",
+      "bounds": "Center: (4.20, 0.31, -14.20), Extents: (0.63, 0.47, 0.58)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        }
+      ]
+    },
+    {
+      "name": "Bench seat",
+      "position": "(13.00, 0.72, 24.00)",
+      "bounds": "Center: (13.00, 0.72, 24.00), Extents: (0.29, 0.07, 1.05)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back",
+      "position": "(13.24, 1.22, 24.00)",
+      "bounds": "Center: (13.24, 1.22, 24.00), Extents: (0.07, 0.36, 1.05)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "position": "(13.00, 0.45, 24.82)",
+      "bounds": "Center: (13.00, 0.45, 24.82), Extents: (0.08, 0.28, 0.07)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "position": "(13.20, 0.99, 24.82)",
+      "bounds": "Center: (13.20, 0.99, 24.82), Extents: (0.07, 0.36, 0.07)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "position": "(13.00, 0.45, 23.18)",
+      "bounds": "Center: (13.00, 0.45, 23.18), Extents: (0.08, 0.28, 0.07)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "position": "(13.20, 0.99, 23.18)",
+      "bounds": "Center: (13.20, 0.99, 23.18), Extents: (0.07, 0.36, 0.07)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench seat",
+      "position": "(34.00, 0.67, 10.00)",
+      "bounds": "Center: (34.00, 0.67, 10.00), Extents: (1.07, 0.07, 0.38)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back",
+      "position": "(33.98, 1.17, 10.24)",
+      "bounds": "Center: (33.98, 1.17, 10.24), Extents: (1.05, 0.36, 0.16)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "position": "(33.18, 0.40, 9.93)",
+      "bounds": "Center: (33.18, 0.40, 9.93), Extents: (0.08, 0.28, 0.09)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "position": "(33.17, 0.94, 10.13)",
+      "bounds": "Center: (33.17, 0.94, 10.13), Extents: (0.08, 0.36, 0.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "position": "(34.82, 0.40, 10.07)",
+      "bounds": "Center: (34.82, 0.40, 10.07), Extents: (0.08, 0.28, 0.09)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "position": "(34.80, 0.94, 10.27)",
+      "bounds": "Center: (34.80, 0.94, 10.27), Extents: (0.08, 0.36, 0.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trail sign post",
+      "position": "(14.00, 1.05, 25.50)",
+      "bounds": "Center: (14.00, 1.05, 25.50), Extents: (0.07, 1.05, 0.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trail sign plank",
+      "position": "(14.00, 1.90, 25.50)",
+      "bounds": "Center: (14.00, 1.90, 25.50), Extents: (1.20, 0.24, 0.09)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Text - SERENITY LAKE",
+      "position": "(14.00, 1.91, 25.40)",
+      "bounds": "Center: (14.00, 1.91, 25.40), Extents: (0.00, 0.00, 0.00)",
+      "mesh": "",
+      "materials": [
+        {
+          "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "shader": "TextMeshPro/Mobile/Distance Field",
+          "color": null,
+          "texture": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch stems",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (12.17, 0.45, 23.94), Extents: (2.70, 0.45, 2.67)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1153695378.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityFern.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.340, 0.180, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch gold",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (11.48, 0.54, 24.40), Extents: (2.04, 0.20, 2.09)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1848538025.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerGold.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.960, 0.650, 0.160, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch ivory",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (12.09, 0.58, 24.23), Extents: (1.85, 0.23, 2.41)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_289735307.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerIvory.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.960, 0.900, 0.720, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch coral",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (12.67, 0.73, 23.85), Extents: (2.24, 0.29, 2.64)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1600446471.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerCoral.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.820, 0.320, 0.290, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Waterfall - animated mountain cascade",
+      "position": "(-29.00, -0.62, 23.20)",
+      "bounds": "Center: (-29.00, 5.69, 27.31), Extents: (1.35, 6.31, 4.46)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/DrapedWaterfall.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Cascade.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.650, 0.790, 0.830, 0.670)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Creek flowing from the falls",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-19.05, -0.74, -25.50), Extents: (13.77, 0.13, 51.98)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/AlpineRiver.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Water.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Water_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Falls boulder 1",
+      "position": "(-31.00, 0.59, 21.00)",
+      "bounds": "Center: (-31.00, 0.59, 21.00), Extents: (0.63, 0.76, 1.18)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        }
+      ]
+    },
+    {
+      "name": "Falls boulder 2",
+      "position": "(-26.00, -1.32, 19.50)",
+      "bounds": "Center: (-26.00, -1.32, 19.50), Extents: (0.97, 0.51, 0.89)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        }
+      ]
+    },
+    {
+      "name": "Falls boulder 3",
+      "position": "(-32.00, 0.35, 25.00)",
+      "bounds": "Center: (-32.00, 0.35, 25.00), Extents: (0.73, 0.46, 0.61)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        }
+      ]
+    },
+    {
+      "name": "Falls boulder 4",
+      "position": "(-24.00, -0.78, 15.80)",
+      "bounds": "Center: (-24.00, -0.78, 15.80), Extents: (0.80, 0.53, 0.66)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge abutment 1 1",
+      "position": "(-12.43, -0.48, 15.44)",
+      "bounds": "Center: (-12.43, -0.48, 15.44), Extents: (0.42, 0.71, 0.41)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge abutment 1 -1",
+      "position": "(-11.08, -0.48, 13.86)",
+      "bounds": "Center: (-11.08, -0.48, 13.86), Extents: (0.42, 0.71, 0.41)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge abutment -1 1",
+      "position": "(-20.92, -0.48, 8.14)",
+      "bounds": "Center: (-20.92, -0.48, 8.14), Extents: (0.42, 0.71, 0.41)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge abutment -1 -1",
+      "position": "(-19.57, -0.48, 6.56)",
+      "bounds": "Center: (-19.57, -0.48, 6.56), Extents: (0.42, 0.71, 0.41)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge rail post 14",
+      "position": "(-12.32, 0.90, 15.93)",
+      "bounds": "Center: (-12.32, 0.90, 15.93), Extents: (0.10, 0.63, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge rail post 13",
+      "position": "(-13.84, 0.90, 14.62)",
+      "bounds": "Center: (-13.84, 0.90, 14.62), Extents: (0.10, 0.63, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge rail post 12",
+      "position": "(-15.36, 0.90, 13.32)",
+      "bounds": "Center: (-15.36, 0.90, 13.32), Extents: (0.10, 0.63, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge rail post 11",
+      "position": "(-16.87, 0.90, 12.02)",
+      "bounds": "Center: (-16.87, 0.90, 12.02), Extents: (0.10, 0.63, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - continuous bridge walking surface",
+      "position": "(-16.00, 0.27, 11.00)",
+      "bounds": "Center: (-16.00, 0.27, 11.00), Extents: (5.65, 0.08, 5.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 49",
+      "position": "(-11.45, 0.27, 14.91)",
+      "bounds": "Center: (-11.45, 0.27, 14.91), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 48",
+      "position": "(-11.64, 0.27, 14.75)",
+      "bounds": "Center: (-11.64, 0.27, 14.75), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 47",
+      "position": "(-11.83, 0.27, 14.59)",
+      "bounds": "Center: (-11.83, 0.27, 14.59), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 46",
+      "position": "(-12.02, 0.27, 14.42)",
+      "bounds": "Center: (-12.02, 0.27, 14.42), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 45",
+      "position": "(-12.21, 0.27, 14.26)",
+      "bounds": "Center: (-12.21, 0.27, 14.26), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 44",
+      "position": "(-12.40, 0.27, 14.10)",
+      "bounds": "Center: (-12.40, 0.27, 14.10), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 43",
+      "position": "(-12.59, 0.27, 13.93)",
+      "bounds": "Center: (-12.59, 0.27, 13.93), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 42",
+      "position": "(-12.78, 0.27, 13.77)",
+      "bounds": "Center: (-12.78, 0.27, 13.77), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 41",
+      "position": "(-12.97, 0.27, 13.61)",
+      "bounds": "Center: (-12.97, 0.27, 13.61), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 40",
+      "position": "(-13.16, 0.27, 13.44)",
+      "bounds": "Center: (-13.16, 0.27, 13.44), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 39",
+      "position": "(-13.35, 0.27, 13.28)",
+      "bounds": "Center: (-13.35, 0.27, 13.28), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 38",
+      "position": "(-13.54, 0.27, 13.12)",
+      "bounds": "Center: (-13.54, 0.27, 13.12), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 37",
+      "position": "(-13.73, 0.27, 12.96)",
+      "bounds": "Center: (-13.73, 0.27, 12.96), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 36",
+      "position": "(-13.91, 0.27, 12.79)",
+      "bounds": "Center: (-13.91, 0.27, 12.79), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 35",
+      "position": "(-14.10, 0.27, 12.63)",
+      "bounds": "Center: (-14.10, 0.27, 12.63), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 34",
+      "position": "(-14.29, 0.27, 12.47)",
+      "bounds": "Center: (-14.29, 0.27, 12.47), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 33",
+      "position": "(-14.48, 0.27, 12.30)",
+      "bounds": "Center: (-14.48, 0.27, 12.30), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 32",
+      "position": "(-14.67, 0.27, 12.14)",
+      "bounds": "Center: (-14.67, 0.27, 12.14), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 31",
+      "position": "(-14.86, 0.27, 11.98)",
+      "bounds": "Center: (-14.86, 0.27, 11.98), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 30",
+      "position": "(-15.05, 0.27, 11.81)",
+      "bounds": "Center: (-15.05, 0.27, 11.81), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 29",
+      "position": "(-15.24, 0.27, 11.65)",
+      "bounds": "Center: (-15.24, 0.27, 11.65), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 28",
+      "position": "(-15.43, 0.27, 11.49)",
+      "bounds": "Center: (-15.43, 0.27, 11.49), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 27",
+      "position": "(-15.62, 0.27, 11.33)",
+      "bounds": "Center: (-15.62, 0.27, 11.33), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 26",
+      "position": "(-15.81, 0.27, 11.16)",
+      "bounds": "Center: (-15.81, 0.27, 11.16), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 25",
+      "position": "(-16.00, 0.27, 11.00)",
+      "bounds": "Center: (-16.00, 0.27, 11.00), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 24",
+      "position": "(-16.19, 0.27, 10.84)",
+      "bounds": "Center: (-16.19, 0.27, 10.84), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 23",
+      "position": "(-16.38, 0.27, 10.67)",
+      "bounds": "Center: (-16.38, 0.27, 10.67), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 22",
+      "position": "(-16.57, 0.27, 10.51)",
+      "bounds": "Center: (-16.57, 0.27, 10.51), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 21",
+      "position": "(-16.76, 0.27, 10.35)",
+      "bounds": "Center: (-16.76, 0.27, 10.35), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 20",
+      "position": "(-16.95, 0.27, 10.19)",
+      "bounds": "Center: (-16.95, 0.27, 10.19), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 19",
+      "position": "(-17.14, 0.27, 10.02)",
+      "bounds": "Center: (-17.14, 0.27, 10.02), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 18",
+      "position": "(-17.33, 0.27, 9.86)",
+      "bounds": "Center: (-17.33, 0.27, 9.86), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 17",
+      "position": "(-17.52, 0.27, 9.70)",
+      "bounds": "Center: (-17.52, 0.27, 9.70), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 16",
+      "position": "(-17.71, 0.27, 9.53)",
+      "bounds": "Center: (-17.71, 0.27, 9.53), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 15",
+      "position": "(-17.90, 0.27, 9.37)",
+      "bounds": "Center: (-17.90, 0.27, 9.37), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 14",
+      "position": "(-18.09, 0.27, 9.21)",
+      "bounds": "Center: (-18.09, 0.27, 9.21), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 13",
+      "position": "(-18.27, 0.27, 9.04)",
+      "bounds": "Center: (-18.27, 0.27, 9.04), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 12",
+      "position": "(-18.46, 0.27, 8.88)",
+      "bounds": "Center: (-18.46, 0.27, 8.88), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 11",
+      "position": "(-18.65, 0.27, 8.72)",
+      "bounds": "Center: (-18.65, 0.27, 8.72), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - bridge plank 10",
+      "position": "(-18.84, 0.27, 8.56)",
+      "bounds": "Center: (-18.84, 0.27, 8.56), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge underbeam",
+      "position": "(-16.00, 0.12, 11.00)",
+      "bounds": "Center: (-16.00, 0.12, 11.00), Extents: (5.65, 0.13, 5.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "position": "(-19.22, 0.27, 8.23)",
+      "bounds": "Center: (-19.22, 0.27, 8.23), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "position": "(-19.98, 0.27, 7.58)",
+      "bounds": "Center: (-19.98, 0.27, 7.58), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "position": "(-19.60, 0.27, 7.90)",
+      "bounds": "Center: (-19.60, 0.27, 7.90), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "position": "(-20.17, 0.27, 7.41)",
+      "bounds": "Center: (-20.17, 0.27, 7.41), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "position": "(-19.41, 0.27, 8.07)",
+      "bounds": "Center: (-19.41, 0.27, 8.07), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "position": "(-20.55, 0.27, 7.09)",
+      "bounds": "Center: (-20.55, 0.27, 7.09), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "position": "(-20.36, 0.27, 7.25)",
+      "bounds": "Center: (-20.36, 0.27, 7.25), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "position": "(-19.03, 0.27, 8.39)",
+      "bounds": "Center: (-19.03, 0.27, 8.39), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "position": "(-19.79, 0.27, 7.74)",
+      "bounds": "Center: (-19.79, 0.27, 7.74), Extents: (1.00, 0.08, 1.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "position": "(-18.39, 0.90, 10.71)",
+      "bounds": "Center: (-18.39, 0.90, 10.71), Extents: (0.10, 0.63, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "position": "(-19.68, 0.90, 6.07)",
+      "bounds": "Center: (-19.68, 0.90, 6.07), Extents: (0.10, 0.63, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "position": "(-21.42, 0.90, 8.10)",
+      "bounds": "Center: (-21.42, 0.90, 8.10), Extents: (0.10, 0.63, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "position": "(-10.58, 0.90, 13.90)",
+      "bounds": "Center: (-10.58, 0.90, 13.90), Extents: (0.10, 0.63, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "position": "(-16.64, 0.90, 8.68)",
+      "bounds": "Center: (-16.64, 0.90, 8.68), Extents: (0.10, 0.63, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge handrail",
+      "position": "(-16.87, 1.53, 12.02)",
+      "bounds": "Center: (-16.87, 1.53, 12.02), Extents: (4.72, 0.07, 4.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge lower rail",
+      "position": "(-15.13, 0.82, 9.98)",
+      "bounds": "Center: (-15.13, 0.82, 9.98), Extents: (4.72, 0.06, 4.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "position": "(-18.16, 0.90, 7.38)",
+      "bounds": "Center: (-18.16, 0.90, 7.38), Extents: (0.10, 0.63, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "position": "(-19.91, 0.90, 9.41)",
+      "bounds": "Center: (-19.91, 0.90, 9.41), Extents: (0.10, 0.63, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "position": "(-12.09, 0.90, 12.59)",
+      "bounds": "Center: (-12.09, 0.90, 12.59), Extents: (0.10, 0.63, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "position": "(-15.13, 0.90, 9.98)",
+      "bounds": "Center: (-15.13, 0.90, 9.98), Extents: (0.10, 0.63, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge handrail post",
+      "position": "(-13.61, 0.90, 11.29)",
+      "bounds": "Center: (-13.61, 0.90, 11.29), Extents: (0.10, 0.63, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge handrail",
+      "position": "(-15.13, 1.53, 9.98)",
+      "bounds": "Center: (-15.13, 1.53, 9.98), Extents: (4.72, 0.07, 4.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bridge lower rail",
+      "position": "(-16.87, 0.82, 12.02)",
+      "bounds": "Center: (-16.87, 0.82, 12.02), Extents: (4.72, 0.06, 4.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint timber platform",
+      "position": "(2.00, 1.28, 35.70)",
+      "bounds": "Center: (2.00, 1.28, 35.70), Extents: (5.00, 0.14, 3.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint support post",
+      "position": "(-2.40, 0.51, 33.15)",
+      "bounds": "Center: (-2.40, 0.51, 33.15), Extents: (0.12, 0.78, 0.12)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint support post",
+      "position": "(-2.40, 0.51, 38.25)",
+      "bounds": "Center: (-2.40, 0.51, 38.25), Extents: (0.12, 0.78, 0.12)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint support post",
+      "position": "(6.40, 0.51, 33.15)",
+      "bounds": "Center: (6.40, 0.51, 33.15), Extents: (0.12, 0.78, 0.12)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint support post",
+      "position": "(6.40, 0.51, 38.25)",
+      "bounds": "Center: (6.40, 0.51, 38.25), Extents: (0.12, 0.78, 0.12)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint back rail",
+      "position": "(2.00, 1.96, 38.55)",
+      "bounds": "Center: (2.00, 1.96, 38.55), Extents: (4.80, 0.08, 0.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint west rail",
+      "position": "(-2.82, 1.96, 35.70)",
+      "bounds": "Center: (-2.82, 1.96, 35.70), Extents: (0.08, 0.08, 2.80)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint east rail",
+      "position": "(6.82, 1.96, 35.70)",
+      "bounds": "Center: (6.82, 1.96, 35.70), Extents: (0.08, 0.08, 2.80)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "position": "(-2.40, 1.63, 38.55)",
+      "bounds": "Center: (-2.40, 1.63, 38.55), Extents: (0.06, 0.37, 0.06)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "position": "(-1.15, 1.63, 38.55)",
+      "bounds": "Center: (-1.15, 1.63, 38.55), Extents: (0.06, 0.37, 0.06)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "position": "(0.10, 1.63, 38.55)",
+      "bounds": "Center: (0.10, 1.63, 38.55), Extents: (0.06, 0.37, 0.06)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "position": "(1.35, 1.63, 38.55)",
+      "bounds": "Center: (1.35, 1.63, 38.55), Extents: (0.06, 0.37, 0.06)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "position": "(2.60, 1.63, 38.55)",
+      "bounds": "Center: (2.60, 1.63, 38.55), Extents: (0.06, 0.37, 0.06)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "position": "(3.85, 1.63, 38.55)",
+      "bounds": "Center: (3.85, 1.63, 38.55), Extents: (0.06, 0.37, 0.06)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "position": "(5.10, 1.63, 38.55)",
+      "bounds": "Center: (5.10, 1.63, 38.55), Extents: (0.06, 0.37, 0.06)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Viewpoint rail post",
+      "position": "(6.35, 1.63, 38.55)",
+      "bounds": "Center: (6.35, 1.63, 38.55), Extents: (0.06, 0.37, 0.06)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Text - VALLEY LOOKOUT",
+      "position": "(2.00, 1.48, 32.85)",
+      "bounds": "Center: (2.00, 1.48, 32.85), Extents: (0.00, 0.00, 0.00)",
+      "mesh": "",
+      "materials": [
+        {
+          "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "shader": "TextMeshPro/Mobile/Distance Field",
+          "color": null,
+          "texture": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench seat",
+      "position": "(2.00, 1.98, 37.40)",
+      "bounds": "Center: (2.00, 1.98, 37.40), Extents: (1.05, 0.07, 0.29)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back",
+      "position": "(2.00, 2.48, 37.64)",
+      "bounds": "Center: (2.00, 2.48, 37.64), Extents: (1.05, 0.36, 0.07)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "position": "(1.18, 1.71, 37.40)",
+      "bounds": "Center: (1.18, 1.71, 37.40), Extents: (0.07, 0.28, 0.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "position": "(1.18, 2.25, 37.60)",
+      "bounds": "Center: (1.18, 2.25, 37.60), Extents: (0.07, 0.36, 0.07)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "position": "(2.82, 1.71, 37.40)",
+      "bounds": "Center: (2.82, 1.71, 37.40), Extents: (0.07, 0.28, 0.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "position": "(2.82, 2.25, 37.60)",
+      "bounds": "Center: (2.82, 2.25, 37.60), Extents: (0.07, 0.36, 0.07)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch stems",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (7.09, 1.34, 33.01), Extents: (2.75, 0.59, 2.88)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_444647646.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityFern.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.340, 0.180, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch gold",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (6.88, 1.76, 33.74), Extents: (2.60, 0.29, 2.19)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1822856628.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerGold.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.960, 0.650, 0.160, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch ivory",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (7.72, 1.68, 32.66), Extents: (1.83, 0.37, 2.37)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1695147696.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerIvory.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.960, 0.900, 0.720, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch coral",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (7.42, 1.50, 32.47), Extents: (2.47, 0.39, 2.39)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1952786435.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerCoral.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.820, 0.320, 0.290, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gazebo timber floor",
+      "position": "(24.00, 0.16, -12.00)",
+      "bounds": "Center: (24.00, 0.16, -12.00), Extents: (3.20, 0.14, 2.90)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gazebo cedar column",
+      "position": "(21.50, 1.65, -14.15)",
+      "bounds": "Center: (21.50, 1.65, -14.15), Extents: (0.14, 1.65, 0.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gazebo cedar column",
+      "position": "(21.50, 1.65, -9.85)",
+      "bounds": "Center: (21.50, 1.65, -9.85), Extents: (0.14, 1.65, 0.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gazebo cedar column",
+      "position": "(26.50, 1.65, -14.15)",
+      "bounds": "Center: (26.50, 1.65, -14.15), Extents: (0.14, 1.65, 0.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gazebo cedar column",
+      "position": "(26.50, 1.65, -9.85)",
+      "bounds": "Center: (26.50, 1.65, -9.85), Extents: (0.14, 1.65, 0.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gazebo eave beam north",
+      "position": "(24.00, 3.25, -9.70)",
+      "bounds": "Center: (24.00, 3.25, -9.70), Extents: (2.90, 0.13, 0.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gazebo eave beam south",
+      "position": "(24.00, 3.25, -14.30)",
+      "bounds": "Center: (24.00, 3.25, -14.30), Extents: (2.90, 0.13, 0.14)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gazebo eave beam east",
+      "position": "(26.55, 3.25, -12.00)",
+      "bounds": "Center: (26.55, 3.25, -12.00), Extents: (0.14, 0.13, 2.40)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gazebo eave beam west",
+      "position": "(21.45, 3.25, -12.00)",
+      "bounds": "Center: (21.45, 3.25, -12.00), Extents: (0.14, 0.13, 2.40)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Gazebo pitched timber roof",
+      "position": "(24.00, 3.35, -12.00)",
+      "bounds": "Center: (24.00, 4.35, -12.00), Extents: (2.95, 1.00, 2.95)",
+      "mesh": "Assets/SerenityPeaks/GeneratedMeshes/GazeboHipRoof.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityGazeboRoof.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.160, 0.220, 0.180, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench seat",
+      "position": "(-24.25, 0.71, -23.34)",
+      "bounds": "Center: (-24.25, 0.71, -23.34), Extents: (0.29, 0.07, 1.05)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back",
+      "position": "(-24.49, 1.21, -23.34)",
+      "bounds": "Center: (-24.49, 1.21, -23.34), Extents: (0.07, 0.36, 1.05)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "position": "(-24.25, 0.44, -24.16)",
+      "bounds": "Center: (-24.25, 0.44, -24.16), Extents: (0.08, 0.28, 0.07)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "position": "(-24.45, 0.98, -24.16)",
+      "bounds": "Center: (-24.45, 0.98, -24.16), Extents: (0.07, 0.36, 0.07)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "position": "(-24.25, 0.44, -22.52)",
+      "bounds": "Center: (-24.25, 0.44, -22.52), Extents: (0.08, 0.28, 0.07)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "position": "(-24.45, 0.98, -22.52)",
+      "bounds": "Center: (-24.45, 0.98, -22.52), Extents: (0.07, 0.36, 0.07)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench seat",
+      "position": "(24.00, 0.57, -7.60)",
+      "bounds": "Center: (24.00, 0.57, -7.60), Extents: (1.05, 0.07, 0.29)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back",
+      "position": "(24.00, 1.07, -7.84)",
+      "bounds": "Center: (24.00, 1.07, -7.84), Extents: (1.05, 0.36, 0.07)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "position": "(24.82, 0.30, -7.60)",
+      "bounds": "Center: (24.82, 0.30, -7.60), Extents: (0.07, 0.28, 0.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "position": "(24.82, 0.84, -7.80)",
+      "bounds": "Center: (24.82, 0.84, -7.80), Extents: (0.07, 0.36, 0.07)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench leg",
+      "position": "(23.18, 0.30, -7.60)",
+      "bounds": "Center: (23.18, 0.30, -7.60), Extents: (0.07, 0.28, 0.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Bench back support",
+      "position": "(23.18, 0.84, -7.80)",
+      "bounds": "Center: (23.18, 0.84, -7.80), Extents: (0.07, 0.36, 0.07)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch stems",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (20.23, 0.38, -8.09), Extents: (2.54, 0.38, 2.81)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_170524037.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityFern.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.340, 0.180, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch gold",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (19.93, 0.57, -7.53), Extents: (2.18, 0.28, 2.28)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1213707659.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerGold.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.960, 0.650, 0.160, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch ivory",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (20.38, 0.56, -8.36), Extents: (2.44, 0.28, 2.06)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1251605338.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerIvory.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.960, 0.900, 0.720, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch coral",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (19.93, 0.57, -8.39), Extents: (2.31, 0.28, 2.57)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1387718783.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerCoral.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.820, 0.320, 0.290, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch stems",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (27.81, 0.38, -6.95), Extents: (2.53, 0.38, 2.67)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1207716004.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityFern.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.340, 0.180, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch gold",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (27.77, 0.58, -6.76), Extents: (2.04, 0.30, 2.47)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_2104669418.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerGold.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.960, 0.650, 0.160, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch ivory",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (27.77, 0.55, -7.37), Extents: (2.53, 0.26, 2.28)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1257543301.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerIvory.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.960, 0.900, 0.720, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch coral",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (28.07, 0.58, -6.54), Extents: (2.33, 0.23, 2.29)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1005237112.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerCoral.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.820, 0.320, 0.290, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Visitor jacket",
+      "position": "(3.10, 0.99, -10.70)",
+      "bounds": "Center: (3.10, 0.99, -10.70), Extents: (0.31, 0.59, 0.28)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityRangerJacket.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.170, 0.320, 0.290, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Visitor head",
+      "position": "(3.10, 1.73, -10.70)",
+      "bounds": "Center: (3.10, 1.73, -10.70), Extents: (0.25, 0.18, 0.25)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityVisitorSkin.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.660, 0.430, 0.300, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Visitor left sleeve",
+      "position": "(3.40, 1.07, -10.87)",
+      "bounds": "Center: (3.40, 1.07, -10.87), Extents: (0.18, 0.42, 0.15)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityRangerJacket.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.170, 0.320, 0.290, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Visitor right sleeve",
+      "position": "(2.80, 1.07, -10.53)",
+      "bounds": "Center: (2.80, 1.07, -10.53), Extents: (0.18, 0.42, 0.15)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityRangerJacket.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.170, 0.320, 0.290, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Visitor left trouser",
+      "position": "(3.22, 0.44, -10.77)",
+      "bounds": "Center: (3.22, 0.44, -10.77), Extents: (0.11, 0.43, 0.11)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Visitor right trouser",
+      "position": "(2.98, 0.44, -10.63)",
+      "bounds": "Center: (2.98, 0.44, -10.63), Extents: (0.11, 0.43, 0.11)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Guide identification",
+      "position": "(3.10, 2.28, -10.70)",
+      "bounds": "Center: (3.10, 2.28, -10.70), Extents: (0.00, 0.00, 0.00)",
+      "mesh": "",
+      "materials": [
+        {
+          "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "shader": "TextMeshPro/Mobile/Distance Field",
+          "color": null,
+          "texture": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Visitor jacket",
+      "position": "(26.00, 1.28, -12.50)",
+      "bounds": "Center: (26.00, 1.28, -12.50), Extents: (0.30, 0.59, 0.24)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityVisitorJacket.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.470, 0.250, 0.270, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Visitor head",
+      "position": "(26.00, 2.01, -12.50)",
+      "bounds": "Center: (26.00, 2.01, -12.50), Extents: (0.23, 0.18, 0.23)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityVisitorSkin.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.660, 0.430, 0.300, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Visitor left sleeve",
+      "position": "(26.33, 1.36, -12.40)",
+      "bounds": "Center: (26.33, 1.36, -12.40), Extents: (0.18, 0.42, 0.12)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityVisitorJacket.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.470, 0.250, 0.270, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Visitor right sleeve",
+      "position": "(25.67, 1.36, -12.60)",
+      "bounds": "Center: (25.67, 1.36, -12.60), Extents: (0.18, 0.42, 0.12)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityVisitorJacket.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.470, 0.250, 0.270, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Visitor left trouser",
+      "position": "(26.13, 0.73, -12.46)",
+      "bounds": "Center: (26.13, 0.73, -12.46), Extents: (0.10, 0.43, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Visitor right trouser",
+      "position": "(25.87, 0.73, -12.54)",
+      "bounds": "Center: (25.87, 0.73, -12.54), Extents: (0.10, 0.43, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityBark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.120, 0.075, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trail sign post",
+      "position": "(20.00, 1.06, -15.80)",
+      "bounds": "Center: (20.00, 1.06, -15.80), Extents: (0.10, 1.05, 0.10)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Trail sign plank",
+      "position": "(20.00, 1.91, -15.80)",
+      "bounds": "Center: (20.00, 1.91, -15.80), Extents: (1.13, 0.24, 0.59)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Text - REST  /  WILDFLOWERS",
+      "position": "(20.04, 1.92, -15.70)",
+      "bounds": "Center: (20.04, 1.92, -15.70), Extents: (0.00, 0.00, 0.00)",
+      "mesh": "",
+      "materials": [
+        {
+          "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "shader": "TextMeshPro/Mobile/Distance Field",
+          "color": null,
+          "texture": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Pine tree trunks",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-2.15, 3.33, -0.92), Extents: (46.44, 3.31, 48.09)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/RelocatedTrunks.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Bark.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Bark_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Pine crowns",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-2.04, 6.39, -0.87), Extents: (47.63, 4.52, 49.22)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/RelocatedCrowns.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Pine.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Pine_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Fern and berry shrubs",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-1.07, 0.88, -0.70), Extents: (40.31, 0.90, 40.15)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_59887318.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Pine.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/Textures/Pine_Albedo.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Meadow boulders and trail stones",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-1.30, 0.80, 1.65), Extents: (45.16, 0.96, 44.31)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1202054076.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Rock.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.620, 0.670, 0.700, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/rock_boulder_dry_diff.jpg",
+          "tiling": "(1.50, 1.50)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch stems",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-3.07, 1.13, 28.17), Extents: (2.97, 0.73, 2.87)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_262664323.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityFern.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.340, 0.180, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch gold",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-3.19, 1.29, 28.05), Extents: (2.92, 0.45, 2.79)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_2090895811.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerGold.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.960, 0.650, 0.160, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch ivory",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-3.01, 1.36, 27.51), Extents: (2.96, 0.60, 2.02)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1660773289.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerIvory.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.960, 0.900, 0.720, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch coral",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-3.03, 1.24, 28.27), Extents: (2.13, 0.48, 2.83)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1248182012.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerCoral.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.820, 0.320, 0.290, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch stems",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-27.98, 0.50, -21.89), Extents: (2.86, 0.37, 2.47)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1329036395.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityFern.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.200, 0.340, 0.180, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch gold",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-27.74, 0.69, -21.90), Extents: (2.62, 0.28, 2.52)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1394455272.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerGold.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.960, 0.650, 0.160, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch ivory",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-27.93, 0.67, -21.46), Extents: (2.86, 0.26, 2.09)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_1031225033.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerIvory.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.960, 0.900, 0.720, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Wildflower patch coral",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (-28.60, 0.67, -21.50), Extents: (2.31, 0.22, 2.08)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/WholeScenery_915539485.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Materials/SerenityWildflowerCoral.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.820, 0.320, 0.290, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Compacted playground surface",
+      "position": "(17.00, 0.10, -29.00)",
+      "bounds": "Center: (17.00, 0.10, -29.00), Extents: (7.00, 0.08, 5.50)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Swing A-frame",
+      "position": "(12.00, 1.56, -29.75)",
+      "bounds": "Center: (12.00, 1.56, -29.75), Extents: (0.09, 1.42, 0.83)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Swing A-frame",
+      "position": "(12.00, 1.56, -28.25)",
+      "bounds": "Center: (12.00, 1.56, -28.25), Extents: (0.09, 1.42, 0.83)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Swing brace",
+      "position": "(12.00, 1.04, -29.00)",
+      "bounds": "Center: (12.00, 1.04, -29.00), Extents: (0.06, 0.06, 1.00)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Swing A-frame",
+      "position": "(16.00, 1.56, -29.75)",
+      "bounds": "Center: (16.00, 1.56, -29.75), Extents: (0.09, 1.42, 0.83)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Swing A-frame",
+      "position": "(16.00, 1.56, -28.25)",
+      "bounds": "Center: (16.00, 1.56, -28.25), Extents: (0.09, 1.42, 0.83)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Swing brace",
+      "position": "(16.00, 1.04, -29.00)",
+      "bounds": "Center: (16.00, 1.04, -29.00), Extents: (0.06, 0.06, 1.00)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Swing crossbeam",
+      "position": "(14.00, 2.94, -29.00)",
+      "bounds": "Center: (14.00, 2.94, -29.00), Extents: (2.30, 0.11, 0.11)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Slide support post",
+      "position": "(20.20, 1.16, -29.70)",
+      "bounds": "Center: (20.20, 1.16, -29.70), Extents: (0.08, 1.00, 0.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Slide support post",
+      "position": "(20.20, 1.16, -28.30)",
+      "bounds": "Center: (20.20, 1.16, -28.30), Extents: (0.08, 1.00, 0.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Slide support post",
+      "position": "(21.60, 1.16, -29.70)",
+      "bounds": "Center: (21.60, 1.16, -29.70), Extents: (0.08, 1.00, 0.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Slide support post",
+      "position": "(21.60, 1.16, -28.30)",
+      "bounds": "Center: (21.60, 1.16, -28.30), Extents: (0.08, 1.00, 0.08)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Slide platform",
+      "position": "(20.90, 1.64, -29.00)",
+      "bounds": "Center: (20.90, 1.64, -29.00), Extents: (0.80, 0.08, 0.80)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Platform handrail",
+      "position": "(20.10, 2.34, -29.00)",
+      "bounds": "Center: (20.10, 2.34, -29.00), Extents: (0.05, 0.05, 0.80)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Slide side rail",
+      "position": "(20.42, 1.16, -26.68)",
+      "bounds": "Center: (20.42, 1.16, -26.68), Extents: (0.06, 0.75, 1.50)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_PlaygroundMetal.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.280, 0.310, 0.320, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Platform handrail",
+      "position": "(21.70, 2.34, -29.00)",
+      "bounds": "Center: (21.70, 2.34, -29.00), Extents: (0.05, 0.05, 0.80)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Slide side rail",
+      "position": "(21.38, 1.16, -26.68)",
+      "bounds": "Center: (21.38, 1.16, -26.68), Extents: (0.06, 0.75, 1.50)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_PlaygroundMetal.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.280, 0.310, 0.320, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Slide chute",
+      "position": "(20.90, 0.96, -26.70)",
+      "bounds": "Center: (20.90, 0.96, -26.70), Extents: (0.45, 0.75, 1.52)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_PlaygroundMetal.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.280, 0.310, 0.320, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Access stair",
+      "position": "(20.90, 0.33, -31.50)",
+      "bounds": "Center: (20.90, 0.33, -31.50), Extents: (0.60, 0.14, 0.21)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Access stair",
+      "position": "(20.90, 0.62, -31.16)",
+      "bounds": "Center: (20.90, 0.62, -31.16), Extents: (0.60, 0.14, 0.21)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Access stair",
+      "position": "(20.90, 0.91, -30.82)",
+      "bounds": "Center: (20.90, 0.91, -30.82), Extents: (0.60, 0.14, 0.21)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Access stair",
+      "position": "(20.90, 1.20, -30.48)",
+      "bounds": "Center: (20.90, 1.20, -30.48), Extents: (0.60, 0.14, 0.21)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Access stair",
+      "position": "(20.90, 1.49, -30.14)",
+      "bounds": "Center: (20.90, 1.49, -30.14), Extents: (0.60, 0.14, 0.21)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Swing seat",
+      "position": "(13.00, 0.62, -29.00)",
+      "bounds": "Center: (13.00, 0.62, -29.00), Extents: (0.33, 0.04, 0.18)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Swing suspension",
+      "position": "(12.74, 1.75, -29.00)",
+      "bounds": "Center: (12.74, 1.75, -29.00), Extents: (0.01, 1.09, 0.01)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_PlaygroundMetal.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.280, 0.310, 0.320, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Swing suspension",
+      "position": "(13.26, 1.75, -29.00)",
+      "bounds": "Center: (13.26, 1.75, -29.00), Extents: (0.01, 1.09, 0.01)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_PlaygroundMetal.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.280, 0.310, 0.320, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Swing seat",
+      "position": "(15.00, 0.62, -29.00)",
+      "bounds": "Center: (15.00, 0.62, -29.00), Extents: (0.33, 0.04, 0.18)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Timber.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/wood_planks_grey_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Swing suspension",
+      "position": "(14.74, 1.75, -29.00)",
+      "bounds": "Center: (14.74, 1.75, -29.00), Extents: (0.01, 1.09, 0.01)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_PlaygroundMetal.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.280, 0.310, 0.320, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Swing suspension",
+      "position": "(15.26, 1.75, -29.00)",
+      "bounds": "Center: (15.26, 1.75, -29.00), Extents: (0.01, 1.09, 0.01)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_PlaygroundMetal.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(0.280, 0.310, 0.320, 1.000)",
+          "texture": "",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 5 - playground ball",
+      "position": "(18.00, 0.50, -25.20)",
+      "bounds": "Center: (18.00, 0.50, -25.20), Extents: (0.13, 0.13, 0.13)",
+      "mesh": "Library/unity default resources",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase5/Physics/RubberBall.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase5/Physics/RubberBall.png",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2 - playground approach",
+      "position": "(0.00, 0.00, 0.00)",
+      "bounds": "Center: (17.00, 0.14, -17.75), Extents: (1.30, 0.06, 6.25)",
+      "mesh": "Assets/SerenityPeaks/Phase2/Meshes/PlaygroundApproach.asset",
+      "materials": [
+        {
+          "path": "Assets/SerenityPeaks/Phase2/Materials/Phase2_Gravel.mat",
+          "shader": "Universal Render Pipeline/Lit",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "texture": "Assets/SerenityPeaks/Phase2/ScannedTextures/gravel_floor_02_diff.jpg",
+          "tiling": "(1.00, 1.00)"
+        }
+      ]
+    }
+  ],
+  "lighting": {
+    "fog": true,
+    "density": 0.01,
+    "color": "RGBA(0.660, 0.730, 0.780, 1.000)",
+    "ambient": "Trilight",
+    "sky": "Resources/unity_builtin_extra",
+    "sun": {
+      "intensity": 1.2,
+      "color": "RGBA(1.000, 0.930, 0.830, 1.000)",
+      "rotation": "(29.00, 322.00, 0.00)"
+    }
+  },
+  "volumes": [],
+  "origins": [
+    {
+      "name": "XR Origin (VR)",
+      "position": "(0.00, 0.15, -22.00)"
+    }
+  ],
+  "scripts": {
+    "ParkPlayerFootsteps": 1,
+    "ParkSeatedPlayer": 1,
+    "ParkFirstPersonBody": 1,
+    "WaterSurfaceMotion": 3,
+    "ParkInfoChime": 1,
+    "ParkInteractable": 6,
+    "ParkSeat": 7,
+    "BenchRestPoint": 7,
+    "RiverFlowSurface": 2,
+    "WaterfallAudioProximity": 1,
+    "ParkVisitorIdle": 2,
+    "ParkVisitorController": 11,
+    "ParkVisitorPatrol": 6,
+    "ParkSwing": 2,
+    "ParkBall": 1,
+    "ParkBallGame": 1,
+    "ParkChildActivity": 3,
+    "ParkAmbientEmitter": 6,
+    "ParkInteractionCoordinator": 1,
+    "ParkDialogueView": 1
+  },
+  "renderers": 338,
+  "allocatedMB": 715.318848
+}

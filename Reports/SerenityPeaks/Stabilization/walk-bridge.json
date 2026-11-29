@@ -1,0 +1,48 @@
+[
+  {
+    "route": "West bank - bridge - east bank",
+    "pass": true,
+    "timeout": false,
+    "verticalChange": -0.0508461,
+    "maxGap": 0.0451267958,
+    "minGap": -5.96046448E-08,
+    "endGap": 0.0399391353,
+    "pauseGap": 0.0,
+    "frames": 386,
+    "seconds": 6.43373871,
+    "moveSpeed": 2.5,
+    "samples": [
+      {
+        "position": "(-16.063, 0.345, 10.946)",
+        "gap": -5.96046448E-08
+      },
+      {
+        "position": "(-10.376, 0.263, 15.836)",
+        "gap": 0.03915581
+      }
+    ]
+  },
+  {
+    "route": "East bank - bridge - west bank",
+    "pass": true,
+    "timeout": false,
+    "verticalChange": -0.0249984264,
+    "maxGap": 0.0438278019,
+    "minGap": -1.1920929E-07,
+    "endGap": 0.03924845,
+    "pauseGap": 0.0,
+    "frames": 386,
+    "seconds": 6.433609,
+    "moveSpeed": 2.5,
+    "samples": [
+      {
+        "position": "(-15.937, 0.345, 11.054)",
+        "gap": -1.1920929E-07
+      },
+      {
+        "position": "(-21.624, 0.280, 6.164)",
+        "gap": 0.04148087
+      }
+    ]
+  }
+]

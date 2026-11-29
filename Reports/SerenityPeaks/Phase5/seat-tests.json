@@ -1,0 +1,62 @@
+[
+  {
+    "name": "bench selected by range and gaze",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "E mounts bench",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "seated eye aligned",
+    "pass": true,
+    "detail": "(-24.21, 1.56, -23.34)"
+  },
+  {
+    "name": "walking suspended",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "occupied seat unavailable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "tracked head offset remains free",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Escape safely stands",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "provider states restored",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "standing floor at exit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "can mount again",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "disabled component recovers controls",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "NPC seats blocked",
+    "pass": true,
+    "detail": ""
+  }
+]

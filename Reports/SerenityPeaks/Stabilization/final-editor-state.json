@@ -1,0 +1,9 @@
+{
+  "compiling": false,
+  "updating": false,
+  "playing": false,
+  "scene": "Assets/VirtualPark_Main.unity",
+  "testHarnessPresent": false,
+  "weather": 1,
+  "rigLayer": 2
+}

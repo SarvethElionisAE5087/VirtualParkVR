@@ -1,0 +1,3 @@
+Existing XR Origin retained. Recovery point assigned to ParkSeatedPlayer.
+Spawn=(0.00, 0.12, -22.00); floor collider=Entrance Trail; trigger=False; layer=Default
+Recovery threshold=-8 world Y; existing lowest terrain bounds extend to about -2.15 world Y.

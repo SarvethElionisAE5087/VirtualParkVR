@@ -1,0 +1,247 @@
+[
+  {
+    "name": "exactly one XR rig, camera and listener",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "keyboard and mouse available",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "six preserved dialogue points",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "open and close: River and timber bridge",
+    "passed": true,
+    "detail": "viewer=(-8.32, 1.90, 7.66) focus=(-8.32, 1.65, 9.91)"
+  },
+  {
+    "name": "closed: River and timber bridge",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "open and close: Your park guide",
+    "passed": true,
+    "detail": "viewer=(3.10, 1.73, -12.95) focus=(3.10, 1.48, -10.70)"
+  },
+  {
+    "name": "closed: Your park guide",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "open and close: Welcome to Serenity Peaks",
+    "passed": true,
+    "detail": "viewer=(5.40, 1.85, -19.40) focus=(5.40, 1.60, -17.15)"
+  },
+  {
+    "name": "closed: Welcome to Serenity Peaks",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "open and close: A fellow visitor",
+    "passed": true,
+    "detail": "viewer=(26.00, 2.01, -14.75) focus=(26.00, 1.76, -12.50)"
+  },
+  {
+    "name": "closed: A fellow visitor",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "open and close: At the water's edge",
+    "passed": true,
+    "detail": "viewer=(14.00, 1.90, 23.40) focus=(14.00, 1.65, 25.65)"
+  },
+  {
+    "name": "closed: At the water's edge",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "open and close: The mountain viewpoint",
+    "passed": true,
+    "detail": "viewer=(-3.48, 1.90, 15.60) focus=(-3.48, 1.65, 17.85)"
+  },
+  {
+    "name": "closed: The mountain viewpoint",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "distant interaction rejected",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "occluded interaction rejected",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "look and range produce a prompt",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "looking away hides the prompt",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "E opens the selected guide",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "second request cannot replace active dialogue",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "greeting opens once while nearby",
+    "passed": true,
+    "detail": "open events=1"
+  },
+  {
+    "name": "Enter advances exactly one page",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "text fits: Category",
+    "passed": true,
+    "detail": "A QUIET MORNING IN THE VALLEY"
+  },
+  {
+    "name": "text fits: Title",
+    "passed": true,
+    "detail": "Your park guide"
+  },
+  {
+    "name": "text fits: Heading",
+    "passed": true,
+    "detail": "Follow the river"
+  },
+  {
+    "name": "text fits: Body",
+    "passed": true,
+    "detail": "From the entrance, take the path to your left toward the river. Follow the near bank north to the timber bridge. Cross there to explore the opposite bank, then return over the same bridge."
+  },
+  {
+    "name": "text fits: Page and keyboard hints",
+    "passed": true,
+    "detail": "2 / 4    ·    ENTER to continue    ·    ESC to close"
+  },
+  {
+    "name": "text fits: Label",
+    "passed": true,
+    "detail": "Close"
+  },
+  {
+    "name": "text fits: Label",
+    "passed": true,
+    "detail": "Continue  →"
+  },
+  {
+    "name": "Escape closes and restores exploration",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "prompt returns after close",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "existing XRI select event opens guide",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "text fits: Category",
+    "passed": true,
+    "detail": "PARK INFORMATION"
+  },
+  {
+    "name": "text fits: Title",
+    "passed": true,
+    "detail": "Welcome to Serenity Peaks"
+  },
+  {
+    "name": "text fits: Heading",
+    "passed": true,
+    "detail": "Choose your first walk"
+  },
+  {
+    "name": "text fits: Body",
+    "passed": true,
+    "detail": "The river paths and timber bridge lie to the west. Continue north toward the lake and mountain viewpoint, or follow the garden path east toward the resting garden and playground."
+  },
+  {
+    "name": "text fits: Page and keyboard hints",
+    "passed": true,
+    "detail": "1 / 2    ·    ENTER to continue    ·    ESC to close"
+  },
+  {
+    "name": "text fits: Label",
+    "passed": true,
+    "detail": "Close"
+  },
+  {
+    "name": "text fits: Label",
+    "passed": true,
+    "detail": "Continue  →"
+  },
+  {
+    "name": "UI close button is wired",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "UI continue button is wired",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "mouse pointer raycast and click advances the panel",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "mouse pointer raycast and click closes the panel",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "walking out of range closes the panel",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "optional assigned voice starts",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "dialogue close stops voice",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "every enabled patrol has real animation assets",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "E and Escape no longer conflict with simulator overrides",
+    "passed": true,
+    "detail": null
+  }
+]

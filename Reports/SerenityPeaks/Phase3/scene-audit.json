@@ -1,0 +1,102 @@
+{
+  "scene": "Assets/VirtualPark_Main.unity",
+  "compiling": false,
+  "missingScripts": [],
+  "brokenMaterials": [],
+  "origins": 1,
+  "cameras": 1,
+  "listeners": 1,
+  "eventSystems": 1,
+  "coordinators": 1,
+  "targets": [
+    {
+      "name": "Mixamo Visitor Slot - garden guest stand-in",
+      "prompt": "Talk to the visitor",
+      "validData": true,
+      "pageCount": 2,
+      "colliderCount": 1,
+      "managerAssigned": true,
+      "focus": "(26.00, 1.76, -12.50)"
+    },
+    {
+      "name": "Interact - hear a welcome chime",
+      "prompt": "Read the park information",
+      "validData": true,
+      "pageCount": 2,
+      "colliderCount": 2,
+      "managerAssigned": true,
+      "focus": "(5.40, 1.60, -17.15)"
+    },
+    {
+      "name": "Garden west bench",
+      "prompt": "Pause at the bench",
+      "validData": true,
+      "pageCount": 1,
+      "colliderCount": 6,
+      "managerAssigned": true,
+      "focus": "(-24.25, 1.06, -23.34)"
+    },
+    {
+      "name": "Lake overlook marker",
+      "prompt": "Read the waterside information",
+      "validData": true,
+      "pageCount": 1,
+      "colliderCount": 2,
+      "managerAssigned": true,
+      "focus": "(14.00, 1.65, 25.65)"
+    },
+    {
+      "name": "To the ridge",
+      "prompt": "Read about the mountain viewpoint",
+      "validData": true,
+      "pageCount": 2,
+      "colliderCount": 2,
+      "managerAssigned": true,
+      "focus": "(-3.48, 1.65, 17.85)"
+    },
+    {
+      "name": "Ridge panorama bench",
+      "prompt": "Pause at the bench",
+      "validData": true,
+      "pageCount": 1,
+      "colliderCount": 6,
+      "managerAssigned": true,
+      "focus": "(2.00, 2.33, 37.40)"
+    },
+    {
+      "name": "Mixamo Visitor Slot - forest ranger stand-in",
+      "prompt": "Talk to the park guide",
+      "validData": true,
+      "pageCount": 4,
+      "colliderCount": 1,
+      "managerAssigned": true,
+      "focus": "(3.10, 1.48, -10.70)"
+    },
+    {
+      "name": "To the waterfall",
+      "prompt": "Read about the river and bridge",
+      "validData": true,
+      "pageCount": 2,
+      "colliderCount": 2,
+      "managerAssigned": true,
+      "focus": "(-8.32, 1.65, 9.91)"
+    }
+  ],
+  "humanAnimationAssets": [],
+  "visitors": [
+    {
+      "name": "Mixamo Visitor Slot - garden guest stand-in",
+      "HasHumanoid": false,
+      "CanWalk": false
+    },
+    {
+      "name": "Mixamo Visitor Slot - forest ranger stand-in",
+      "HasHumanoid": false,
+      "CanWalk": false
+    }
+  ],
+  "nearFarUIEnabled": [
+    true,
+    true
+  ]
+}

@@ -1,0 +1,73 @@
+PHASE 2 IMPORT / STATIC PHYSICS PREFLIGHT
+This is not a Play Mode traversal or headset performance test.
+MESH Alpineridge1: 6561 vertices, 3 submeshes
+MESH Alpineridge2: 6561 vertices, 3 submeshes
+MESH Alpineridge3: 6561 vertices, 3 submeshes
+MESH Alpineridge4: 6561 vertices, 3 submeshes
+MESH Alpineridge5: 6561 vertices, 3 submeshes
+MESH Alpineridge6: 6561 vertices, 3 submeshes
+MESH Alpineridge7: 6561 vertices, 3 submeshes
+MESH Alpineridge8: 6561 vertices, 3 submeshes
+MESH Alpineridge9: 6561 vertices, 3 submeshes
+MESH Alpineridge10: 6561 vertices, 3 submeshes
+MESH AlpineRiver: 6885 vertices, 1 submeshes
+MESH Bridge East Approach: 56 vertices, 1 submeshes
+MESH Bridge West Approach: 56 vertices, 1 submeshes
+MESH DrapedWaterfall: 2193 vertices, 1 submeshes
+MESH EastBankTrail: 1400 vertices, 1 submeshes
+MESH EastFallsClearing: 66 vertices, 1 submeshes
+MESH EastSouthClearing: 66 vertices, 1 submeshes
+MESH Entrance River Link: 140 vertices, 1 submeshes
+MESH EntranceTrail: 651 vertices, 1 submeshes
+MESH Fallswesternshoulder: 2401 vertices, 3 submeshes
+MESH LakeEastShoreTrail: 455 vertices, 1 submeshes
+MESH LakeLoopTrail: 357 vertices, 1 submeshes
+MESH Mistyfarrange1: 6561 vertices, 3 submeshes
+MESH Mistyfarrange2: 6561 vertices, 3 submeshes
+MESH Mistyfarrange3: 6561 vertices, 3 submeshes
+MESH Mistyfarrange4: 6561 vertices, 3 submeshes
+MESH Mistyfarrange5: 6561 vertices, 3 submeshes
+MESH Mistyfarrange6: 6561 vertices, 3 submeshes
+MESH ParkExtentCollider: 960 vertices, 1 submeshes
+MESH PlaygroundApproach: 42 vertices, 1 submeshes
+MESH RelocatedBoulders: 35281 vertices, 1 submeshes
+MESH RelocatedCrowns: 4635 vertices, 1 submeshes
+MESH RelocatedShrubs: 27972 vertices, 1 submeshes
+MESH RelocatedTrunks: 9064 vertices, 1 submeshes
+MESH RestingGardenTrail: 490 vertices, 1 submeshes
+MESH RidgeViewpointTrail: 469 vertices, 1 submeshes
+MESH River Viewpoint Link: 91 vertices, 1 submeshes
+MESH RiverEdgeSafetyCollider: 3048 vertices, 1 submeshes
+MESH SideLake: 2580 vertices, 1 submeshes
+MESH ValleyTerrain: 63865 vertices, 3 submeshes
+MESH Waterfallescarpment: 2401 vertices, 3 submeshes
+MESH WestBankTrail: 1400 vertices, 1 submeshes
+MESH WestFallsClearing: 66 vertices, 1 submeshes
+MESH WestSouthClearing: 66 vertices, 1 submeshes
+MESH WholeScenery_59887318: 51500 vertices, 1 submeshes
+MESH WholeScenery_170524037: 3168 vertices, 1 submeshes
+MESH WholeScenery_262664323: 3696 vertices, 1 submeshes
+MESH WholeScenery_289735307: 3605 vertices, 1 submeshes
+MESH WholeScenery_444647646: 2112 vertices, 1 submeshes
+MESH WholeScenery_915539485: 6180 vertices, 1 submeshes
+MESH WholeScenery_1005237112: 6180 vertices, 1 submeshes
+MESH WholeScenery_1031225033: 6695 vertices, 1 submeshes
+MESH WholeScenery_1153695378: 1936 vertices, 1 submeshes
+MESH WholeScenery_1202054076: 47895 vertices, 1 submeshes
+MESH WholeScenery_1207716004: 3168 vertices, 1 submeshes
+MESH WholeScenery_1213707659: 6180 vertices, 1 submeshes
+MESH WholeScenery_1248182012: 7210 vertices, 1 submeshes
+MESH WholeScenery_1251605338: 6180 vertices, 1 submeshes
+MESH WholeScenery_1257543301: 6180 vertices, 1 submeshes
+MESH WholeScenery_1329036395: 3344 vertices, 1 submeshes
+MESH WholeScenery_1387718783: 6180 vertices, 1 submeshes
+MESH WholeScenery_1394455272: 6695 vertices, 1 submeshes
+MESH WholeScenery_1600446471: 3605 vertices, 1 submeshes
+MESH WholeScenery_1660773289: 7210 vertices, 1 submeshes
+MESH WholeScenery_1695147696: 4120 vertices, 1 submeshes
+MESH WholeScenery_1822856628: 4120 vertices, 1 submeshes
+MESH WholeScenery_1848538025: 4120 vertices, 1 submeshes
+MESH WholeScenery_1952786435: 4120 vertices, 1 submeshes
+MESH WholeScenery_2090895811: 7210 vertices, 1 submeshes
+MESH WholeScenery_2104669418: 6180 vertices, 1 submeshes
+Errors: 0

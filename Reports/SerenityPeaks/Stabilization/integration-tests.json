@@ -1,0 +1,122 @@
+[
+  {
+    "name": "seating and clear head: Ridge panorama bench",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "ball grab blocked while seated: Ridge panorama bench",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "stand restores collision: Ridge panorama bench",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "seating and clear head: Fountain bench 39",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "ball grab blocked while seated: Fountain bench 39",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "stand restores collision: Fountain bench 39",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "seating and clear head: Fountain bench 51",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "ball grab blocked while seated: Fountain bench 51",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "stand restores collision: Fountain bench 51",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "seating and clear head: Garden west bench",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "ball grab blocked while seated: Garden west bench",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "stand restores collision: Garden west bench",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "seating and clear head: Lake overlook bench",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "ball grab blocked while seated: Lake overlook bench",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "stand restores collision: Lake overlook bench",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "XR filter permits free player",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "XR target reachable before selection",
+    "pass": true,
+    "detail": "Phase 5 - playground ball"
+  },
+  {
+    "name": "XRI grab shares coordinator and pauses child game",
+    "pass": true,
+    "detail": "selected=True active=Phase 5 - playground ball (SerenityPeaks.ParkBall) ball=(18.00, 0.31, -25.20) head=(19.30, 1.85, -25.20)"
+  },
+  {
+    "name": "XRI release clears activity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop pickup pauses children",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "disabled held ball restores physics and coordinator",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "XR grab re-enabled after recovery",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "no duplicate rigs or managers",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "XR grab re-enabled after recovery",
+    "pass": true,
+    "detail": ""
+  }
+]

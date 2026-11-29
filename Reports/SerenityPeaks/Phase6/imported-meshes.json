@@ -1,0 +1,922 @@
+[
+  {
+    "path": "Assets/SerenityPeaks/Phase6/Environment/dandelion_01/dandelion_01.fbx",
+    "meshes": [
+      {
+        "name": "dandelion_01_a_LOD0",
+        "vertices": 18290,
+        "triangles": 23542,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(0.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_a_LOD1",
+        "vertices": 1490,
+        "triangles": 1933,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(0.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_a_LOD2",
+        "vertices": 510,
+        "triangles": 629,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(0.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_a_LOD3",
+        "vertices": 280,
+        "triangles": 260,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(0.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_b_LOD0",
+        "vertices": 18245,
+        "triangles": 23358,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(1.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_b_LOD1",
+        "vertices": 1446,
+        "triangles": 1873,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(1.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_b_LOD2",
+        "vertices": 499,
+        "triangles": 619,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(1.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_b_LOD3",
+        "vertices": 281,
+        "triangles": 265,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(1.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_c_LOD0",
+        "vertices": 2303,
+        "triangles": 3180,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(2.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_c_LOD1",
+        "vertices": 830,
+        "triangles": 998,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(2.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_c_LOD2",
+        "vertices": 283,
+        "triangles": 326,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(2.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_c_LOD3",
+        "vertices": 182,
+        "triangles": 156,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(2.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_d_LOD0",
+        "vertices": 1866,
+        "triangles": 2604,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(3.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_d_LOD1",
+        "vertices": 733,
+        "triangles": 880,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(3.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_d_LOD2",
+        "vertices": 265,
+        "triangles": 302,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(3.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_d_LOD3",
+        "vertices": 182,
+        "triangles": 154,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(3.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_e_LOD0",
+        "vertices": 1355,
+        "triangles": 2080,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(4.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_e_LOD1",
+        "vertices": 423,
+        "triangles": 520,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(4.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_e_LOD2",
+        "vertices": 243,
+        "triangles": 280,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(4.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "dandelion_01_e_LOD3",
+        "vertices": 162,
+        "triangles": 140,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(4.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "dandelion_01",
+            "tex": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "Assets/SerenityPeaks/Phase6/Environment/fern_02/fern_02.fbx",
+    "meshes": [
+      {
+        "name": "fern_02_a",
+        "vertices": 537,
+        "triangles": 784,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(0.00, 0.00, 1.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "fern_02",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "fern_02_b",
+        "vertices": 1627,
+        "triangles": 2384,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(0.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "fern_02",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "fern_02_c",
+        "vertices": 1533,
+        "triangles": 2248,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-1.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "fern_02",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "fern_02_d",
+        "vertices": 556,
+        "triangles": 816,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-1.00, 0.00, 1.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "fern_02",
+            "tex": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "Assets/SerenityPeaks/Phase6/Environment/flower_heliophila/flower_heliophila.fbx",
+    "meshes": [
+      {
+        "name": "flower_heliophila_large_LOD0",
+        "vertices": 39882,
+        "triangles": 51517,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.01, 0.01, 0.00)",
+        "position": "(0.50, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "flower_heliophila",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "flower_heliophila_large_LOD1",
+        "vertices": 42251,
+        "triangles": 54300,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.01, 0.01, 0.00)",
+        "position": "(0.50, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "flower_heliophila",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "flower_heliophila_large_LOD2",
+        "vertices": 33503,
+        "triangles": 43068,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.01, 0.01, 0.00)",
+        "position": "(0.50, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "flower_heliophila",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "flower_heliophila_large_LOD3",
+        "vertices": 16542,
+        "triangles": 18694,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.01, 0.01, 0.00)",
+        "position": "(0.50, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "flower_heliophila",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "flower_heliophila_medium_LOD0",
+        "vertices": 25560,
+        "triangles": 32511,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-0.50, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "flower_heliophila",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "flower_heliophila_medium_LOD1",
+        "vertices": 24851,
+        "triangles": 31812,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-0.50, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "flower_heliophila",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "flower_heliophila_medium_LOD2",
+        "vertices": 19755,
+        "triangles": 25318,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-0.50, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "flower_heliophila",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "flower_heliophila_medium_LOD3",
+        "vertices": 10567,
+        "triangles": 11748,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-0.50, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "flower_heliophila",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "flower_heliophila_small_LOD0",
+        "vertices": 13806,
+        "triangles": 17593,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-1.10, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "flower_heliophila",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "flower_heliophila_small_LOD1",
+        "vertices": 13089,
+        "triangles": 16762,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-1.10, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "flower_heliophila",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "flower_heliophila_small_LOD2",
+        "vertices": 11729,
+        "triangles": 15056,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-1.10, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "flower_heliophila",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "flower_heliophila_small_LOD3",
+        "vertices": 5770,
+        "triangles": 6535,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-1.10, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "flower_heliophila",
+            "tex": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01.fbx",
+    "meshes": [
+      {
+        "name": "grass_medium_01_large_a_LOD0",
+        "vertices": 7044,
+        "triangles": 6422,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(2.40, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_large_b_LOD0",
+        "vertices": 4823,
+        "triangles": 4626,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(2.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_large_c_LOD0",
+        "vertices": 6405,
+        "triangles": 5945,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(1.60, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_mid_a_LOD0",
+        "vertices": 2593,
+        "triangles": 2287,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(1.20, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_mid_b_LOD0",
+        "vertices": 1386,
+        "triangles": 1257,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(0.80, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_mid_c_LOD0",
+        "vertices": 1580,
+        "triangles": 1466,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(0.40, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_small_a_LOD0",
+        "vertices": 888,
+        "triangles": 833,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(0.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_small_b_LOD0",
+        "vertices": 700,
+        "triangles": 653,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-0.40, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_tall_a_LOD0",
+        "vertices": 330,
+        "triangles": 290,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-0.80, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_tall_b_LOD0",
+        "vertices": 354,
+        "triangles": 310,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-1.20, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_tall_c_LOD0",
+        "vertices": 394,
+        "triangles": 340,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-1.60, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_tiny_a_LOD0",
+        "vertices": 87,
+        "triangles": 79,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-2.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_tiny_b_LOD0",
+        "vertices": 30,
+        "triangles": 28,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-2.20, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_tiny_c_LOD0",
+        "vertices": 44,
+        "triangles": 40,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-2.40, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_tiny_d_LOD0",
+        "vertices": 36,
+        "triangles": 32,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-2.60, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_tiny_e_LOD0",
+        "vertices": 66,
+        "triangles": 62,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-2.80, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      },
+      {
+        "name": "grass_medium_01_tiny_f_LOD0",
+        "vertices": 60,
+        "triangles": 60,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-3.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "grass_medium_01",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/grass_medium_01/grass_medium_01_diff_1k.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "Assets/SerenityPeaks/Phase6/Environment/shrub_01/shrub_01.fbx",
+    "meshes": [
+      {
+        "name": "shrub_01_a_LOD0",
+        "vertices": 5425,
+        "triangles": 8780,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-0.60, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "shrub_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "shrub_01_b_LOD0",
+        "vertices": 3753,
+        "triangles": 6064,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(-0.30, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "shrub_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "shrub_01_c_LOD0",
+        "vertices": 3292,
+        "triangles": 5348,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(0.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "shrub_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "shrub_01_d_LOD0",
+        "vertices": 2512,
+        "triangles": 4040,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(0.30, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "shrub_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "shrub_01_e_LOD0",
+        "vertices": 2388,
+        "triangles": 3836,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(0.50, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "shrub_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "shrub_01_f_LOD0",
+        "vertices": 1678,
+        "triangles": 2676,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(0.70, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "shrub_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "shrub_01_g_LOD0",
+        "vertices": 21838,
+        "triangles": 31548,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(0.98, 0.00, 0.01)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "shrub_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "shrub_01_h_LOD0",
+        "vertices": 39616,
+        "triangles": 57521,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(1.39, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "shrub_01",
+            "tex": ""
+          }
+        ]
+      },
+      {
+        "name": "shrub_01_i_LOD0",
+        "vertices": 24869,
+        "triangles": 36199,
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)",
+        "position": "(1.77, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "shrub_01",
+            "tex": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "Assets/SerenityPeaks/Phase6/Environment/tree_small_02/tree_small_02.fbx",
+    "meshes": [
+      {
+        "name": "tree_small_02",
+        "vertices": 1777278,
+        "triangles": 2062487,
+        "bounds": "Center: (0.00, -0.01, 0.02), Extents: (0.01, 0.02, 0.02)",
+        "position": "(0.00, 0.00, 0.00)",
+        "scale": "(100.00, 100.00, 100.00)",
+        "materials": [
+          {
+            "name": "tree_small_02_branches",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/tree_small_02/tree_small_02_branch_diff_1k.png"
+          },
+          {
+            "name": "tree_small_02_leaves",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/tree_small_02/tree_small_02_leaves_diff_1k.png"
+          },
+          {
+            "name": "tree_small_02_trunk",
+            "tex": "Assets/SerenityPeaks/Phase6/Environment/tree_small_02/tree_small_02_diff_1k.jpg"
+          }
+        ]
+      }
+    ]
+  }
+]

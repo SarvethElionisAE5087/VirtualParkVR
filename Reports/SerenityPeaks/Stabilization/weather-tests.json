@@ -1,0 +1,77 @@
+[
+  {
+    "name": "clear startup",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "fade in and bounded visible particles",
+    "pass": true,
+    "detail": {
+      "max": 332,
+      "maxStep": 0.0385614745,
+      "intensity": 1.0
+    }
+  },
+  {
+    "name": "droplets fall in world space",
+    "pass": true,
+    "detail": {
+      "tracked": 294,
+      "meanDeltaY": -0.6743541
+    }
+  },
+  {
+    "name": "gradual fade out",
+    "pass": true,
+    "detail": {
+      "start": 1.0,
+      "current": 0.7782938
+    }
+  },
+  {
+    "name": "clear returns and particles expire",
+    "pass": true,
+    "detail": {
+      "state": "Clear",
+      "particles": 0
+    }
+  },
+  {
+    "name": "disable immediately stops owned effect 0",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "disable immediately stops owned effect 1",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "disable immediately stops owned effect 2",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "eligible random scheduler starts rain",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "one reused controller and emitter",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "no duplicate player or listener",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "memory observation",
+    "beforeMB": 1057.1901016235352,
+    "afterMB": 1161.4567737579346,
+    "frames": 888,
+    "particleCap": 600
+  }
+]

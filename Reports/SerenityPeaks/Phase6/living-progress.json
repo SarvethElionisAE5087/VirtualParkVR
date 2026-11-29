@@ -1,0 +1,112 @@
+[
+  {
+    "name": "journal begins with no completed actions",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "unknown objectives are ignored",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "proximity does not activate display",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "fountain visit discovered",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "fountain has reachable prompt",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "queued E starts display and completes action",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "water jet geometry animates",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "holding proximity does not repeat trigger",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Escape releases fountain interaction",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "journal opens seven live status pages",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "journal page navigation works",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "journal text fits: Category",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "journal text fits: Title",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "journal text fits: Heading",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "journal text fits: Body",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "journal text fits: Page and keyboard hints",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "journal text fits: Label",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "journal text fits: Label",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "journal closes",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "one assigned 3D fountain loop attenuates",
+    "pass": true,
+    "detail": "near=0.02129519 far=0 clip=river (UnityEngine.AudioClip)"
+  },
+  {
+    "name": "display returns to quiet flow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "simulation advanced",
+    "pass": true,
+    "detail": "frames=787"
+  }
+]

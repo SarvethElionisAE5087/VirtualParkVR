@@ -1,0 +1,210 @@
+{
+  "checks": [
+    {
+      "name": "no duplicate world-text paths",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/To the waterfall/Text - WATERFALL  /  BRIDGE original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Welcoming timber entrance/Text - VIRTUAL MOUNTAIN PARK original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Welcome information board/Text - LAKE  /  WATERFALL RIDGE VIEW  /  GARDEN original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Garden welcome marker/Text - REST  /  WILDFLOWERS original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/High valley viewpoint/Text - VALLEY LOOKOUT original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Garden discovery board/Map title original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Lake overlook marker/Text - SERENITY LAKE original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/To the ridge/Text - RIDGE VIEWPOINT original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Mixamo Visitor Slot - forest ranger stand-in/Guide identification original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/To the garden/Text - RESTING GARDEN original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain discovery board/Map title original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Welcoming timber entrance/Text - SERENITY PEAKS original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/To the lake/Text - SERENITY LAKE original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Entrance discovery board/Map title original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Welcome information board/Text - WELCOME original wording preserved",
+      "pass": true
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/To the garden/Text - RESTING GARDEN - reverse face fits and positive scale",
+      "pass": true,
+      "fontSize": 1.45
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/To the lake/Text - SERENITY LAKE - reverse face fits and positive scale",
+      "pass": true,
+      "fontSize": 1.45
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Welcome information board/Text - LAKE  /  WATERFALL RIDGE VIEW  /  GARDEN - reverse face fits and positive scale",
+      "pass": true,
+      "fontSize": 1.55
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Entrance discovery board/Map title - reverse face fits and positive scale",
+      "pass": true,
+      "fontSize": 0.95
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/To the ridge/Text - RIDGE VIEWPOINT - reverse face fits and positive scale",
+      "pass": true,
+      "fontSize": 1.45
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/To the lake/Text - SERENITY LAKE fits and positive scale",
+      "pass": true,
+      "fontSize": 1.45
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/To the ridge/Text - RIDGE VIEWPOINT fits and positive scale",
+      "pass": true,
+      "fontSize": 1.45
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain discovery board/Map title fits and positive scale",
+      "pass": true,
+      "fontSize": 0.95
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Welcoming timber entrance/Text - SERENITY PEAKS - reverse face fits and positive scale",
+      "pass": true,
+      "fontSize": 4.0
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/To the garden/Text - RESTING GARDEN fits and positive scale",
+      "pass": true,
+      "fontSize": 1.45
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Welcome information board/Text - WELCOME - reverse face fits and positive scale",
+      "pass": true,
+      "fontSize": 2.6
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/To the waterfall/Text - WATERFALL  /  BRIDGE fits and positive scale",
+      "pass": true,
+      "fontSize": 1.45
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Entrance discovery board/Map title fits and positive scale",
+      "pass": true,
+      "fontSize": 0.95
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Welcoming timber entrance/Text - VIRTUAL MOUNTAIN PARK - reverse face fits and positive scale",
+      "pass": true,
+      "fontSize": 1.75
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Garden discovery board/Map title - reverse face fits and positive scale",
+      "pass": true,
+      "fontSize": 0.95
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Garden discovery board/Map title fits and positive scale",
+      "pass": true,
+      "fontSize": 0.95
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Garden welcome marker/Text - REST  /  WILDFLOWERS - reverse face fits and positive scale",
+      "pass": true,
+      "fontSize": 1.45
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Welcome information board/Text - WELCOME fits and positive scale",
+      "pass": true,
+      "fontSize": 2.6
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Welcome information board/Text - LAKE  /  WATERFALL RIDGE VIEW  /  GARDEN fits and positive scale",
+      "pass": true,
+      "fontSize": 1.55
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Welcoming timber entrance/Text - VIRTUAL MOUNTAIN PARK fits and positive scale",
+      "pass": true,
+      "fontSize": 1.75
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/High valley viewpoint/Text - VALLEY LOOKOUT fits and positive scale",
+      "pass": true,
+      "fontSize": 1.5
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Lake overlook marker/Text - SERENITY LAKE fits and positive scale",
+      "pass": true,
+      "fontSize": 1.45
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Mixamo Visitor Slot - forest ranger stand-in/Guide identification fits and positive scale",
+      "pass": true,
+      "fontSize": 2.4
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Lake overlook marker/Text - SERENITY LAKE - reverse face fits and positive scale",
+      "pass": true,
+      "fontSize": 1.45
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Garden welcome marker/Text - REST  /  WILDFLOWERS fits and positive scale",
+      "pass": true,
+      "fontSize": 1.45
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Phase 6 - living park/Fountain discovery board/Map title - reverse face fits and positive scale",
+      "pass": true,
+      "fontSize": 0.95
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/To the waterfall/Text - WATERFALL  /  BRIDGE - reverse face fits and positive scale",
+      "pass": true,
+      "fontSize": 1.45
+    },
+    {
+      "name": "SERENITY PEAKS - Virtual Mountain Park/Welcoming timber entrance/Text - SERENITY PEAKS fits and positive scale",
+      "pass": true,
+      "fontSize": 4.0
+    }
+  ],
+  "weatherShaderErrors": [],
+  "worldTextCount": 28
+}

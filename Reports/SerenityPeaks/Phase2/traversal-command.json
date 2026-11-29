@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Phase2LiveQA.cs",
+      "entry": "Phase2LiveQA.Traverse",
+      "timeout_ms": 60000
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 3081,
+      "executeMs": 179,
+      "assemblyName": "PipelineRunScript_Phase2LiveQA_1df6f239acec405892181f37c3aee669",
+      "success": true,
+      "result": "{\r\n  \"method\": \"Play Mode CharacterController.Move probe matching existing rig dimensions; not controller-input or headset testing\",\r\n  \"results\": [\r\n    {\r\n      \"route\": \"EastBankTrail\",\r\n      \"passed\": true,\r\n      \"steps\": 1327,\r\n      \"maxHorizontalError\": 0.0,\r\n      \"maxDropBelowSurface\": 0.0,\r\n      \"worstTarget\": \"(-12.78, 0.41, -43.38)\",\r\n      \"firstBlock\": null\r\n    },\r\n    {\r\n      \"route\": \"WestBankTrail\",\r\n      \"passed\": true,\r\n      \"steps\": 1119,\r\n      \"maxHorizontalError\": 0.0,\r\n      \"maxDropBelowSurface\": 0.0,\r\n      \"worstTarget\": \"(-25.08, 0.35, -40.62)\",\r\n      \"firstBlock\": null\r\n    },\r\n    {\r\n      \"route\": \"EntranceTrail\",\r\n      \"passed\": true,\r\n      \"steps\": 644,\r\n      \"maxHorizontalError\": 1.45519152E-11,\r\n      \"maxDropBelowSurface\": 0.0,\r\n      \"worstTarget\": \"(0.00, 0.07, -9.96)\",\r\n      \"firstBlock\": null\r\n    },\r\n    {\r\n      \"route\": \"LakeLoopTrail\",\r\n      \"passed\": true,\r\n      \"steps\": 367,\r\n      \"maxHorizontalError\": 0.0,\r\n      \"maxDropBelowSurface\": 0.0,\r\n      \"worstTarget\": \"(0.00, 0.20, 8.00)\",\r\n      \"firstBlock\": null\r\n    },\r\n    {\r\n      \"route\": \"RidgeViewpointTrail\",\r\n      \"passed\": true,\r\n      \"steps\": 464,\r\n      \"maxHorizontalError\": 0.0,\r\n      \"maxDropBelowSurface\": 0.0,\r\n      \"worstTarget\": \"(0.00, 0.20, 8.00)\",\r\n      \"firstBlock\": null\r\n    },\r\n    {\r\n      \"route\": \"RestingGardenTrail\",\r\n      \"passed\": true,\r\n      \"steps\": 491,\r\n      \"maxHorizontalError\": 0.0,\r\n      \"maxDropBelowSurface\": 0.0,\r\n      \"worstTarget\": \"(0.00, 0.19, 0.00)\",\r\n      \"firstBlock\": null\r\n    },\r\n    {\r\n      \"route\": \"LakeEastShoreTrail\",\r\n      \"passed\": true,\r\n      \"steps\": 455,\r\n      \"maxHorizontalError\": 9.313226E-10,\r\n      \"maxDropBelowSurface\": 0.0,\r\n      \"worstTarget\": \"(33.94, 0.16, 0.00)\",\r\n      \"firstBlock\": null\r\n    },\r\n    {\r\n      \"route\": \"Entrance River Link\",\r\n      \"passed\": true,\r\n      \"steps\": 143,\r\n      \"maxHorizontalError\": 0.0,\r\n      \"maxDropBelowSurface\": 0.0,\r\n      \"worstTarget\": \"(0.00, 0.10, -22.00)\",\r\n      \"firstBlock\": null\r\n    },\r\n    {\r\n      \"route\": \"River Viewpoint Link\",\r\n      \"passed\": true,\r\n      \"steps\": 95,\r\n      \"maxHorizontalError\": 5.551115E-17,\r\n      \"maxDropBelowSurface\": 0.0,\r\n      \"worstTarget\": \"(0.00, 0.15, 8.00)\",\r\n      \"firstBlock\": null\r\n    },\r\n    {\r\n      \"route\": \"Bridge West Approach\",\r\n      \"passed\": true,\r\n      \"steps\": 49,\r\n      \"maxHorizontalError\": 0.0,\r\n      \"maxDropBelowSurface\": 0.0,\r\n      \"worstTarget\": \"(-20.63, 0.39, 7.02)\",\r\n      \"firstBlock\": null\r\n    },\r\n    {\r\n      \"route\": \"Bridge East Approach\",\r\n      \"passed\": true,\r\n      \"steps\": 49,\r\n      \"maxHorizontalError\": 0.0,\r\n      \"maxDropBelowSurface\": 0.0,\r\n      \"worstTarget\": \"(-11.37, 0.39, 14.98)\",\r\n      \"firstBlock\": null\r\n    },\r\n    {\r\n      \"route\": \"Bridge west to east\",\r\n      \"passed\": true,\r\n      \"steps\": 204,\r\n      \"maxHorizontalError\": 0.0,\r\n      \"maxDropBelowSurface\": 0.0,\r\n      \"worstTarget\": \"(-20.63, 0.39, 7.02)\",\r\n      \"firstBlock\": null\r\n    },\r\n    {\r\n      \"route\": \"Bridge east to west\",\r\n      \"passed\": true,\r\n      \"steps\": 204,\r\n      \"maxHorizontalError\": 0.0,\r\n      \"maxDropBelowSurface\": 0.0,\r\n      \"worstTarget\": \"(-11.37, 0.39, 14.98)\",\r\n      \"firstBlock\": null\r\n    },\r\n    {\r\n      \"route\": \"Playground approach\",\r\n      \"passed\": true,\r\n      \"steps\": 201,\r\n      \"maxHorizontalError\": 0.0,\r\n      \"maxDropBelowSurface\": 0.06554292,\r\n      \"worstTarget\": \"(17.00, 0.13, -12.00)\",\r\n      \"firstBlock\": null\r\n    }\r\n  ]\r\n}"
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Users\\Mugesh M\\VirtualParkVR"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

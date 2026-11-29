@@ -1,0 +1,476 @@
+{
+  "scene": "Assets/VirtualPark_Main.unity",
+  "playing": false,
+  "frame": 1,
+  "muted": false,
+  "listenerPause": false,
+  "listenerVolume": 1.0,
+  "originCount": 1,
+  "missingScripts": [],
+  "brokenReferences": [],
+  "listeners": [
+    {
+      "name": "Main Camera",
+      "enabled": true,
+      "active": true,
+      "onPlayerCamera": true
+    }
+  ],
+  "managedInputAssets": [
+    "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/XRI Default Input Actions.inputactions",
+    "Assets/SerenityPeaks/Phase3/Input/ParkInteractions.inputactions"
+  ],
+  "maps": [
+    {
+      "name": "XRI Head",
+      "enabled": false
+    },
+    {
+      "name": "XRI Left",
+      "enabled": false
+    },
+    {
+      "name": "XRI Left Interaction",
+      "enabled": false
+    },
+    {
+      "name": "XRI Left Locomotion",
+      "enabled": false
+    },
+    {
+      "name": "XRI Right",
+      "enabled": false
+    },
+    {
+      "name": "XRI Right Interaction",
+      "enabled": false
+    },
+    {
+      "name": "XRI Right Locomotion",
+      "enabled": false
+    },
+    {
+      "name": "XRI UI",
+      "enabled": false
+    },
+    {
+      "name": "Touchscreen Gestures",
+      "enabled": false
+    },
+    {
+      "name": "Android Mouse Interaction",
+      "enabled": false
+    },
+    {
+      "name": "Park",
+      "enabled": false
+    },
+    {
+      "name": "SimulatorOverrides",
+      "enabled": false
+    },
+    {
+      "name": "UI",
+      "enabled": false
+    }
+  ],
+  "sourceCount": 16,
+  "sources": [
+    {
+      "name": "Bird calls - west trees",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 0.27,
+      "isPlaying": false,
+      "clip": "bird",
+      "spatialBlend": 1.0,
+      "minDistance": 4.0,
+      "maxDistance": 22.0,
+      "rolloff": "Linear"
+    },
+    {
+      "name": "Fountain water audio",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "isPlaying": false,
+      "clip": null,
+      "spatialBlend": 1.0,
+      "minDistance": 3.0,
+      "maxDistance": 22.0,
+      "rolloff": "Linear"
+    },
+    {
+      "name": "Phase 5 - swing pivot 1",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "isPlaying": false,
+      "clip": null,
+      "spatialBlend": 1.0,
+      "minDistance": 1.5,
+      "maxDistance": 10.0,
+      "rolloff": "Linear"
+    },
+    {
+      "name": "Waterfall audio - fades with approach",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "isPlaying": false,
+      "clip": "river",
+      "spatialBlend": 1.0,
+      "minDistance": 3.0,
+      "maxDistance": 52.0,
+      "rolloff": "Logarithmic"
+    },
+    {
+      "name": "Bird calls - lakeside trees",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 0.23,
+      "isPlaying": false,
+      "clip": "bird",
+      "spatialBlend": 1.0,
+      "minDistance": 4.0,
+      "maxDistance": 22.0,
+      "rolloff": "Linear"
+    },
+    {
+      "name": "River south ambience",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 0.48,
+      "isPlaying": false,
+      "clip": "river",
+      "spatialBlend": 1.0,
+      "minDistance": 4.0,
+      "maxDistance": 26.0,
+      "rolloff": "Linear"
+    },
+    {
+      "name": "Playground child 1",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "isPlaying": false,
+      "clip": null,
+      "spatialBlend": 1.0,
+      "minDistance": 1.5,
+      "maxDistance": 10.0,
+      "rolloff": "Linear"
+    },
+    {
+      "name": "Playground child 2",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "isPlaying": false,
+      "clip": null,
+      "spatialBlend": 1.0,
+      "minDistance": 1.5,
+      "maxDistance": 10.0,
+      "rolloff": "Linear"
+    },
+    {
+      "name": "Phase 5 - playground ball",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "isPlaying": false,
+      "clip": null,
+      "spatialBlend": 1.0,
+      "minDistance": 1.5,
+      "maxDistance": 12.0,
+      "rolloff": "Linear"
+    },
+    {
+      "name": "Park dialogue canvas",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "isPlaying": false,
+      "clip": null,
+      "spatialBlend": 0.0,
+      "minDistance": 1.0,
+      "maxDistance": 500.0,
+      "rolloff": "Logarithmic"
+    },
+    {
+      "name": "Garden conversation ambience",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 0.18,
+      "isPlaying": false,
+      "clip": "conversation",
+      "spatialBlend": 1.0,
+      "minDistance": 2.0,
+      "maxDistance": 12.0,
+      "rolloff": "Linear"
+    },
+    {
+      "name": "XR Origin (VR)",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 0.27,
+      "isPlaying": false,
+      "clip": null,
+      "spatialBlend": 0.0,
+      "minDistance": 1.0,
+      "maxDistance": 500.0,
+      "rolloff": "Logarithmic"
+    },
+    {
+      "name": "River bridge ambience",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 0.42,
+      "isPlaying": false,
+      "clip": "river",
+      "spatialBlend": 1.0,
+      "minDistance": 5.0,
+      "maxDistance": 26.0,
+      "rolloff": "Linear"
+    },
+    {
+      "name": "Pine wind ambience",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 0.2,
+      "isPlaying": false,
+      "clip": "wind",
+      "spatialBlend": 1.0,
+      "minDistance": 15.0,
+      "maxDistance": 65.0,
+      "rolloff": "Linear"
+    },
+    {
+      "name": "Playground child 3",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "isPlaying": false,
+      "clip": null,
+      "spatialBlend": 1.0,
+      "minDistance": 1.5,
+      "maxDistance": 10.0,
+      "rolloff": "Linear"
+    },
+    {
+      "name": "Phase 5 - swing pivot 2",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "isPlaying": false,
+      "clip": null,
+      "spatialBlend": 1.0,
+      "minDistance": 1.5,
+      "maxDistance": 10.0,
+      "rolloff": "Linear"
+    }
+  ],
+  "audioReferences": [
+    {
+      "component": "ParkPlayerFootsteps",
+      "owner": "XR Origin (VR)",
+      "field": "gravel.Array.data[0]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-1.wav"
+    },
+    {
+      "component": "ParkPlayerFootsteps",
+      "owner": "XR Origin (VR)",
+      "field": "gravel.Array.data[1]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-2.wav"
+    },
+    {
+      "component": "ParkPlayerFootsteps",
+      "owner": "XR Origin (VR)",
+      "field": "gravel.Array.data[2]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-3.wav"
+    },
+    {
+      "component": "ParkPlayerFootsteps",
+      "owner": "XR Origin (VR)",
+      "field": "gravel.Array.data[3]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-4.wav"
+    },
+    {
+      "component": "ParkPlayerFootsteps",
+      "owner": "XR Origin (VR)",
+      "field": "timber.Array.data[0]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/wood-step-1.wav"
+    },
+    {
+      "component": "ParkPlayerFootsteps",
+      "owner": "XR Origin (VR)",
+      "field": "timber.Array.data[1]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/wood-step-2.wav"
+    },
+    {
+      "component": "ParkPlayerFootsteps",
+      "owner": "XR Origin (VR)",
+      "field": "timber.Array.data[2]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/wood-step-3.wav"
+    },
+    {
+      "component": "ParkPlayerFootsteps",
+      "owner": "XR Origin (VR)",
+      "field": "timber.Array.data[3]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/wood-step-4.wav"
+    },
+    {
+      "component": "ParkSwing",
+      "owner": "Phase 5 - swing pivot 1",
+      "field": "creakClip",
+      "clip": "Assets/SerenityPeaks/Phase5/Audio/swing-creak.wav"
+    },
+    {
+      "component": "ParkSwing",
+      "owner": "Phase 5 - swing pivot 2",
+      "field": "creakClip",
+      "clip": "Assets/SerenityPeaks/Phase5/Audio/swing-creak.wav"
+    },
+    {
+      "component": "ParkBall",
+      "owner": "Phase 5 - playground ball",
+      "field": "impactClip",
+      "clip": "Assets/SerenityPeaks/Phase5/Audio/ball-impact.wav"
+    },
+    {
+      "component": "ParkChildActivity",
+      "owner": "Playground child 1",
+      "field": "footsteps.Array.data[0]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-1.wav"
+    },
+    {
+      "component": "ParkChildActivity",
+      "owner": "Playground child 1",
+      "field": "footsteps.Array.data[1]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-2.wav"
+    },
+    {
+      "component": "ParkChildActivity",
+      "owner": "Playground child 1",
+      "field": "footsteps.Array.data[2]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-3.wav"
+    },
+    {
+      "component": "ParkChildActivity",
+      "owner": "Playground child 1",
+      "field": "footsteps.Array.data[3]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-4.wav"
+    },
+    {
+      "component": "ParkChildActivity",
+      "owner": "Playground child 2",
+      "field": "footsteps.Array.data[0]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-1.wav"
+    },
+    {
+      "component": "ParkChildActivity",
+      "owner": "Playground child 2",
+      "field": "footsteps.Array.data[1]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-2.wav"
+    },
+    {
+      "component": "ParkChildActivity",
+      "owner": "Playground child 2",
+      "field": "footsteps.Array.data[2]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-3.wav"
+    },
+    {
+      "component": "ParkChildActivity",
+      "owner": "Playground child 2",
+      "field": "footsteps.Array.data[3]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-4.wav"
+    },
+    {
+      "component": "ParkChildActivity",
+      "owner": "Playground child 3",
+      "field": "footsteps.Array.data[0]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-1.wav"
+    },
+    {
+      "component": "ParkChildActivity",
+      "owner": "Playground child 3",
+      "field": "footsteps.Array.data[1]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-2.wav"
+    },
+    {
+      "component": "ParkChildActivity",
+      "owner": "Playground child 3",
+      "field": "footsteps.Array.data[2]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-3.wav"
+    },
+    {
+      "component": "ParkChildActivity",
+      "owner": "Playground child 3",
+      "field": "footsteps.Array.data[3]",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/gravel-step-4.wav"
+    },
+    {
+      "component": "ParkAmbientEmitter",
+      "owner": "River south ambience",
+      "field": "clip",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/river.wav"
+    },
+    {
+      "component": "ParkAmbientEmitter",
+      "owner": "River bridge ambience",
+      "field": "clip",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/river.wav"
+    },
+    {
+      "component": "ParkAmbientEmitter",
+      "owner": "Pine wind ambience",
+      "field": "clip",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/wind.wav"
+    },
+    {
+      "component": "ParkAmbientEmitter",
+      "owner": "Bird calls - west trees",
+      "field": "clip",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/bird.wav"
+    },
+    {
+      "component": "ParkAmbientEmitter",
+      "owner": "Bird calls - lakeside trees",
+      "field": "clip",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/bird.wav"
+    },
+    {
+      "component": "ParkAmbientEmitter",
+      "owner": "Garden conversation ambience",
+      "field": "clip",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/conversation.wav"
+    },
+    {
+      "component": "ParkAmbientEmitter",
+      "owner": "Fountain water audio",
+      "field": "clip",
+      "clip": "Assets/SerenityPeaks/Phase4/Audio/river.wav"
+    },
+    {
+      "component": "ParkDialogueView",
+      "owner": "Park dialogue canvas",
+      "field": "clickClip",
+      "clip": "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Audio/Button Pop.wav"
+    }
+  ]
+}

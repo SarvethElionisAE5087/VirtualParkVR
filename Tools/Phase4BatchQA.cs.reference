@@ -1,0 +1,12 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+// Temporary batch-only test harness. Removed after validation; never changes saved Input settings.
+public static class Phase4BatchQA
+{
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+    static void Prepare(){if(!Application.isBatchMode)return;Application.targetFrameRate=60;
+        InputSystem.settings=Object.Instantiate(InputSystem.settings);
+        InputSystem.settings.backgroundBehavior=InputSettings.BackgroundBehavior.IgnoreFocus;
+        InputSystem.settings.editorInputBehaviorInPlayMode=InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
+        if(Keyboard.current==null)InputSystem.AddDevice<Keyboard>();if(Mouse.current==null)InputSystem.AddDevice<Mouse>();}
+}

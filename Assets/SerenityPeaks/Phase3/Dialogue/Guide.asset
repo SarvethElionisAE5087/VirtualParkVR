@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab8a4713275c5d14681ce1aa73c64f53, type: 3}
+  m_Name: Guide
+  m_EditorClassIdentifier: Assembly-CSharp::SerenityPeaks.ParkDialogue
+  title: Your park guide
+  category: A QUIET MORNING IN THE VALLEY
+  pages:
+  - heading: Welcome to Serenity Peaks
+    body: Good morning. Take your time here. You can follow the river, cross the
+      timber bridge, or climb the gentle path to the mountain viewpoint. I can help
+      you choose a route.
+    voice: {fileID: 0}
+  - heading: Follow the river
+    body: From the entrance, take the path to your left toward the river. Follow
+      the near bank north to the timber bridge. Cross there to explore the opposite
+      bank, then return over the same bridge.
+    voice: {fileID: 0}
+  - heading: A wider view
+    body: The ridge trail leads to a raised timber platform beyond the lake. Pause
+      there to see the overlapping mountain ridges. The benches along the water offer
+      a quieter, closer view of the valley.
+    voice: {fileID: 0}
+  - heading: Leave room for nature
+    body: Keep the paths clear, leave plants and stones where they are, and give
+      wildlife space when you encounter it. The garden and playground are on the
+      eastern side of the park. Enjoy your walk.
+    voice: {fileID: 0}

@@ -1,0 +1,12 @@
+{
+  "pass": true,
+  "seconds": 185.924316,
+  "frames": 69197,
+  "laps": 15,
+  "travelled": 453.937164,
+  "minY": 0.0781425238,
+  "maxY": 0.0781425238,
+  "steps": 554,
+  "localHeadChange": 0.0,
+  "method": "Queued T/W/S keyboard events through focused XR Device Simulator and existing move provider; tracking enabled; entrance trail laps."
+}

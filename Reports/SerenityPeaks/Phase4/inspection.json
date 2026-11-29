@@ -1,0 +1,1251 @@
+{
+  "scene": "Assets/VirtualPark_Main.unity",
+  "rig": [
+    {
+      "name": "XR Origin (VR)",
+      "pos": "(0.00, 0.15, -22.00)",
+      "local": "(0.00, 0.15, -22.00)",
+      "components": [
+        "Transform",
+        "XROrigin",
+        "InputActionManager",
+        "CharacterController",
+        "XRInputModalityManager"
+      ]
+    },
+    {
+      "name": "Camera Offset",
+      "pos": "(0.00, 1.80, -22.00)",
+      "local": "(0.00, 1.65, 0.00)",
+      "components": [
+        "Transform"
+      ]
+    },
+    {
+      "name": "Main Camera",
+      "pos": "(0.00, 1.80, -22.00)",
+      "local": "(0.00, 0.00, 0.00)",
+      "components": [
+        "Transform",
+        "Camera",
+        "AudioListener",
+        "UniversalAdditionalCameraData",
+        "TrackedPoseDriver"
+      ]
+    },
+    {
+      "name": "Left Controller",
+      "pos": "(0.00, 1.80, -22.00)",
+      "local": "(0.00, 0.00, 0.00)",
+      "components": [
+        "Transform",
+        "ControllerInputActionManager",
+        "XRInteractionGroup",
+        "HapticImpulsePlayer",
+        "TrackedPoseDriver"
+      ]
+    },
+    {
+      "name": "Left Controller Visual",
+      "pos": "(0.00, 1.80, -22.05)",
+      "local": "(0.00, 0.00, -0.05)",
+      "components": [
+        "Transform",
+        "ControllerAnimator"
+      ]
+    },
+    {
+      "name": "UniversalController",
+      "pos": "(0.00, 1.80, -22.05)",
+      "local": "(0.00, 0.00, 0.00)",
+      "components": [
+        "Transform"
+      ]
+    },
+    {
+      "name": "Controller_Base",
+      "pos": "(0.00, 1.80, -22.05)",
+      "local": "(0.00, 0.00, 0.00)",
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "MeshRenderer"
+      ]
+    },
+    {
+      "name": "XRController_Thumbstick_Buttons",
+      "pos": "(0.00, 1.80, -22.05)",
+      "local": "(0.00, 0.00, 0.00)",
+      "components": [
+        "Transform"
+      ]
+    },
+    {
+      "name": "Left Controller Teleport Stabilized Origin",
+      "pos": "(0.00, 1.80, -22.00)",
+      "local": "(0.00, 0.00, 0.00)",
+      "components": [
+        "Transform",
+        "XRTransformStabilizer"
+      ]
+    },
+    {
+      "name": "Left Controller Stabilized Attach",
+      "pos": "(0.00, 1.80, -22.00)",
+      "local": "(0.00, 0.00, 0.00)",
+      "components": [
+        "Transform"
+      ]
+    },
+    {
+      "name": "Right Controller",
+      "pos": "(0.00, 1.80, -22.00)",
+      "local": "(0.00, 0.00, 0.00)",
+      "components": [
+        "Transform",
+        "ControllerInputActionManager",
+        "XRInteractionGroup",
+        "HapticImpulsePlayer",
+        "TrackedPoseDriver"
+      ]
+    },
+    {
+      "name": "Right Controller Visual",
+      "pos": "(0.00, 1.80, -22.05)",
+      "local": "(0.00, 0.00, -0.05)",
+      "components": [
+        "Transform",
+        "ControllerAnimator"
+      ]
+    },
+    {
+      "name": "UniversalController",
+      "pos": "(0.00, 1.80, -22.05)",
+      "local": "(0.00, 0.00, 0.00)",
+      "components": [
+        "Transform"
+      ]
+    },
+    {
+      "name": "Controller_Base",
+      "pos": "(0.00, 1.80, -22.05)",
+      "local": "(0.00, 0.00, 0.00)",
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "MeshRenderer"
+      ]
+    },
+    {
+      "name": "XRController_Thumbstick_Buttons",
+      "pos": "(0.00, 1.80, -22.05)",
+      "local": "(0.00, 0.00, 0.00)",
+      "components": [
+        "Transform"
+      ]
+    },
+    {
+      "name": "Right Controller Teleport Stabilized Origin",
+      "pos": "(0.00, 1.80, -22.00)",
+      "local": "(0.00, 0.00, 0.00)",
+      "components": [
+        "Transform",
+        "XRTransformStabilizer"
+      ]
+    },
+    {
+      "name": "Right Controller Stabilized Attach",
+      "pos": "(0.00, 1.80, -22.00)",
+      "local": "(0.00, 0.00, 0.00)",
+      "components": [
+        "Transform"
+      ]
+    }
+  ],
+  "surfaces": [
+    {
+      "name": "Entrance Trail",
+      "p": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "bounds": "Center: (0.10, 0.11, -9.50), Extents: (1.40, 0.05, 18.50)"
+    },
+    {
+      "name": "Lake Loop Trail",
+      "p": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "bounds": "Center: (5.51, 0.19, 15.86), Extents: (6.79, 0.04, 8.14)"
+    },
+    {
+      "name": "Waterfall and River Trail",
+      "p": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "bounds": "Center: (-9.99, 0.22, -10.36), Extents: (8.67, 0.16, 33.31)"
+    },
+    {
+      "name": "Ridge Viewpoint Trail",
+      "p": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "bounds": "Center: (1.00, 0.79, 20.73), Extents: (3.30, 0.64, 13.19)"
+    },
+    {
+      "name": "Resting Garden Trail",
+      "p": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "bounds": "Center: (11.80, 0.19, -6.03), Extents: (12.20, 0.11, 7.27)"
+    },
+    {
+      "name": "Lake East Shore Trail",
+      "p": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "bounds": "Center: (29.65, 0.19, -2.65), Extents: (5.65, 0.11, 10.65)"
+    },
+    {
+      "name": "Creekside Clearing Trail",
+      "p": "(0.00, 0.00, 0.00)",
+      "scale": "(1.00, 1.00, 1.00)",
+      "bounds": "Center: (-21.09, 0.21, -13.52), Extents: (7.03, 0.10, 27.39)"
+    },
+    {
+      "name": "Trail map board",
+      "p": "(5.40, 1.93, -17.00)",
+      "scale": "(2.75, 1.30, 0.18)",
+      "bounds": "Center: (5.40, 1.93, -17.00), Extents: (1.38, 0.65, 0.09)"
+    },
+    {
+      "name": "Trail sign post",
+      "p": "(-8.20, 1.05, 10.00)",
+      "scale": "(0.14, 2.10, 0.16)",
+      "bounds": "Center: (-8.20, 1.05, 10.00), Extents: (0.11, 1.05, 0.10)"
+    },
+    {
+      "name": "Trail sign plank",
+      "p": "(-8.20, 1.90, 10.00)",
+      "scale": "(2.40, 0.48, 0.18)",
+      "bounds": "Center: (-8.20, 1.90, 10.00), Extents: (0.78, 0.24, 1.02)"
+    },
+    {
+      "name": "Trail sign post",
+      "p": "(9.50, 1.05, 16.00)",
+      "scale": "(0.14, 2.10, 0.16)",
+      "bounds": "Center: (9.50, 1.05, 16.00), Extents: (0.11, 1.05, 0.10)"
+    },
+    {
+      "name": "Trail sign plank",
+      "p": "(9.50, 1.90, 16.00)",
+      "scale": "(2.40, 0.48, 0.18)",
+      "bounds": "Center: (9.50, 1.90, 16.00), Extents: (0.81, 0.24, 1.00)"
+    },
+    {
+      "name": "Trail sign post",
+      "p": "(-3.50, 1.05, 18.00)",
+      "scale": "(0.14, 2.10, 0.16)",
+      "bounds": "Center: (-3.50, 1.05, 18.00), Extents: (0.08, 1.05, 0.09)"
+    },
+    {
+      "name": "Trail sign plank",
+      "p": "(-3.50, 1.90, 18.00)",
+      "scale": "(2.40, 0.48, 0.18)",
+      "bounds": "Center: (-3.50, 1.90, 18.00), Extents: (1.20, 0.24, 0.26)"
+    },
+    {
+      "name": "Trail sign post",
+      "p": "(12.40, 1.09, -12.50)",
+      "scale": "(0.14, 2.10, 0.16)",
+      "bounds": "Center: (12.40, 1.09, -12.50), Extents: (0.10, 1.05, 0.10)"
+    },
+    {
+      "name": "Trail sign plank",
+      "p": "(12.40, 1.94, -12.50)",
+      "scale": "(2.40, 0.48, 0.18)",
+      "bounds": "Center: (12.40, 1.94, -12.50), Extents: (1.13, 0.24, 0.59)"
+    },
+    {
+      "name": "Bench seat",
+      "p": "(13.00, 0.72, 24.00)",
+      "scale": "(2.10, 0.14, 0.58)",
+      "bounds": "Center: (13.00, 0.72, 24.00), Extents: (0.29, 0.07, 1.05)"
+    },
+    {
+      "name": "Bench back",
+      "p": "(13.24, 1.22, 24.00)",
+      "scale": "(2.10, 0.72, 0.14)",
+      "bounds": "Center: (13.24, 1.22, 24.00), Extents: (0.07, 0.36, 1.05)"
+    },
+    {
+      "name": "Bench leg",
+      "p": "(13.00, 0.45, 24.82)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "bounds": "Center: (13.00, 0.45, 24.82), Extents: (0.08, 0.28, 0.07)"
+    },
+    {
+      "name": "Bench back support",
+      "p": "(13.20, 0.99, 24.82)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "bounds": "Center: (13.20, 0.99, 24.82), Extents: (0.07, 0.36, 0.07)"
+    },
+    {
+      "name": "Bench leg",
+      "p": "(13.00, 0.45, 23.18)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "bounds": "Center: (13.00, 0.45, 23.18), Extents: (0.08, 0.28, 0.07)"
+    },
+    {
+      "name": "Bench back support",
+      "p": "(13.20, 0.99, 23.18)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "bounds": "Center: (13.20, 0.99, 23.18), Extents: (0.07, 0.36, 0.07)"
+    },
+    {
+      "name": "Bench seat",
+      "p": "(34.00, 0.67, 10.00)",
+      "scale": "(2.10, 0.14, 0.58)",
+      "bounds": "Center: (34.00, 0.67, 10.00), Extents: (1.07, 0.07, 0.38)"
+    },
+    {
+      "name": "Bench back",
+      "p": "(33.98, 1.17, 10.24)",
+      "scale": "(2.10, 0.72, 0.14)",
+      "bounds": "Center: (33.98, 1.17, 10.24), Extents: (1.05, 0.36, 0.16)"
+    },
+    {
+      "name": "Bench leg",
+      "p": "(33.18, 0.40, 9.93)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "bounds": "Center: (33.18, 0.40, 9.93), Extents: (0.08, 0.28, 0.09)"
+    },
+    {
+      "name": "Bench back support",
+      "p": "(33.17, 0.94, 10.13)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "bounds": "Center: (33.17, 0.94, 10.13), Extents: (0.08, 0.36, 0.08)"
+    },
+    {
+      "name": "Bench leg",
+      "p": "(34.82, 0.40, 10.07)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "bounds": "Center: (34.82, 0.40, 10.07), Extents: (0.08, 0.28, 0.09)"
+    },
+    {
+      "name": "Bench back support",
+      "p": "(34.80, 0.94, 10.27)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "bounds": "Center: (34.80, 0.94, 10.27), Extents: (0.08, 0.36, 0.08)"
+    },
+    {
+      "name": "Trail sign post",
+      "p": "(14.00, 1.05, 25.50)",
+      "scale": "(0.14, 2.10, 0.16)",
+      "bounds": "Center: (14.00, 1.05, 25.50), Extents: (0.07, 1.05, 0.08)"
+    },
+    {
+      "name": "Trail sign plank",
+      "p": "(14.00, 1.90, 25.50)",
+      "scale": "(2.40, 0.48, 0.18)",
+      "bounds": "Center: (14.00, 1.90, 25.50), Extents: (1.20, 0.24, 0.09)"
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "p": "(-19.22, 0.27, 8.23)",
+      "scale": "(0.24, 0.15, 2.80)",
+      "bounds": "Center: (-19.22, 0.27, 8.23), Extents: (0.00, 0.00, 0.00)"
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "p": "(-19.98, 0.27, 7.58)",
+      "scale": "(0.24, 0.15, 2.80)",
+      "bounds": "Center: (-19.98, 0.27, 7.58), Extents: (0.00, 0.00, 0.00)"
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "p": "(-19.60, 0.27, 7.90)",
+      "scale": "(0.24, 0.15, 2.80)",
+      "bounds": "Center: (-19.60, 0.27, 7.90), Extents: (0.00, 0.00, 0.00)"
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "p": "(-20.17, 0.27, 7.41)",
+      "scale": "(0.24, 0.15, 2.80)",
+      "bounds": "Center: (-20.17, 0.27, 7.41), Extents: (0.00, 0.00, 0.00)"
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "p": "(-19.41, 0.27, 8.07)",
+      "scale": "(0.24, 0.15, 2.80)",
+      "bounds": "Center: (-19.41, 0.27, 8.07), Extents: (0.00, 0.00, 0.00)"
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "p": "(-20.55, 0.27, 7.09)",
+      "scale": "(0.24, 0.15, 2.80)",
+      "bounds": "Center: (-20.55, 0.27, 7.09), Extents: (0.00, 0.00, 0.00)"
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "p": "(-20.36, 0.27, 7.25)",
+      "scale": "(0.24, 0.15, 2.80)",
+      "bounds": "Center: (-20.36, 0.27, 7.25), Extents: (0.00, 0.00, 0.00)"
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "p": "(-19.03, 0.27, 8.39)",
+      "scale": "(0.24, 0.15, 2.80)",
+      "bounds": "Center: (-19.03, 0.27, 8.39), Extents: (0.00, 0.00, 0.00)"
+    },
+    {
+      "name": "Individual bridge deck plank",
+      "p": "(-19.79, 0.27, 7.74)",
+      "scale": "(0.24, 0.15, 2.80)",
+      "bounds": "Center: (-19.79, 0.27, 7.74), Extents: (0.00, 0.00, 0.00)"
+    },
+    {
+      "name": "Bench seat",
+      "p": "(2.00, 1.98, 37.40)",
+      "scale": "(2.10, 0.14, 0.58)",
+      "bounds": "Center: (2.00, 1.98, 37.40), Extents: (1.05, 0.07, 0.29)"
+    },
+    {
+      "name": "Bench back",
+      "p": "(2.00, 2.48, 37.64)",
+      "scale": "(2.10, 0.72, 0.14)",
+      "bounds": "Center: (2.00, 2.48, 37.64), Extents: (1.05, 0.36, 0.07)"
+    },
+    {
+      "name": "Bench leg",
+      "p": "(1.18, 1.71, 37.40)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "bounds": "Center: (1.18, 1.71, 37.40), Extents: (0.07, 0.28, 0.08)"
+    },
+    {
+      "name": "Bench back support",
+      "p": "(1.18, 2.25, 37.60)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "bounds": "Center: (1.18, 2.25, 37.60), Extents: (0.07, 0.36, 0.07)"
+    },
+    {
+      "name": "Bench leg",
+      "p": "(2.82, 1.71, 37.40)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "bounds": "Center: (2.82, 1.71, 37.40), Extents: (0.07, 0.28, 0.08)"
+    },
+    {
+      "name": "Bench back support",
+      "p": "(2.82, 2.25, 37.60)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "bounds": "Center: (2.82, 2.25, 37.60), Extents: (0.07, 0.36, 0.07)"
+    },
+    {
+      "name": "Bench seat",
+      "p": "(-24.25, 0.71, -23.34)",
+      "scale": "(2.10, 0.14, 0.58)",
+      "bounds": "Center: (-24.25, 0.71, -23.34), Extents: (0.29, 0.07, 1.05)"
+    },
+    {
+      "name": "Bench back",
+      "p": "(-24.49, 1.21, -23.34)",
+      "scale": "(2.10, 0.72, 0.14)",
+      "bounds": "Center: (-24.49, 1.21, -23.34), Extents: (0.07, 0.36, 1.05)"
+    },
+    {
+      "name": "Bench leg",
+      "p": "(-24.25, 0.44, -24.16)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "bounds": "Center: (-24.25, 0.44, -24.16), Extents: (0.08, 0.28, 0.07)"
+    },
+    {
+      "name": "Bench back support",
+      "p": "(-24.45, 0.98, -24.16)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "bounds": "Center: (-24.45, 0.98, -24.16), Extents: (0.07, 0.36, 0.07)"
+    },
+    {
+      "name": "Bench leg",
+      "p": "(-24.25, 0.44, -22.52)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "bounds": "Center: (-24.25, 0.44, -22.52), Extents: (0.08, 0.28, 0.07)"
+    },
+    {
+      "name": "Bench back support",
+      "p": "(-24.45, 0.98, -22.52)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "bounds": "Center: (-24.45, 0.98, -22.52), Extents: (0.07, 0.36, 0.07)"
+    },
+    {
+      "name": "Bench seat",
+      "p": "(24.00, 0.57, -7.60)",
+      "scale": "(2.10, 0.14, 0.58)",
+      "bounds": "Center: (24.00, 0.57, -7.60), Extents: (1.05, 0.07, 0.29)"
+    },
+    {
+      "name": "Bench back",
+      "p": "(24.00, 1.07, -7.84)",
+      "scale": "(2.10, 0.72, 0.14)",
+      "bounds": "Center: (24.00, 1.07, -7.84), Extents: (1.05, 0.36, 0.07)"
+    },
+    {
+      "name": "Bench leg",
+      "p": "(24.82, 0.30, -7.60)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "bounds": "Center: (24.82, 0.30, -7.60), Extents: (0.07, 0.28, 0.08)"
+    },
+    {
+      "name": "Bench back support",
+      "p": "(24.82, 0.84, -7.80)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "bounds": "Center: (24.82, 0.84, -7.80), Extents: (0.07, 0.36, 0.07)"
+    },
+    {
+      "name": "Bench leg",
+      "p": "(23.18, 0.30, -7.60)",
+      "scale": "(0.14, 0.56, 0.16)",
+      "bounds": "Center: (23.18, 0.30, -7.60), Extents: (0.07, 0.28, 0.08)"
+    },
+    {
+      "name": "Bench back support",
+      "p": "(23.18, 0.84, -7.80)",
+      "scale": "(0.14, 0.72, 0.14)",
+      "bounds": "Center: (23.18, 0.84, -7.80), Extents: (0.07, 0.36, 0.07)"
+    },
+    {
+      "name": "Trail sign post",
+      "p": "(20.00, 1.06, -15.80)",
+      "scale": "(0.14, 2.10, 0.16)",
+      "bounds": "Center: (20.00, 1.06, -15.80), Extents: (0.10, 1.05, 0.10)"
+    },
+    {
+      "name": "Trail sign plank",
+      "p": "(20.00, 1.91, -15.80)",
+      "scale": "(2.40, 0.48, 0.18)",
+      "bounds": "Center: (20.00, 1.91, -15.80), Extents: (1.13, 0.24, 0.59)"
+    }
+  ],
+  "models": [
+    {
+      "path": "Assets/SerenityPeaks/Phase4/Animations/f_idle_breathe_01.max.fbx",
+      "animator": false,
+      "avatar": false,
+      "bounds": [],
+      "clips": [
+        {
+          "name": "Take 001",
+          "length": 2.66666675,
+          "isHumanMotion": false,
+          "bindings": [
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Pelvis",
+            "Bip01/Bip01 Pelvis"
+          ]
+        }
+      ],
+      "bones": [
+        "f_idle_breathe_01.max",
+        "Bip01",
+        "Bip01 Footsteps",
+        "Bip01 Pelvis",
+        "Bip01 Spine",
+        "Bip01 L Thigh",
+        "Bip01 L Calf",
+        "Bip01 L Foot",
+        "Bip01 L Toe0",
+        "Bip01 L Toe0Nub",
+        "Bip01 R Thigh",
+        "Bip01 R Calf",
+        "Bip01 R Foot",
+        "Bip01 R Toe0",
+        "Bip01 R Toe0Nub",
+        "Bip01 Spine1",
+        "Bip01 Spine2",
+        "Bip01 Neck",
+        "Bip01 Head",
+        "Bip01 HeadNub",
+        "Bip01 LCaninus",
+        "Bip01 LCaninusNub",
+        "Bip01 LCheek",
+        "Bip01 LCheekNub",
+        "Bip01 LEye",
+        "Bip01 LEyeNub",
+        "Bip01 LEyeBlinkBottom",
+        "Bip01 LEyeBlinkBottomNub",
+        "Bip01 LEyeBlinkTop",
+        "Bip01 LEyeBlinkTopNub"
+      ]
+    },
+    {
+      "path": "Assets/SerenityPeaks/Phase4/Animations/f_walk_slow_01.max.fbx",
+      "animator": false,
+      "avatar": false,
+      "bounds": [],
+      "clips": [
+        {
+          "name": "Take 001",
+          "length": 1.50000012,
+          "isHumanMotion": false,
+          "bindings": [
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Pelvis",
+            "Bip01/Bip01 Pelvis"
+          ]
+        }
+      ],
+      "bones": [
+        "f_walk_slow_01.max",
+        "Bip01",
+        "Bip01 Footsteps",
+        "Bip01 Pelvis",
+        "Bip01 Spine",
+        "Bip01 L Thigh",
+        "Bip01 L Calf",
+        "Bip01 L Foot",
+        "Bip01 L Toe0",
+        "Bip01 L Toe0Nub",
+        "Bip01 R Thigh",
+        "Bip01 R Calf",
+        "Bip01 R Foot",
+        "Bip01 R Toe0",
+        "Bip01 R Toe0Nub",
+        "Bip01 Spine1",
+        "Bip01 Spine2",
+        "Bip01 Neck",
+        "Bip01 Head",
+        "Bip01 HeadNub",
+        "Bip01 LCaninus",
+        "Bip01 LCaninusNub",
+        "Bip01 LCheek",
+        "Bip01 LCheekNub",
+        "Bip01 LEye",
+        "Bip01 LEyeNub",
+        "Bip01 LEyeBlinkBottom",
+        "Bip01 LEyeBlinkBottomNub",
+        "Bip01 LEyeBlinkTop",
+        "Bip01 LEyeBlinkTopNub"
+      ]
+    },
+    {
+      "path": "Assets/SerenityPeaks/Phase4/Animations/m_gestic_talk_neutral_01.max.fbx",
+      "animator": false,
+      "avatar": false,
+      "bounds": [],
+      "clips": [
+        {
+          "name": "Take 001",
+          "length": 35.56667,
+          "isHumanMotion": false,
+          "bindings": [
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Pelvis",
+            "Bip01/Bip01 Pelvis"
+          ]
+        }
+      ],
+      "bones": [
+        "m_gestic_talk_neutral_01.max",
+        "Bip01",
+        "Bip01 Footsteps",
+        "Bip01 Pelvis",
+        "Bip01 Spine",
+        "Bip01 L Thigh",
+        "Bip01 L Calf",
+        "Bip01 L Foot",
+        "Bip01 L Toe0",
+        "Bip01 L Toe0Nub",
+        "Bip01 R Thigh",
+        "Bip01 R Calf",
+        "Bip01 R Foot",
+        "Bip01 R Toe0",
+        "Bip01 R Toe0Nub",
+        "Bip01 Spine1",
+        "Bip01 Spine2",
+        "Bip01 Neck",
+        "Bip01 Head",
+        "Bip01 HeadNub",
+        "Bip01 LCaninus",
+        "Bip01 LCaninusNub",
+        "Bip01 LCheek",
+        "Bip01 LCheekNub",
+        "Bip01 LEye",
+        "Bip01 LEyeNub",
+        "Bip01 LEyeBlinkBottom",
+        "Bip01 LEyeBlinkBottomNub",
+        "Bip01 LEyeBlinkTop",
+        "Bip01 LEyeBlinkTopNub"
+      ]
+    },
+    {
+      "path": "Assets/SerenityPeaks/Phase4/Animations/m_idle_breathe_01.max.fbx",
+      "animator": false,
+      "avatar": false,
+      "bounds": [],
+      "clips": [
+        {
+          "name": "Take 001",
+          "length": 2.73333359,
+          "isHumanMotion": false,
+          "bindings": [
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Pelvis",
+            "Bip01/Bip01 Pelvis"
+          ]
+        }
+      ],
+      "bones": [
+        "m_idle_breathe_01.max",
+        "Bip01",
+        "Bip01 Footsteps",
+        "Bip01 Pelvis",
+        "Bip01 Spine",
+        "Bip01 L Thigh",
+        "Bip01 L Calf",
+        "Bip01 L Foot",
+        "Bip01 L Toe0",
+        "Bip01 L Toe0Nub",
+        "Bip01 R Thigh",
+        "Bip01 R Calf",
+        "Bip01 R Foot",
+        "Bip01 R Toe0",
+        "Bip01 R Toe0Nub",
+        "Bip01 Spine1",
+        "Bip01 Spine2",
+        "Bip01 Neck",
+        "Bip01 Head",
+        "Bip01 HeadNub",
+        "Bip01 LCaninus",
+        "Bip01 LCaninusNub",
+        "Bip01 LCheek",
+        "Bip01 LCheekNub",
+        "Bip01 LEye",
+        "Bip01 LEyeNub",
+        "Bip01 LEyeBlinkBottom",
+        "Bip01 LEyeBlinkBottomNub",
+        "Bip01 LEyeBlinkTop",
+        "Bip01 LEyeBlinkTopNub"
+      ]
+    },
+    {
+      "path": "Assets/SerenityPeaks/Phase4/Animations/m_idle_look_around_01.max.fbx",
+      "animator": false,
+      "avatar": false,
+      "bounds": [],
+      "clips": [
+        {
+          "name": "Take 001",
+          "length": 4.63333368,
+          "isHumanMotion": false,
+          "bindings": [
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Pelvis",
+            "Bip01/Bip01 Pelvis"
+          ]
+        }
+      ],
+      "bones": [
+        "m_idle_look_around_01.max",
+        "Bip01",
+        "Bip01 Footsteps",
+        "Bip01 Pelvis",
+        "Bip01 Spine",
+        "Bip01 L Thigh",
+        "Bip01 L Calf",
+        "Bip01 L Foot",
+        "Bip01 L Toe0",
+        "Bip01 L Toe0Nub",
+        "Bip01 R Thigh",
+        "Bip01 R Calf",
+        "Bip01 R Foot",
+        "Bip01 R Toe0",
+        "Bip01 R Toe0Nub",
+        "Bip01 Spine1",
+        "Bip01 Spine2",
+        "Bip01 Neck",
+        "Bip01 Head",
+        "Bip01 HeadNub",
+        "Bip01 LCaninus",
+        "Bip01 LCaninusNub",
+        "Bip01 LCheek",
+        "Bip01 LCheekNub",
+        "Bip01 LEye",
+        "Bip01 LEyeNub",
+        "Bip01 LEyeBlinkBottom",
+        "Bip01 LEyeBlinkBottomNub",
+        "Bip01 LEyeBlinkTop",
+        "Bip01 LEyeBlinkTopNub"
+      ]
+    },
+    {
+      "path": "Assets/SerenityPeaks/Phase4/Animations/m_sit_chair_breathe_01.max.fbx",
+      "animator": false,
+      "avatar": false,
+      "bounds": [],
+      "clips": [
+        {
+          "name": "Take 001",
+          "length": 12.7000008,
+          "isHumanMotion": false,
+          "bindings": [
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Pelvis",
+            "Bip01/Bip01 Pelvis"
+          ]
+        }
+      ],
+      "bones": [
+        "m_sit_chair_breathe_01.max",
+        "Bip01",
+        "Bip01 Footsteps",
+        "Bip01 Pelvis",
+        "Bip01 Spine",
+        "Bip01 L Thigh",
+        "Bip01 L Calf",
+        "Bip01 L Foot",
+        "Bip01 L Toe0",
+        "Bip01 L Toe0Nub",
+        "Bip01 R Thigh",
+        "Bip01 R Calf",
+        "Bip01 R Foot",
+        "Bip01 R Toe0",
+        "Bip01 R Toe0Nub",
+        "Bip01 Spine1",
+        "Bip01 Spine2",
+        "Bip01 Neck",
+        "Bip01 Head",
+        "Bip01 HeadNub",
+        "Bip01 LCaninus",
+        "Bip01 LCaninusNub",
+        "Bip01 LCheek",
+        "Bip01 LCheekNub",
+        "Bip01 LEye",
+        "Bip01 LEyeNub",
+        "Bip01 LEyeBlinkBottom",
+        "Bip01 LEyeBlinkBottomNub",
+        "Bip01 LEyeBlinkTop",
+        "Bip01 LEyeBlinkTopNub"
+      ]
+    },
+    {
+      "path": "Assets/SerenityPeaks/Phase4/Animations/m_walk_slow_01.max.fbx",
+      "animator": false,
+      "avatar": false,
+      "bounds": [],
+      "clips": [
+        {
+          "name": "Take 001",
+          "length": 1.4666667,
+          "isHumanMotion": false,
+          "bindings": [
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Pelvis",
+            "Bip01/Bip01 Pelvis"
+          ]
+        }
+      ],
+      "bones": [
+        "m_walk_slow_01.max",
+        "Bip01",
+        "Bip01 Footsteps",
+        "Bip01 Pelvis",
+        "Bip01 Spine",
+        "Bip01 L Thigh",
+        "Bip01 L Calf",
+        "Bip01 L Foot",
+        "Bip01 L Toe0",
+        "Bip01 L Toe0Nub",
+        "Bip01 R Thigh",
+        "Bip01 R Calf",
+        "Bip01 R Foot",
+        "Bip01 R Toe0",
+        "Bip01 R Toe0Nub",
+        "Bip01 Spine1",
+        "Bip01 Spine2",
+        "Bip01 Neck",
+        "Bip01 Head",
+        "Bip01 HeadNub",
+        "Bip01 LCaninus",
+        "Bip01 LCaninusNub",
+        "Bip01 LCheek",
+        "Bip01 LCheekNub",
+        "Bip01 LEye",
+        "Bip01 LEyeNub",
+        "Bip01 LEyeBlinkBottom",
+        "Bip01 LEyeBlinkBottomNub",
+        "Bip01 LEyeBlinkTop",
+        "Bip01 LEyeBlinkTopNub"
+      ]
+    },
+    {
+      "path": "Assets/SerenityPeaks/Phase4/Animations/m_wave_01.max.fbx",
+      "animator": false,
+      "avatar": false,
+      "bounds": [],
+      "clips": [
+        {
+          "name": "Take 001",
+          "length": 2.83333349,
+          "isHumanMotion": false,
+          "bindings": [
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Pelvis",
+            "Bip01/Bip01 Pelvis"
+          ]
+        }
+      ],
+      "bones": [
+        "m_wave_01.max",
+        "Bip01",
+        "Bip01 Footsteps",
+        "Bip01 Pelvis",
+        "Bip01 Spine",
+        "Bip01 L Thigh",
+        "Bip01 L Calf",
+        "Bip01 L Foot",
+        "Bip01 L Toe0",
+        "Bip01 L Toe0Nub",
+        "Bip01 R Thigh",
+        "Bip01 R Calf",
+        "Bip01 R Foot",
+        "Bip01 R Toe0",
+        "Bip01 R Toe0Nub",
+        "Bip01 Spine1",
+        "Bip01 Spine2",
+        "Bip01 Neck",
+        "Bip01 Head",
+        "Bip01 HeadNub",
+        "Bip01 LCaninus",
+        "Bip01 LCaninusNub",
+        "Bip01 LCheek",
+        "Bip01 LCheekNub",
+        "Bip01 LEye",
+        "Bip01 LEyeNub",
+        "Bip01 LEyeBlinkBottom",
+        "Bip01 LEyeBlinkBottomNub",
+        "Bip01 LEyeBlinkTop",
+        "Bip01 LEyeBlinkTopNub"
+      ]
+    },
+    {
+      "path": "Assets/SerenityPeaks/Phase4/Characters/Female_Adult_01/Female_Adult_01.fbx",
+      "animator": false,
+      "avatar": false,
+      "bounds": [
+        {
+          "name": "f001_hipoly_81_bones_opacity",
+          "bounds": "Center: (0.00, 0.88, -0.07), Extents: (0.61, 0.89, 0.22)",
+          "materials": [
+            "f001_body",
+            "f001_head",
+            "f001_opacity"
+          ],
+          "mesh": 5561
+        }
+      ],
+      "clips": [
+        {
+          "name": "Take 001",
+          "length": 0.0333333351,
+          "isHumanMotion": false,
+          "bindings": [
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01",
+            "Bip01"
+          ]
+        }
+      ],
+      "bones": [
+        "Female_Adult_01",
+        "Bip01",
+        "Bip01 Footsteps",
+        "Bip01 Pelvis",
+        "Bip01 Spine",
+        "Bip01 L Thigh",
+        "Bip01 L Calf",
+        "Bip01 L Foot",
+        "Bip01 L Toe0",
+        "Bip01 R Thigh",
+        "Bip01 R Calf",
+        "Bip01 R Foot",
+        "Bip01 R Toe0",
+        "Bip01 Spine1",
+        "Bip01 Spine2",
+        "Bip01 Neck",
+        "Bip01 Head",
+        "Bip01 LCaninus",
+        "Bip01 LCheek",
+        "Bip01 LEye",
+        "Bip01 LEyeBlinkBottom",
+        "Bip01 LEyeBlinkTop",
+        "Bip01 LInnerEyebrow",
+        "Bip01 LMasseter",
+        "Bip01 LMouthCorner",
+        "Bip01 LOuterEyebrow",
+        "Bip01 LUpperlip",
+        "Bip01 MJaw",
+        "Bip01 LMouthBottom",
+        "Bip01 MBottomLip"
+      ]
+    },
+    {
+      "path": "Assets/SerenityPeaks/Phase4/Characters/Female_Adult_06/Female_Adult_06.fbx",
+      "animator": false,
+      "avatar": false,
+      "bounds": [
+        {
+          "name": "f202_hipoly_81_bones_opacity",
+          "bounds": "Center: (0.00, 0.87, -0.03), Extents: (0.62, 0.88, 0.25)",
+          "materials": [
+            "f202_body",
+            "f202_head",
+            "f202_opacity"
+          ],
+          "mesh": 4401
+        }
+      ],
+      "clips": [
+        {
+          "name": "Take 001",
+          "length": 0.0333333351,
+          "isHumanMotion": false,
+          "bindings": [
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01",
+            "Bip01"
+          ]
+        }
+      ],
+      "bones": [
+        "Female_Adult_06",
+        "Bip01",
+        "Bip01 Footsteps",
+        "Bip01 Pelvis",
+        "Bip01 Spine",
+        "Bip01 L Thigh",
+        "Bip01 L Calf",
+        "Bip01 L Foot",
+        "Bip01 L Toe0",
+        "Bip01 R Thigh",
+        "Bip01 R Calf",
+        "Bip01 R Foot",
+        "Bip01 R Toe0",
+        "Bip01 Spine1",
+        "Bip01 Spine2",
+        "Bip01 Neck",
+        "Bip01 Head",
+        "Bip01 LCaninus",
+        "Bip01 LCheek",
+        "Bip01 LEye",
+        "Bip01 LEyeBlinkBottom",
+        "Bip01 LEyeBlinkTop",
+        "Bip01 LInnerEyebrow",
+        "Bip01 LMasseter",
+        "Bip01 LMouthCorner",
+        "Bip01 LOuterEyebrow",
+        "Bip01 LUpperlip",
+        "Bip01 MJaw",
+        "Bip01 LMouthBottom",
+        "Bip01 MBottomLip"
+      ]
+    },
+    {
+      "path": "Assets/SerenityPeaks/Phase4/Characters/Male_Adult_01/Male_Adult_01.fbx",
+      "animator": false,
+      "avatar": false,
+      "bounds": [
+        {
+          "name": "m002_hipoly_81_bones_opacity",
+          "bounds": "Center: (0.00, 0.92, 0.02), Extents: (0.68, 0.92, 0.19)",
+          "materials": [
+            "m002_body",
+            "m002_head",
+            "m002_opacity"
+          ],
+          "mesh": 4811
+        }
+      ],
+      "clips": [
+        {
+          "name": "Take 001",
+          "length": 0.0333333351,
+          "isHumanMotion": false,
+          "bindings": [
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01",
+            "Bip01"
+          ]
+        }
+      ],
+      "bones": [
+        "Male_Adult_01",
+        "Bip01",
+        "Bip01 Footsteps",
+        "Bip01 Pelvis",
+        "Bip01 Spine",
+        "Bip01 L Thigh",
+        "Bip01 L Calf",
+        "Bip01 L Foot",
+        "Bip01 L Toe0",
+        "Bip01 R Thigh",
+        "Bip01 R Calf",
+        "Bip01 R Foot",
+        "Bip01 R Toe0",
+        "Bip01 Spine1",
+        "Bip01 Spine2",
+        "Bip01 Neck",
+        "Bip01 Head",
+        "Bip01 LCaninus",
+        "Bip01 LCheek",
+        "Bip01 LEye",
+        "Bip01 LEyeBlinkBottom",
+        "Bip01 LEyeBlinkTop",
+        "Bip01 LInnerEyebrow",
+        "Bip01 LMasseter",
+        "Bip01 LMouthCorner",
+        "Bip01 LOuterEyebrow",
+        "Bip01 LUpperlip",
+        "Bip01 MJaw",
+        "Bip01 LMouthBottom",
+        "Bip01 MBottomLip"
+      ]
+    },
+    {
+      "path": "Assets/SerenityPeaks/Phase4/Characters/Male_Adult_07/Male_Adult_07.fbx",
+      "animator": false,
+      "avatar": false,
+      "bounds": [
+        {
+          "name": "m013_hipoly_81_bones_opacity",
+          "bounds": "Center: (0.00, 0.92, 0.03), Extents: (0.69, 0.92, 0.18)",
+          "materials": [
+            "m013_body",
+            "m013_head",
+            "m013_opacity"
+          ],
+          "mesh": 4679
+        }
+      ],
+      "clips": [
+        {
+          "name": "Take 001",
+          "length": 0.0333333351,
+          "isHumanMotion": false,
+          "bindings": [
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01/Bip01 Footsteps",
+            "Bip01",
+            "Bip01"
+          ]
+        }
+      ],
+      "bones": [
+        "Male_Adult_07",
+        "Bip01",
+        "Bip01 Footsteps",
+        "Bip01 Pelvis",
+        "Bip01 Spine",
+        "Bip01 L Thigh",
+        "Bip01 L Calf",
+        "Bip01 L Foot",
+        "Bip01 L Toe0",
+        "Bip01 R Thigh",
+        "Bip01 R Calf",
+        "Bip01 R Foot",
+        "Bip01 R Toe0",
+        "Bip01 Spine1",
+        "Bip01 Spine2",
+        "Bip01 Neck",
+        "Bip01 Head",
+        "Bip01 LCaninus",
+        "Bip01 LCheek",
+        "Bip01 LEye",
+        "Bip01 LEyeBlinkBottom",
+        "Bip01 LEyeBlinkTop",
+        "Bip01 LInnerEyebrow",
+        "Bip01 LMasseter",
+        "Bip01 LMouthCorner",
+        "Bip01 LOuterEyebrow",
+        "Bip01 LUpperlip",
+        "Bip01 MJaw",
+        "Bip01 LMouthBottom",
+        "Bip01 MBottomLip"
+      ]
+    }
+  ]
+}

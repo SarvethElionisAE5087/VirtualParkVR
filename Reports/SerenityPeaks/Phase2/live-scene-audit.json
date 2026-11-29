@@ -1,0 +1,11 @@
+{
+  "unityVersion": "6000.5.10f1",
+  "scene": "Assets/VirtualPark_Main.unity",
+  "isPlaying": false,
+  "objectsIncludingPrefabChildren": 388,
+  "cameras": 1,
+  "audioListeners": 1,
+  "missingScripts": [],
+  "brokenActiveMaterials": [],
+  "sun": "Directional Light"
+}

@@ -1,0 +1,444 @@
+{
+  "playing": false,
+  "frame": 0,
+  "muted": true,
+  "listenerPause": false,
+  "listenerVolume": 1.0,
+  "timeScale": 1.0,
+  "listeners": [
+    {
+      "name": "Main Camera",
+      "enabled": true,
+      "active": true,
+      "onCamera": true
+    }
+  ],
+  "sources": [
+    {
+      "name": "Playground child 3",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "loop": false,
+      "isPlaying": false,
+      "spatialBlend": 1.0,
+      "minDistance": 1.5,
+      "maxDistance": 10.0,
+      "rolloff": "Linear",
+      "clip": null,
+      "mixer": null,
+      "distance": 11.8004236
+    },
+    {
+      "name": "Waterfall audio - fades with approach",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "loop": true,
+      "isPlaying": false,
+      "spatialBlend": 1.0,
+      "minDistance": 3.0,
+      "maxDistance": 52.0,
+      "rolloff": "Logarithmic",
+      "clip": "river",
+      "mixer": null,
+      "distance": 53.3674049
+    },
+    {
+      "name": "Garden conversation ambience",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 0.18,
+      "loop": false,
+      "isPlaying": false,
+      "spatialBlend": 1.0,
+      "minDistance": 2.0,
+      "maxDistance": 12.0,
+      "rolloff": "Linear",
+      "clip": "conversation",
+      "mixer": null,
+      "distance": 22.31933
+    },
+    {
+      "name": "River bridge ambience",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 0.42,
+      "loop": true,
+      "isPlaying": false,
+      "spatialBlend": 1.0,
+      "minDistance": 5.0,
+      "maxDistance": 26.0,
+      "rolloff": "Linear",
+      "clip": "river",
+      "mixer": null,
+      "distance": 36.70698
+    },
+    {
+      "name": "River south ambience",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 0.48,
+      "loop": true,
+      "isPlaying": false,
+      "spatialBlend": 1.0,
+      "minDistance": 4.0,
+      "maxDistance": 26.0,
+      "rolloff": "Linear",
+      "clip": "river",
+      "mixer": null,
+      "distance": 14.2268229
+    },
+    {
+      "name": "Phase 5 - playground ball",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "loop": false,
+      "isPlaying": false,
+      "spatialBlend": 1.0,
+      "minDistance": 1.5,
+      "maxDistance": 12.0,
+      "rolloff": "Linear",
+      "clip": null,
+      "mixer": null,
+      "distance": 18.3283939
+    },
+    {
+      "name": "Pine wind ambience",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 0.2,
+      "loop": true,
+      "isPlaying": false,
+      "spatialBlend": 1.0,
+      "minDistance": 15.0,
+      "maxDistance": 65.0,
+      "rolloff": "Linear",
+      "clip": "wind",
+      "mixer": null,
+      "distance": 19.2312241
+    },
+    {
+      "name": "Playground child 1",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "loop": false,
+      "isPlaying": false,
+      "spatialBlend": 1.0,
+      "minDistance": 1.5,
+      "maxDistance": 10.0,
+      "rolloff": "Linear",
+      "clip": null,
+      "mixer": null,
+      "distance": 18.2570534
+    },
+    {
+      "name": "Fountain water audio",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "loop": false,
+      "isPlaying": false,
+      "spatialBlend": 1.0,
+      "minDistance": 3.0,
+      "maxDistance": 22.0,
+      "rolloff": "Linear",
+      "clip": null,
+      "mixer": null,
+      "distance": 46.0977821
+    },
+    {
+      "name": "XR Origin (VR)",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 0.27,
+      "loop": false,
+      "isPlaying": false,
+      "spatialBlend": 0.0,
+      "minDistance": 1.0,
+      "maxDistance": 500.0,
+      "rolloff": "Logarithmic",
+      "clip": null,
+      "mixer": null,
+      "distance": 1.65
+    },
+    {
+      "name": "Bird calls - lakeside trees",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 0.23,
+      "loop": false,
+      "isPlaying": false,
+      "spatialBlend": 1.0,
+      "minDistance": 4.0,
+      "maxDistance": 22.0,
+      "rolloff": "Linear",
+      "clip": "bird",
+      "mixer": null,
+      "distance": 41.2339668
+    },
+    {
+      "name": "Park dialogue canvas",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "loop": false,
+      "isPlaying": false,
+      "spatialBlend": 0.0,
+      "minDistance": 1.0,
+      "maxDistance": 500.0,
+      "rolloff": "Logarithmic",
+      "clip": null,
+      "mixer": null,
+      "distance": 1.64999962
+    },
+    {
+      "name": "Phase 5 - swing pivot 1",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "loop": false,
+      "isPlaying": false,
+      "spatialBlend": 1.0,
+      "minDistance": 1.5,
+      "maxDistance": 10.0,
+      "rolloff": "Linear",
+      "clip": null,
+      "mixer": null,
+      "distance": 14.801405
+    },
+    {
+      "name": "Phase 5 - swing pivot 2",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "loop": false,
+      "isPlaying": false,
+      "spatialBlend": 1.0,
+      "minDistance": 1.5,
+      "maxDistance": 10.0,
+      "rolloff": "Linear",
+      "clip": null,
+      "mixer": null,
+      "distance": 16.5855846
+    },
+    {
+      "name": "Bird calls - west trees",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 0.27,
+      "loop": false,
+      "isPlaying": false,
+      "spatialBlend": 1.0,
+      "minDistance": 4.0,
+      "maxDistance": 22.0,
+      "rolloff": "Linear",
+      "clip": "bird",
+      "mixer": null,
+      "distance": 26.4998112
+    },
+    {
+      "name": "Playground child 2",
+      "enabled": true,
+      "active": true,
+      "mute": false,
+      "volume": 1.0,
+      "loop": false,
+      "isPlaying": false,
+      "spatialBlend": 1.0,
+      "minDistance": 1.5,
+      "maxDistance": 10.0,
+      "rolloff": "Linear",
+      "clip": null,
+      "mixer": null,
+      "distance": 21.090519
+    }
+  ],
+  "input": [
+    {
+      "name": "Park",
+      "enabled": false,
+      "actions": [
+        {
+          "name": "Interact",
+          "enabled": false,
+          "controls": [
+            "/Keyboard/e"
+          ]
+        },
+        {
+          "name": "Close",
+          "enabled": false,
+          "controls": [
+            "/Keyboard/escape"
+          ]
+        },
+        {
+          "name": "Next",
+          "enabled": false,
+          "controls": [
+            "/Keyboard/enter"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SimulatorOverrides",
+      "enabled": false,
+      "actions": [
+        {
+          "name": "Height",
+          "enabled": false,
+          "controls": [
+            "/Keyboard/pageDown",
+            "/Keyboard/pageUp"
+          ]
+        },
+        {
+          "name": "StopManipulation",
+          "enabled": false,
+          "controls": [
+            "/Keyboard/backquote"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UI",
+      "enabled": false,
+      "actions": [
+        {
+          "name": "Point",
+          "enabled": false,
+          "controls": [
+            "/Mouse/position"
+          ]
+        },
+        {
+          "name": "Click",
+          "enabled": false,
+          "controls": [
+            "/Mouse/leftButton"
+          ]
+        },
+        {
+          "name": "Scroll",
+          "enabled": false,
+          "controls": [
+            "/Mouse/scroll"
+          ]
+        },
+        {
+          "name": "Submit",
+          "enabled": false,
+          "controls": []
+        },
+        {
+          "name": "Cancel",
+          "enabled": false,
+          "controls": []
+        },
+        {
+          "name": "Navigate",
+          "enabled": false,
+          "controls": []
+        }
+      ]
+    }
+  ],
+  "seats": [
+    {
+      "name": "Phase 5 - swing pivot 1",
+      "IsOccupied": false,
+      "occupant": null,
+      "available": true,
+      "eye": "(13.00, 1.54, -28.80)",
+      "exit": "(13.00, 0.21, -27.10)"
+    },
+    {
+      "name": "Fountain bench 39",
+      "IsOccupied": false,
+      "occupant": null,
+      "available": true,
+      "eye": "(38.86, 2.43, -18.14)",
+      "exit": "(37.90, 1.00, -19.10)"
+    },
+    {
+      "name": "Lake overlook bench",
+      "IsOccupied": false,
+      "occupant": null,
+      "available": true,
+      "eye": "(12.80, 1.67, 24.00)",
+      "exit": "(11.45, 0.24, 24.00)"
+    },
+    {
+      "name": "Garden north bench",
+      "IsOccupied": true,
+      "occupant": "Visitor - garden bench rest",
+      "available": false,
+      "eye": "(24.00, 1.52, -7.40)",
+      "exit": "(24.00, 0.08, -6.05)"
+    },
+    {
+      "name": "Phase 5 - swing pivot 2",
+      "IsOccupied": false,
+      "occupant": null,
+      "available": true,
+      "eye": "(15.00, 1.54, -28.80)",
+      "exit": "(15.00, 0.21, -27.10)"
+    },
+    {
+      "name": "Garden west bench",
+      "IsOccupied": false,
+      "occupant": null,
+      "available": true,
+      "eye": "(-24.05, 1.66, -23.34)",
+      "exit": "(-22.70, 0.19, -23.34)"
+    },
+    {
+      "name": "Fountain bench 51",
+      "IsOccupied": false,
+      "occupant": null,
+      "available": true,
+      "eye": "(51.14, 2.43, -5.86)",
+      "exit": "(52.10, 1.00, -4.90)"
+    },
+    {
+      "name": "Ridge panorama bench",
+      "IsOccupied": false,
+      "occupant": null,
+      "available": true,
+      "eye": "(2.00, 2.93, 37.20)",
+      "exit": "(2.00, 1.45, 35.85)"
+    },
+    {
+      "name": "Lake east bank bench",
+      "IsOccupied": true,
+      "occupant": "Visitor - lake bench reader",
+      "available": false,
+      "eye": "(34.02, 1.62, 9.80)",
+      "exit": "(34.14, 0.14, 8.46)"
+    }
+  ],
+  "active": null,
+  "candidate": null,
+  "keyboard": true,
+  "mixerAssets": []
+}

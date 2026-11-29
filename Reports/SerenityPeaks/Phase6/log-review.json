@@ -1,0 +1,12 @@
+{
+  "log": "Logs/SerenityPhase6-Verify.log",
+  "finalInterval": "PHASE6_FINAL_SMOKE_START through exit Play Mode and harness removal",
+  "projectErrorsOrExceptions": [],
+  "hardwareUnavailableWarnings": [
+    "[Subsystems] Failed to initialize subsystem OpenXR Display [error: 1]"
+  ],
+  "earlierAssertions": 4,
+  "earlierAssertionCause": "Temporary cloned InputSettings was destroyed during Play Mode exit. Final harness preserves the settings object and relies on Input System snapshot/restore; before and after JSON compared.",
+  "inputSettingsRestored": true,
+  "harnessRemainsInAssets": false
+}

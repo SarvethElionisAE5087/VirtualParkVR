@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Visitor - entrance walker",
+    "passed": true,
+    "error": 4.656613E-10,
+    "drop": 0.00864796
+  },
+  {
+    "name": "Mixamo Visitor Slot - forest ranger stand-in",
+    "passed": true,
+    "error": 0.0,
+    "drop": 0.08183752
+  },
+  {
+    "name": "Mixamo Visitor Slot - garden guest stand-in",
+    "passed": true,
+    "error": 0.0,
+    "drop": 0.06980008
+  },
+  {
+    "name": "Visitor - east river walker",
+    "passed": true,
+    "error": 0.0,
+    "drop": 0.0
+  },
+  {
+    "name": "Visitor - lakeside walker",
+    "passed": true,
+    "error": 0.0,
+    "drop": 0.0
+  },
+  {
+    "name": "Visitor - west river walker",
+    "passed": true,
+    "error": 0.0,
+    "drop": 0.0
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "before": {
+    "originY": 1.65,
+    "headY": 3.3,
+    "gravityGrounded": true,
+    "controllerGrounded": false,
+    "hits": [
+      {
+        "name": "XR Origin (VR)",
+        "distance": 0.0299997926
+      }
+    ]
+  },
+  "after": {
+    "originY": 0.05566728,
+    "headY": 1.70566726,
+    "gravityGrounded": true,
+    "controllerGrounded": true,
+    "hits": [
+      {
+        "name": "Entrance Trail",
+        "distance": 1.55999839
+      },
+      {
+        "name": "Phase 2 - Entrance River Link",
+        "distance": 1.56000292
+      }
+    ]
+  }
+}

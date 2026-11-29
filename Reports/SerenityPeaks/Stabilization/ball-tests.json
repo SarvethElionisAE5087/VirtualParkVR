@@ -1,0 +1,57 @@
+[
+  {
+    "name": "ball gets single prompt",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "E pickup",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "held ball follows player",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "mouse throws dynamic ball",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "gravity and ground collisions",
+    "pass": true,
+    "detail": "(19.46, 0.31, -31.60) impacts=1"
+  },
+  {
+    "name": "physical displacement after throw",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "speed bounded",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "lost ball resets once",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "normal resting ball does not reset",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "pickup after recovery",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Escape drops and releases state",
+    "pass": true,
+    "detail": ""
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "method": "Graphics-enabled batch Editor on existing laptop; five rapid weather cycles after the separate normal-duration transition test. No physical-headset or standalone-build performance claim.",
+  "pass": true,
+  "cleared": true,
+  "maxParticles": 267,
+  "systemCount": 3,
+  "warmToEndAllocatedGrowthMB": -0.00557708740234375,
+  "processWorkingSetMB": 0.0,
+  "seconds": 17.7922363,
+  "frames": 1069,
+  "testFrameCap": 60,
+  "graphics": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "systemRAMMB": 16087,
+  "childBallPasses": 0,
+  "samples": [
+    {
+      "cycle": 0,
+      "allocatedMB": 1022.0777750015259,
+      "managedMB": 850.8046875,
+      "particles": 0,
+      "systems": 3
+    },
+    {
+      "cycle": 1,
+      "allocatedMB": 1022.0691080093384,
+      "managedMB": 861.86328125,
+      "particles": 0,
+      "systems": 3
+    },
+    {
+      "cycle": 2,
+      "allocatedMB": 1022.0706949234009,
+      "managedMB": 872.890625,
+      "particles": 0,
+      "systems": 3
+    },
+    {
+      "cycle": 3,
+      "allocatedMB": 1022.0665826797485,
+      "managedMB": 883.88671875,
+      "particles": 0,
+      "systems": 3
+    },
+    {
+      "cycle": 4,
+      "allocatedMB": 1022.0721979141235,
+      "managedMB": 895.0078125,
+      "particles": 0,
+      "systems": 3
+    }
+  ],
+  "processWorkingSetUnavailableInUnityMono": true,
+  "windowsProcessMeasurement": "process-memory.json"
+}

@@ -1,0 +1,228 @@
+{
+  "playing": true,
+  "compiling": false,
+  "visitors": [
+    {
+      "name": "Visitor - lakeside walker",
+      "HasCompatibleRig": true,
+      "CanWalk": true,
+      "position": "(32.60, 0.15, -4.46)",
+      "animator": -1965440718
+    },
+    {
+      "name": "Visitor - river observer",
+      "HasCompatibleRig": true,
+      "CanWalk": true,
+      "position": "(-3.40, 0.08, 11.00)",
+      "animator": -1557416705
+    },
+    {
+      "name": "Mixamo Visitor Slot - forest ranger stand-in",
+      "HasCompatibleRig": true,
+      "CanWalk": true,
+      "position": "(3.10, 0.13, -10.70)",
+      "animator": -1965440718
+    },
+    {
+      "name": "Visitor - garden conversation A",
+      "HasCompatibleRig": true,
+      "CanWalk": true,
+      "position": "(21.00, 0.01, -17.00)",
+      "animator": 638737422
+    },
+    {
+      "name": "Visitor - entrance walker",
+      "HasCompatibleRig": true,
+      "CanWalk": true,
+      "position": "(0.17, 0.06, -14.75)",
+      "animator": -1965440718
+    },
+    {
+      "name": "Visitor - garden conversation B",
+      "HasCompatibleRig": true,
+      "CanWalk": true,
+      "position": "(22.50, 0.01, -17.00)",
+      "animator": -1965440718
+    },
+    {
+      "name": "Visitor - lake bench reader",
+      "HasCompatibleRig": true,
+      "CanWalk": true,
+      "position": "(34.01, 0.28, 9.93)",
+      "animator": -925015301
+    },
+    {
+      "name": "Visitor - garden bench rest",
+      "HasCompatibleRig": true,
+      "CanWalk": true,
+      "position": "(24.00, 0.18, -7.53)",
+      "animator": -925015301
+    },
+    {
+      "name": "Visitor - west river walker",
+      "HasCompatibleRig": true,
+      "CanWalk": true,
+      "position": "(-15.83, 0.15, 0.34)",
+      "animator": -1965440718
+    },
+    {
+      "name": "Mixamo Visitor Slot - garden guest stand-in",
+      "HasCompatibleRig": true,
+      "CanWalk": true,
+      "position": "(26.00, 0.41, -12.50)",
+      "animator": -1965440718
+    },
+    {
+      "name": "Visitor - east river walker",
+      "HasCompatibleRig": true,
+      "CanWalk": true,
+      "position": "(-8.47, 0.20, -26.68)",
+      "animator": -1965440718
+    }
+  ],
+  "missingScripts": [],
+  "invalidMaterials": [],
+  "origins": 1,
+  "cameras": 1,
+  "listeners": 1,
+  "coordinators": 1,
+  "footstepsGround": [
+    "Park_Ground",
+    "Phase 2 - East Falls scenic clearing",
+    "Phase 2 - East South scenic clearing",
+    "Phase 2 - West Falls scenic clearing",
+    "Phase 2 - West South scenic clearing",
+    "Phase 2 - Bridge East Approach",
+    "Phase 2 - Bridge West Approach",
+    "Phase 2 - River Viewpoint Link",
+    "Phase 2 - Entrance River Link",
+    "Entrance Trail",
+    "Lake Loop Trail",
+    "Waterfall and River Trail",
+    "Ridge Viewpoint Trail",
+    "Resting Garden Trail",
+    "Lake East Shore Trail",
+    "Creekside Clearing Trail",
+    "Trail map board",
+    "Trail sign post",
+    "Trail sign plank",
+    "Trail sign post",
+    "Trail sign plank",
+    "Trail sign post",
+    "Trail sign plank",
+    "Trail sign post",
+    "Trail sign plank",
+    "Trail sign post",
+    "Trail sign plank",
+    "Trail sign post",
+    "Trail sign plank",
+    "Phase 2 - playground approach",
+    "Phase 2 - continuous bridge walking surface",
+    "Bridge underbeam",
+    "Bridge handrail",
+    "Bridge lower rail",
+    "Bridge handrail",
+    "Bridge lower rail"
+  ],
+  "timber": [
+    "Phase 2 - continuous bridge walking surface",
+    "Bridge underbeam",
+    "Bridge handrail",
+    "Bridge lower rail",
+    "Bridge handrail",
+    "Bridge lower rail"
+  ],
+  "audio": [
+    {
+      "name": "Bird calls - west trees",
+      "clip": "bird",
+      "isPlaying": false,
+      "volume": 0.0,
+      "spatialBlend": 1.0,
+      "minDistance": 4.0,
+      "maxDistance": 22.0
+    },
+    {
+      "name": "River bridge ambience",
+      "clip": "river",
+      "isPlaying": false,
+      "volume": 0.0,
+      "spatialBlend": 1.0,
+      "minDistance": 5.0,
+      "maxDistance": 26.0
+    },
+    {
+      "name": "Bird calls - lakeside trees",
+      "clip": "bird",
+      "isPlaying": false,
+      "volume": 0.0,
+      "spatialBlend": 1.0,
+      "minDistance": 4.0,
+      "maxDistance": 22.0
+    },
+    {
+      "name": "Park dialogue canvas",
+      "clip": null,
+      "isPlaying": false,
+      "volume": 1.0,
+      "spatialBlend": 0.0,
+      "minDistance": 1.0,
+      "maxDistance": 500.0
+    },
+    {
+      "name": "Pine wind ambience",
+      "clip": "wind",
+      "isPlaying": true,
+      "volume": 0.195945621,
+      "spatialBlend": 1.0,
+      "minDistance": 15.0,
+      "maxDistance": 65.0
+    },
+    {
+      "name": "River south ambience",
+      "clip": "river",
+      "isPlaying": true,
+      "volume": 0.2652623,
+      "spatialBlend": 1.0,
+      "minDistance": 4.0,
+      "maxDistance": 26.0
+    },
+    {
+      "name": "Waterfall audio - fades with approach",
+      "clip": "river",
+      "isPlaying": true,
+      "volume": 0.0,
+      "spatialBlend": 1.0,
+      "minDistance": 3.0,
+      "maxDistance": 52.0
+    },
+    {
+      "name": "Garden conversation ambience",
+      "clip": "conversation",
+      "isPlaying": false,
+      "volume": 0.0,
+      "spatialBlend": 1.0,
+      "minDistance": 2.0,
+      "maxDistance": 12.0
+    },
+    {
+      "name": "XR Origin (VR)",
+      "clip": null,
+      "isPlaying": false,
+      "volume": 0.27,
+      "spatialBlend": 0.0,
+      "minDistance": 1.0,
+      "maxDistance": 500.0
+    },
+    {
+      "name": "Interact - hear a welcome chime",
+      "clip": null,
+      "isPlaying": false,
+      "volume": 1.0,
+      "spatialBlend": 1.0,
+      "minDistance": 1.0,
+      "maxDistance": 8.0
+    }
+  ],
+  "memoryMB": 930.9058
+}

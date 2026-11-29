@@ -1,0 +1,62 @@
+[
+  {
+    "source": "river",
+    "startSeconds": 0.0,
+    "seconds": 23.0
+  },
+  {
+    "source": "wind",
+    "startSeconds": 0.0,
+    "seconds": 19.0
+  },
+  {
+    "source": "bird",
+    "startSeconds": 0.0,
+    "seconds": 4.0
+  },
+  {
+    "source": "conversation",
+    "startSeconds": 0.0,
+    "seconds": 9.0
+  },
+  {
+    "source": "gravel",
+    "startSeconds": 1.08501136,
+    "seconds": 0.3199773
+  },
+  {
+    "source": "gravel",
+    "startSeconds": 5.54501152,
+    "seconds": 0.3199773
+  },
+  {
+    "source": "gravel",
+    "startSeconds": 6.49501133,
+    "seconds": 0.3199773
+  },
+  {
+    "source": "gravel",
+    "startSeconds": 8.605011,
+    "seconds": 0.3199773
+  },
+  {
+    "source": "wood",
+    "startSeconds": 6.30501127,
+    "seconds": 0.3199773
+  },
+  {
+    "source": "wood",
+    "startSeconds": 8.865011,
+    "seconds": 0.3199773
+  },
+  {
+    "source": "wood",
+    "startSeconds": 0.06501134,
+    "seconds": 0.3199773
+  },
+  {
+    "source": "wood",
+    "startSeconds": 16.33501,
+    "seconds": 0.3199773
+  }
+]

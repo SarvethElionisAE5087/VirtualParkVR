@@ -1,0 +1,87 @@
+{
+  "walk-slope": {
+    "checks": 2,
+    "passed": 2,
+    "failures": []
+  },
+  "walk-slope-to-level": {
+    "checks": 1,
+    "passed": 1,
+    "failures": []
+  },
+  "walk-bridge": {
+    "checks": 2,
+    "passed": 2,
+    "failures": []
+  },
+  "walk-level": {
+    "checks": 1,
+    "passed": 1,
+    "failures": []
+  },
+  "weather-tests": {
+    "checks": 11,
+    "passed": 11,
+    "failures": []
+  },
+  "integration-tests": {
+    "checks": 24,
+    "passed": 24,
+    "failures": []
+  },
+  "interaction-tests": {
+    "checks": 49,
+    "passed": 49,
+    "failures": []
+  },
+  "living-tests": {
+    "checks": 22,
+    "passed": 22,
+    "failures": []
+  },
+  "wildlife-tests": {
+    "checks": 6,
+    "passed": 6,
+    "failures": []
+  },
+  "action-audio-tests": {
+    "checks": 4,
+    "passed": 4,
+    "failures": []
+  },
+  "swing-tests": {
+    "checks": 6,
+    "passed": 6,
+    "failures": []
+  },
+  "ball-tests": {
+    "checks": 11,
+    "passed": 11,
+    "failures": []
+  },
+  "sign-audit": {
+    "checks": 44,
+    "passed": 44,
+    "failures": []
+  },
+  "simulator-walking": {
+    "checks": 1,
+    "passed": 1,
+    "failures": []
+  },
+  "repeatability": {
+    "checks": 1,
+    "passed": 1,
+    "failures": []
+  },
+  "ball-stall-recovery": {
+    "checks": 1,
+    "passed": 1,
+    "failures": []
+  },
+  "performance-observation": {
+    "checks": 1,
+    "passed": 1,
+    "failures": []
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "name": "f_idle_breathe_01",
+    "source": "Assets/SerenityPeaks/Phase4/Animations/f_idle_breathe_01.max.fbx",
+    "curveCount": 820,
+    "speed": 0.0,
+    "seconds": 2.66666675
+  },
+  {
+    "name": "f_walk_slow_01",
+    "source": "Assets/SerenityPeaks/Phase4/Animations/f_walk_slow_01.max.fbx",
+    "curveCount": 820,
+    "speed": 0.887259,
+    "seconds": 1.50000012
+  },
+  {
+    "name": "m_gestic_talk_neutral_01",
+    "source": "Assets/SerenityPeaks/Phase4/Animations/m_gestic_talk_neutral_01.max.fbx",
+    "curveCount": 820,
+    "speed": 2.86955681E-13,
+    "seconds": 35.56667
+  },
+  {
+    "name": "m_idle_breathe_01",
+    "source": "Assets/SerenityPeaks/Phase4/Animations/m_idle_breathe_01.max.fbx",
+    "curveCount": 820,
+    "speed": 0.0,
+    "seconds": 2.73333359
+  },
+  {
+    "name": "m_idle_look_around_01",
+    "source": "Assets/SerenityPeaks/Phase4/Animations/m_idle_look_around_01.max.fbx",
+    "curveCount": 820,
+    "speed": 5.848378E-11,
+    "seconds": 4.63333368
+  },
+  {
+    "name": "m_sit_chair_breathe_01",
+    "source": "Assets/SerenityPeaks/Phase4/Animations/m_sit_chair_breathe_01.max.fbx",
+    "curveCount": 820,
+    "speed": 0.0,
+    "seconds": 12.7000008
+  },
+  {
+    "name": "m_walk_slow_01",
+    "source": "Assets/SerenityPeaks/Phase4/Animations/m_walk_slow_01.max.fbx",
+    "curveCount": 820,
+    "speed": 0.820951641,
+    "seconds": 1.4666667
+  },
+  {
+    "name": "m_wave_01",
+    "source": "Assets/SerenityPeaks/Phase4/Animations/m_wave_01.max.fbx",
+    "curveCount": 820,
+    "speed": 0.0,
+    "seconds": 2.83333349
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Pine wind ambience",
+    "pass": true,
+    "near": 0.0546568669,
+    "far": 0.0,
+    "clip": "wind",
+    "spatial": 1.0
+  },
+  {
+    "name": "Fountain water audio",
+    "pass": true,
+    "near": 0.0280579366,
+    "far": 0.0,
+    "clip": "river",
+    "spatial": 1.0
+  },
+  {
+    "name": "River south ambience",
+    "pass": true,
+    "near": 0.06913667,
+    "far": 0.0,
+    "clip": "river",
+    "spatial": 1.0
+  },
+  {
+    "name": "River bridge ambience",
+    "pass": true,
+    "near": 0.06062971,
+    "far": 0.0,
+    "clip": "river",
+    "spatial": 1.0
+  },
+  {
+    "name": "Bird calls - west trees",
+    "pass": true,
+    "near": 0.005413104,
+    "far": 0.0,
+    "clip": "bird",
+    "spatial": 1.0
+  },
+  {
+    "name": "Bird calls - lakeside trees",
+    "pass": true,
+    "near": 0.004611162,
+    "far": 0.0,
+    "clip": "bird",
+    "spatial": 1.0
+  },
+  {
+    "name": "Garden conversation ambience",
+    "pass": true,
+    "near": 0.0547491051,
+    "far": 0.0,
+    "clip": "conversation",
+    "spatial": 1.0
+  },
+  {
+    "name": "Waterfall audio - fades with approach",
+    "pass": true,
+    "near": 0.03385564,
+    "far": 0.0,
+    "clip": "river",
+    "spatial": 1.0
+  }
+]

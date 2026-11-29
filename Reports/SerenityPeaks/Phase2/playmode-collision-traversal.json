@@ -1,0 +1,131 @@
+{
+  "method": "Play Mode CharacterController.Move probe matching existing rig dimensions; not controller-input or headset testing",
+  "results": [
+    {
+      "route": "EastBankTrail",
+      "passed": true,
+      "steps": 1327,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-12.78, 0.41, -43.38)",
+      "firstBlock": null
+    },
+    {
+      "route": "WestBankTrail",
+      "passed": true,
+      "steps": 1119,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-25.08, 0.35, -40.62)",
+      "firstBlock": null
+    },
+    {
+      "route": "EntranceTrail",
+      "passed": true,
+      "steps": 644,
+      "maxHorizontalError": 1.45519152E-11,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.07, -9.96)",
+      "firstBlock": null
+    },
+    {
+      "route": "LakeLoopTrail",
+      "passed": true,
+      "steps": 367,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.20, 8.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "RidgeViewpointTrail",
+      "passed": true,
+      "steps": 464,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.20, 8.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "RestingGardenTrail",
+      "passed": true,
+      "steps": 491,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.19, 0.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "LakeEastShoreTrail",
+      "passed": true,
+      "steps": 455,
+      "maxHorizontalError": 9.313226E-10,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(33.94, 0.16, 0.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "Entrance River Link",
+      "passed": true,
+      "steps": 143,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.10, -22.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "River Viewpoint Link",
+      "passed": true,
+      "steps": 95,
+      "maxHorizontalError": 5.551115E-17,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.15, 8.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "Bridge West Approach",
+      "passed": true,
+      "steps": 49,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-20.63, 0.39, 7.02)",
+      "firstBlock": null
+    },
+    {
+      "route": "Bridge East Approach",
+      "passed": true,
+      "steps": 49,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-11.37, 0.39, 14.98)",
+      "firstBlock": null
+    },
+    {
+      "route": "Bridge west to east",
+      "passed": true,
+      "steps": 204,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-20.63, 0.39, 7.02)",
+      "firstBlock": null
+    },
+    {
+      "route": "Bridge east to west",
+      "passed": true,
+      "steps": 204,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-11.37, 0.39, 14.98)",
+      "firstBlock": null
+    },
+    {
+      "route": "Playground approach",
+      "passed": true,
+      "steps": 201,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.06554292,
+      "worstTarget": "(17.00, 0.13, -12.00)",
+      "firstBlock": null
+    }
+  ]
+}

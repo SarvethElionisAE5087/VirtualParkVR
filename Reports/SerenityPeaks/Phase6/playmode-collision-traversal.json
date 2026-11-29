@@ -1,0 +1,203 @@
+{
+  "method": "Static environment probe matching existing rig dimensions; existing visitor colliders ignored for path continuity only; not controller-input or headset testing",
+  "results": [
+    {
+      "route": "EastBankTrail",
+      "passed": true,
+      "steps": 1327,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-12.78, 0.41, -43.38)",
+      "firstBlock": null
+    },
+    {
+      "route": "WestBankTrail",
+      "passed": true,
+      "steps": 1119,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-25.08, 0.35, -40.62)",
+      "firstBlock": null
+    },
+    {
+      "route": "EntranceTrail",
+      "passed": true,
+      "steps": 644,
+      "maxHorizontalError": 1.45519152E-11,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.07, -9.96)",
+      "firstBlock": null
+    },
+    {
+      "route": "LakeLoopTrail",
+      "passed": true,
+      "steps": 367,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.20, 8.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "RidgeViewpointTrail",
+      "passed": true,
+      "steps": 464,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.20, 8.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "RestingGardenTrail",
+      "passed": true,
+      "steps": 491,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.19, 0.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "LakeEastShoreTrail",
+      "passed": true,
+      "steps": 455,
+      "maxHorizontalError": 9.313226E-10,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(33.94, 0.16, 0.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "Entrance River Link",
+      "passed": true,
+      "steps": 143,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.10, -22.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "River Viewpoint Link",
+      "passed": true,
+      "steps": 95,
+      "maxHorizontalError": 5.551115E-17,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.15, 8.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "Bridge West Approach",
+      "passed": true,
+      "steps": 49,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-20.63, 0.39, 7.02)",
+      "firstBlock": null
+    },
+    {
+      "route": "Bridge East Approach",
+      "passed": true,
+      "steps": 49,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-11.37, 0.39, 14.98)",
+      "firstBlock": null
+    },
+    {
+      "route": "Bridge west to east",
+      "passed": true,
+      "steps": 204,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-20.63, 0.39, 7.02)",
+      "firstBlock": null
+    },
+    {
+      "route": "Bridge east to west",
+      "passed": true,
+      "steps": 204,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-11.37, 0.39, 14.98)",
+      "firstBlock": null
+    },
+    {
+      "route": "Playground approach",
+      "passed": true,
+      "steps": 201,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.06554298,
+      "worstTarget": "(17.00, 0.13, -12.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "Fountain approach",
+      "passed": true,
+      "steps": 288,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(24.00, 0.35, -12.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "Meadow discovery loop",
+      "passed": true,
+      "steps": 2303,
+      "maxHorizontalError": 0.0007174167,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(11.54, 0.42, 31.62)",
+      "firstBlock": null
+    },
+    {
+      "route": "Lake garden link",
+      "passed": true,
+      "steps": 520,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(34.00, 0.21, 8.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "Woodland loop",
+      "passed": true,
+      "steps": 1849,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-25.00, 0.25, -23.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "Playground garden link",
+      "passed": true,
+      "steps": 317,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(17.00, 0.24, -24.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "East downstream walk",
+      "passed": true,
+      "steps": 351,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-12.78, 0.41, -43.38)",
+      "firstBlock": null
+    },
+    {
+      "route": "West downstream walk",
+      "passed": true,
+      "steps": 375,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-25.08, 0.35, -40.62)",
+      "firstBlock": null
+    },
+    {
+      "route": "Around fountain plaza",
+      "passed": true,
+      "steps": 304,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0209087133,
+      "worstTarget": "(39.50, 0.97, -12.00)",
+      "firstBlock": null
+    }
+  ]
+}

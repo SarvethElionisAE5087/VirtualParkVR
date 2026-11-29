@@ -1,0 +1,334 @@
+{
+  "method": "Graphics-enabled batch Editor, existing simulator, temporary batch input harness; no physical headset or standalone build. Frame cap is test-only.",
+  "seconds": 23.32505,
+  "frames": 1401,
+  "frameCap": 60,
+  "startAllocatedMB": 1176.94177,
+  "endAllocatedMB": 1176.962,
+  "graphics": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "reportedSystemRAMMB": 16087,
+  "passesDuringObservation": 1,
+  "ballGamePass": true,
+  "samples": [
+    {
+      "time": 89.51274,
+      "Paused": true,
+      "passes": 12,
+      "ball": "(18.21, 0.31, -26.65)",
+      "held": false,
+      "player": "(0.00, 1.74, -22.00)",
+      "current": "Playground child 1",
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Rest",
+          "pos": "(17.51, 0.20, -25.01)",
+          "Passes": 6,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 2",
+          "state": "Explore",
+          "pos": "(18.82, 0.20, -29.93)",
+          "Passes": 6,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Rest",
+          "pos": "(16.48, 0.20, -24.63)",
+          "Passes": 0,
+          "path": "PathComplete"
+        }
+      ]
+    },
+    {
+      "time": 92.010025,
+      "Paused": true,
+      "passes": 12,
+      "ball": "(17.42, 0.31, -24.51)",
+      "held": false,
+      "player": "(0.00, 1.74, -22.00)",
+      "current": "Playground child 1",
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Rest",
+          "pos": "(18.98, 0.20, -25.49)",
+          "Passes": 6,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 2",
+          "state": "Rest",
+          "pos": "(18.01, 0.20, -32.48)",
+          "Passes": 6,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 3",
+          "state": "ApproachSwing",
+          "pos": "(15.66, 0.20, -25.21)",
+          "Passes": 0,
+          "path": "PathComplete"
+        }
+      ]
+    },
+    {
+      "time": 94.34336,
+      "Paused": true,
+      "passes": 12,
+      "ball": "(16.98, 0.31, -24.37)",
+      "held": false,
+      "player": "(0.00, 1.74, -22.00)",
+      "current": "Playground child 1",
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Explore",
+          "pos": "(18.68, 0.20, -25.39)",
+          "Passes": 6,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 2",
+          "state": "Explore",
+          "pos": "(18.12, 0.20, -32.06)",
+          "Passes": 6,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 3",
+          "state": "ApproachSwing",
+          "pos": "(14.33, 0.20, -26.16)",
+          "Passes": 0,
+          "path": "PathComplete"
+        }
+      ]
+    },
+    {
+      "time": 96.67669,
+      "Paused": false,
+      "passes": 12,
+      "ball": "(16.71, 0.31, -24.71)",
+      "held": false,
+      "player": "(0.00, 1.74, -22.00)",
+      "current": "Playground child 1",
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "ApproachBall",
+          "pos": "(17.15, 0.20, -24.72)",
+          "Passes": 6,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 2",
+          "state": "Rest",
+          "pos": "(18.70, 0.20, -30.01)",
+          "Passes": 6,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Mount",
+          "pos": "(13.10, 0.20, -27.05)",
+          "Passes": 0,
+          "path": "PathInvalid"
+        }
+      ]
+    },
+    {
+      "time": 99.010025,
+      "Paused": true,
+      "passes": 13,
+      "ball": "(17.07, 0.31, -26.13)",
+      "held": false,
+      "player": "(0.00, 1.74, -22.00)",
+      "current": "Playground child 2",
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Rest",
+          "pos": "(16.64, 0.20, -24.51)",
+          "Passes": 7,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 2",
+          "state": "Explore",
+          "pos": "(18.50, 0.20, -30.70)",
+          "Passes": 6,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Swing",
+          "pos": "(13.00, 0.27, -29.33)",
+          "Passes": 0,
+          "path": "PathInvalid"
+        }
+      ]
+    },
+    {
+      "time": 101.343361,
+      "Paused": false,
+      "passes": 13,
+      "ball": "(18.38, 0.31, -29.43)",
+      "held": false,
+      "player": "(0.00, 1.74, -22.00)",
+      "current": "Playground child 2",
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Explore",
+          "pos": "(18.70, 0.20, -25.37)",
+          "Passes": 7,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 2",
+          "state": "ApproachBall",
+          "pos": "(18.05, 0.20, -30.53)",
+          "Passes": 6,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Swing",
+          "pos": "(13.00, 0.31, -28.46)",
+          "Passes": 0,
+          "path": "PathInvalid"
+        }
+      ]
+    },
+    {
+      "time": 103.676682,
+      "Paused": false,
+      "passes": 13,
+      "ball": "(19.17, 0.31, -31.42)",
+      "held": false,
+      "player": "(0.00, 1.74, -22.00)",
+      "current": "Playground child 2",
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Rest",
+          "pos": "(18.99, 0.20, -25.49)",
+          "Passes": 7,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 2",
+          "state": "ApproachBall",
+          "pos": "(18.77, 0.20, -30.92)",
+          "Passes": 6,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Swing",
+          "pos": "(13.00, 0.25, -29.00)",
+          "Passes": 0,
+          "path": "PathInvalid"
+        }
+      ]
+    },
+    {
+      "time": 106.010017,
+      "Paused": false,
+      "passes": 13,
+      "ball": "(19.65, 0.31, -32.63)",
+      "held": false,
+      "player": "(0.00, 1.74, -22.00)",
+      "current": "Playground child 2",
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Rest",
+          "pos": "(17.52, 0.20, -25.01)",
+          "Passes": 7,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 2",
+          "state": "ApproachBall",
+          "pos": "(19.33, 0.20, -32.08)",
+          "Passes": 6,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Swing",
+          "pos": "(13.00, 0.29, -29.45)",
+          "Passes": 0,
+          "path": "PathInvalid"
+        }
+      ]
+    },
+    {
+      "time": 108.343353,
+      "Paused": false,
+      "passes": 13,
+      "ball": "(20.01, 0.31, -33.47)",
+      "held": false,
+      "player": "(0.00, 1.74, -22.00)",
+      "current": "Playground child 2",
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Explore",
+          "pos": "(17.89, 0.20, -25.13)",
+          "Passes": 7,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 2",
+          "state": "ApproachBall",
+          "pos": "(19.85, 0.20, -33.25)",
+          "Passes": 6,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Swing",
+          "pos": "(13.00, 0.27, -28.71)",
+          "Passes": 0,
+          "path": "PathInvalid"
+        }
+      ]
+    },
+    {
+      "time": 110.676682,
+      "Paused": false,
+      "passes": 13,
+      "ball": "(20.50, 0.30, -34.55)",
+      "held": false,
+      "player": "(0.00, 1.74, -22.00)",
+      "current": "Playground child 2",
+      "children": [
+        {
+          "name": "Playground child 1",
+          "state": "Rest",
+          "pos": "(18.98, 0.20, -25.49)",
+          "Passes": 7,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 2",
+          "state": "ApproachBall",
+          "pos": "(20.38, 0.20, -34.22)",
+          "Passes": 6,
+          "path": "PathComplete"
+        },
+        {
+          "name": "Playground child 3",
+          "state": "Rest",
+          "pos": "(13.00, 0.20, -27.10)",
+          "Passes": 0,
+          "path": "PathComplete"
+        }
+      ]
+    }
+  ]
+}

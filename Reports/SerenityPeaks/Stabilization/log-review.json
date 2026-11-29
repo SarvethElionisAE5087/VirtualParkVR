@@ -1,0 +1,10 @@
+{
+  "csharpErrors": [],
+  "projectExceptions": [],
+  "openXRRuntimeUnavailable": 32,
+  "simulatedControllerHapticWarnings": 3,
+  "successfulPlayEntries": "Multiple CLI editor_play/editor_stop cycles completed; see tool evidence",
+  "startupLicensingMessages": [
+    "[Licensing::Module] Error: Access token is unavailable; failed to update"
+  ]
+}

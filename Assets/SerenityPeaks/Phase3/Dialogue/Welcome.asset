@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab8a4713275c5d14681ce1aa73c64f53, type: 3}
+  m_Name: Welcome
+  m_EditorClassIdentifier: Assembly-CSharp::SerenityPeaks.ParkDialogue
+  title: Welcome to Serenity Peaks
+  category: PARK INFORMATION
+  pages:
+  - heading: Choose your first walk
+    body: The river paths and timber bridge lie to the west. Continue north toward
+      the lake and mountain viewpoint, or follow the garden path east toward the
+      resting garden and playground.
+    voice: {fileID: 0}
+  - heading: Explore at your own pace
+    body: Approach a marked visitor, sign or bench and press E, or aim and select
+      with a controller. Press Enter to continue reading and Escape to close. You
+      can also use the panel buttons. Walk away to end an interaction.
+    voice: {fileID: 0}

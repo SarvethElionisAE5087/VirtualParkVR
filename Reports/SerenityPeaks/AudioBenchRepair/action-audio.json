@@ -1,0 +1,24 @@
+[
+  {
+    "name": "collision-triggered ball audio and attenuation",
+    "pass": true,
+    "near": 0.0555931553,
+    "far": 0.0,
+    "impacts": 4
+  },
+  {
+    "name": "motion-triggered swing audio and attenuation",
+    "pass": true,
+    "near": 0.00317662326,
+    "far": 0.0
+  },
+  {
+    "name": "child movement plays reused footfalls",
+    "pass": true,
+    "rms": 0.043296434
+  },
+  {
+    "name": "one active listener",
+    "pass": true
+  }
+]

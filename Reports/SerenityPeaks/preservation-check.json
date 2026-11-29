@@ -1,0 +1,20 @@
+{
+  "checks": [
+    "All 752 original authoring files still exist.",
+    "Every package manifest and ProjectSettings file is byte-identical to the backup.",
+    "SampleScene and XRI DemoScene are byte-identical to the backup.",
+    "Original volume profile preserved byte-for-byte; 19 valid component bodies retained exactly in the clean copy; only the default-profile GUID changed in global settings.",
+    "Assets/VirtualPark_Main.unity: identical object/component IDs and fields except approved script bindings/entrance transforms; migration repeatable.",
+    "Assets/a.unity: identical object/component IDs and fields except approved script bindings/entrance transforms; migration repeatable.",
+    "Entrance decoration minimum clearance is 2.97m (geometry check, not a physics traversal test)."
+  ],
+  "changedOriginalFiles": [
+    "Assets/a.unity",
+    "Assets/Editor/SerenityPeaksEditorBuilder.cs",
+    "Assets/Scripts/SerenityParkRuntime.cs",
+    "Assets/SerenityPeaks/README.md",
+    "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset",
+    "Assets/VirtualPark_Main.unity"
+  ],
+  "limitation": "Does not execute Unity deserialization, physics, audio, rendering, or XR input."
+}

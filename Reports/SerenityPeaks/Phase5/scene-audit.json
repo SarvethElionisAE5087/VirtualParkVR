@@ -1,0 +1,134 @@
+{
+  "unity": "6000.5.10f1",
+  "scene": "Assets/VirtualPark_Main.unity",
+  "playing": false,
+  "compiling": false,
+  "missingScripts": [],
+  "brokenSerializedReferences": [],
+  "brokenMaterials": [],
+  "origins": 1,
+  "cameras": 1,
+  "listeners": 1,
+  "coordinators": 1,
+  "adults": 11,
+  "children": 3,
+  "swings": 2,
+  "balls": 1,
+  "seats": [
+    {
+      "name": "Garden west bench",
+      "anchorsValid": true,
+      "occupied": false
+    },
+    {
+      "name": "Lake east bank bench",
+      "anchorsValid": true,
+      "occupied": true
+    },
+    {
+      "name": "Phase 5 - swing pivot 1",
+      "anchorsValid": true,
+      "occupied": false
+    },
+    {
+      "name": "Phase 5 - swing pivot 2",
+      "anchorsValid": true,
+      "occupied": false
+    },
+    {
+      "name": "Ridge panorama bench",
+      "anchorsValid": true,
+      "occupied": false
+    },
+    {
+      "name": "Garden north bench",
+      "anchorsValid": true,
+      "occupied": true
+    },
+    {
+      "name": "Lake overlook bench",
+      "anchorsValid": true,
+      "occupied": false
+    }
+  ],
+  "navigation": [
+    {
+      "name": "Phase 5 - active children",
+      "agentTypeID": 0,
+      "hasData": true
+    }
+  ],
+  "interactables": [
+    {
+      "name": "Garden north bench",
+      "UsesDialogue": false,
+      "coordinator": true
+    },
+    {
+      "name": "To the ridge",
+      "UsesDialogue": true,
+      "coordinator": true
+    },
+    {
+      "name": "Mixamo Visitor Slot - forest ranger stand-in",
+      "UsesDialogue": true,
+      "coordinator": true
+    },
+    {
+      "name": "Phase 5 - playground ball",
+      "UsesDialogue": false,
+      "coordinator": true
+    },
+    {
+      "name": "Phase 5 - swing pivot 2",
+      "UsesDialogue": false,
+      "coordinator": true
+    },
+    {
+      "name": "To the waterfall",
+      "UsesDialogue": true,
+      "coordinator": true
+    },
+    {
+      "name": "Lake east bank bench",
+      "UsesDialogue": false,
+      "coordinator": true
+    },
+    {
+      "name": "Ridge panorama bench",
+      "UsesDialogue": false,
+      "coordinator": true
+    },
+    {
+      "name": "Lake overlook marker",
+      "UsesDialogue": true,
+      "coordinator": true
+    },
+    {
+      "name": "Interact - hear a welcome chime",
+      "UsesDialogue": true,
+      "coordinator": true
+    },
+    {
+      "name": "Lake overlook bench",
+      "UsesDialogue": false,
+      "coordinator": true
+    },
+    {
+      "name": "Mixamo Visitor Slot - garden guest stand-in",
+      "UsesDialogue": true,
+      "coordinator": true
+    },
+    {
+      "name": "Phase 5 - swing pivot 1",
+      "UsesDialogue": false,
+      "coordinator": true
+    },
+    {
+      "name": "Garden west bench",
+      "UsesDialogue": false,
+      "coordinator": true
+    }
+  ],
+  "allocatedMemoryMB": 1024.13782
+}

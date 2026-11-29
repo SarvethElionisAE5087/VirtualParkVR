@@ -1,0 +1,131 @@
+{
+  "method": "Play Mode CharacterController.Move probe matching existing rig dimensions; not controller-input or headset testing",
+  "results": [
+    {
+      "route": "EastBankTrail",
+      "passed": false,
+      "steps": 1327,
+      "maxHorizontalError": 1.28362548,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-8.18, 0.20, -25.70)",
+      "firstBlock": "target=(-8.49, 0.20, -26.77) actual=(-8.55, 0.25, -26.98) nearby=Waterfall and River Trail,Visitor - east river walker"
+    },
+    {
+      "route": "WestBankTrail",
+      "passed": false,
+      "steps": 1119,
+      "maxHorizontalError": 1.07125258,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-15.44, 0.17, -2.13)",
+      "firstBlock": "target=(-15.38, 0.17, -3.01) actual=(-15.37, 0.22, -3.25) nearby=Visitor - west river walker,Creekside Clearing Trail"
+    },
+    {
+      "route": "EntranceTrail",
+      "passed": false,
+      "steps": 644,
+      "maxHorizontalError": 1.11969638,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.10, 0.06, -13.06)",
+      "firstBlock": "target=(0.15, 0.06, -13.98) actual=(0.16, 0.10, -14.20) nearby=Entrance Trail,Visitor - entrance walker"
+    },
+    {
+      "route": "LakeLoopTrail",
+      "passed": true,
+      "steps": 367,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.20, 8.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "RidgeViewpointTrail",
+      "passed": true,
+      "steps": 464,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.20, 8.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "RestingGardenTrail",
+      "passed": true,
+      "steps": 491,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.19, 0.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "LakeEastShoreTrail",
+      "passed": false,
+      "steps": 455,
+      "maxHorizontalError": 1.14586186,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(30.40, 0.11, -9.64)",
+      "firstBlock": "target=(30.06, 0.10, -10.53) actual=(29.98, 0.14, -10.73) nearby=Lake East Shore Trail,Visitor - lakeside walker"
+    },
+    {
+      "route": "Entrance River Link",
+      "passed": true,
+      "steps": 143,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.10, -22.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "River Viewpoint Link",
+      "passed": true,
+      "steps": 95,
+      "maxHorizontalError": 5.551115E-17,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(0.00, 0.15, 8.00)",
+      "firstBlock": null
+    },
+    {
+      "route": "Bridge West Approach",
+      "passed": true,
+      "steps": 49,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-20.63, 0.39, 7.02)",
+      "firstBlock": null
+    },
+    {
+      "route": "Bridge East Approach",
+      "passed": true,
+      "steps": 49,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-11.37, 0.39, 14.98)",
+      "firstBlock": null
+    },
+    {
+      "route": "Bridge west to east",
+      "passed": true,
+      "steps": 204,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-20.63, 0.39, 7.02)",
+      "firstBlock": null
+    },
+    {
+      "route": "Bridge east to west",
+      "passed": true,
+      "steps": 204,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.0,
+      "worstTarget": "(-11.37, 0.39, 14.98)",
+      "firstBlock": null
+    },
+    {
+      "route": "Playground approach",
+      "passed": true,
+      "steps": 201,
+      "maxHorizontalError": 0.0,
+      "maxDropBelowSurface": 0.06554286,
+      "worstTarget": "(17.00, 0.13, -12.00)",
+      "firstBlock": null
+    }
+  ]
+}

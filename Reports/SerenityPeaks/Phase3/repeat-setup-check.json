@@ -1,0 +1,116 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Phase3SceneSetup.cs",
+      "entry": "Phase3SceneSetup.Apply"
+    },
+    "result": {
+      "diagnostics": [
+        {
+          "severity": "warning",
+          "message": "'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'",
+          "line": 35,
+          "column": 23,
+          "id": "CS0618",
+          "source": "var existing = UnityEngine.Object.FindFirstObjectByType<ParkInteractionCoordinator>();"
+        },
+        {
+          "severity": "warning",
+          "message": "'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'",
+          "line": 38,
+          "column": 79,
+          "id": "CS0618",
+          "source": "int count = UnityEngine.Object.FindObjectsByType<ParkInteractable>(FindObjectsSortMode.None).Length;"
+        },
+        {
+          "severity": "warning",
+          "message": "'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'",
+          "line": 38,
+          "column": 24,
+          "id": "CS0618",
+          "source": "int count = UnityEngine.Object.FindObjectsByType<ParkInteractable>(FindObjectsSortMode.None).Length;"
+        },
+        {
+          "severity": "warning",
+          "message": "'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'",
+          "line": 39,
+          "column": 30,
+          "id": "CS0618",
+          "source": "if (count >= 8 && UnityEngine.Object.FindFirstObjectByType<ParkDialogueView>() != null)"
+        },
+        {
+          "severity": "warning",
+          "message": "'XRDeviceSimulator' is obsolete: 'XRDeviceSimulator has been marked for deprecation and will be replaced by the XRInteractionSimulator in future versions.'",
+          "line": 55,
+          "column": 65,
+          "id": "CS0618",
+          "source": "var simulator = UnityEngine.Object.FindFirstObjectByType<XRDeviceSimulator>();"
+        },
+        {
+          "severity": "warning",
+          "message": "'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'",
+          "line": 55,
+          "column": 24,
+          "id": "CS0618",
+          "source": "var simulator = UnityEngine.Object.FindFirstObjectByType<XRDeviceSimulator>();"
+        },
+        {
+          "severity": "warning",
+          "message": "'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'",
+          "line": 60,
+          "column": 91,
+          "id": "CS0618",
+          "source": "foreach (var interactor in UnityEngine.Object.FindObjectsByType<NearFarInteractor>(FindObjectsSortMode.None))"
+        },
+        {
+          "severity": "warning",
+          "message": "'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'",
+          "line": 60,
+          "column": 35,
+          "id": "CS0618",
+          "source": "foreach (var interactor in UnityEngine.Object.FindObjectsByType<NearFarInteractor>(FindObjectsSortMode.None))"
+        },
+        {
+          "severity": "warning",
+          "message": "'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'",
+          "line": 221,
+          "column": 100,
+          "id": "CS0618",
+          "source": "var events = UnityEngine.Object.FindObjectsByType<EventSystem>(FindObjectsInactive.Include, FindObjectsSortMode.None);"
+        },
+        {
+          "severity": "warning",
+          "message": "'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'",
+          "line": 221,
+          "column": 21,
+          "id": "CS0618",
+          "source": "var events = UnityEngine.Object.FindObjectsByType<EventSystem>(FindObjectsInactive.Include, FindObjectsSortMode.None);"
+        },
+        {
+          "severity": "warning",
+          "message": "'XRUIInputModule.activeInputMode' is obsolete: 'activeInputMode has been deprecated in version 3.1.0. Input System Package (New) will be the default input handling mode used when active input handling is set to Both.'",
+          "line": 225,
+          "column": 8,
+          "id": "CS0618",
+          "source": "module.activeInputMode = XRUIInputModule.ActiveInputMode.InputSystemActions;"
+        }
+      ],
+      "compileMs": 190,
+      "executeMs": 1,
+      "assemblyName": "PipelineRunScript_Phase3SceneSetup_099d914e382f42199424eb020fe39846",
+      "success": true,
+      "result": "Phase 3 already configured; preserved all objects and dialogue edits without duplication."
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Users\\Mugesh M\\VirtualParkVR"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

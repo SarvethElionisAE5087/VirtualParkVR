@@ -1,0 +1,22 @@
+[
+  {
+    "name": "fountain",
+    "pass": true
+  },
+  {
+    "name": "garden",
+    "pass": true
+  },
+  {
+    "name": "river",
+    "pass": true
+  },
+  {
+    "name": "trail",
+    "pass": true
+  },
+  {
+    "name": "visits alone do not complete display or playground action",
+    "pass": true
+  }
+]
